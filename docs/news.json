@@ -1,6 +1,60 @@
 {
- "updated": "2026-11-30T22:53:01Z",
+ "updated": "2026-12-01T11:32:09Z",
  "items": [
+  {
+   "id": "876b66ecfd3d0a88",
+   "title": "Kocaeli’deki hastaneler için tıbbi cihaz ihaleleri: Biri 19 kalemden oluşuyor",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWWgzZjJPcE5YVHk0Q0w1R0lwUl8ySnNFR0h6YjBmMENmMS01N2NfREp4REpJeTc2Q1NMajlPaEhtTjZ3eWtFcmFyX0RPeEhWalF1UDJLNmFkNDVzX0hpZHZ5TUQ0R1ZURUdJX3c0eENRN0plYVFYLWlmSlhnWVNpZm1lVUc4M2ZjcUlfS2w1LUMxeVVnSEZWd2lEYTFfcUd6N2RDYWVsQnNhckljdFQyNFdIRmdIRFg5S2ZqRTBBMlUxb1hWVmc?oc=5",
+   "source": "Kocaeli Barış Gazetesi",
+   "published": "2026-12-01T10:02:52Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "1a90b255c722c2c9",
+   "title": "Hastane tuvaletinde pes dedirten görüntü - Kocaeli Haberleri - Son Dakika Gündem Haberleri",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOUNoeVBtLVF2akpQeDNnYXl1bU1ZN3JlenlVSWZOdnhaQUZPLXVmWV9kMEdMUEpBWXNPVXFpcDdhTUpMYUxFQkFVOVRpc0VRLTJkZU9kR1Z6dVM1R2JfVll6X21pN0FlZXJwNmtVYXJvdlZCSVYyV2FVQjd3VDc4MFozdUpOVFVkUTNGYmduOUxHWDRRWkE?oc=5",
+   "source": "Özgür Kocaeli",
+   "published": "2026-12-01T09:06:00Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "78874cb100ba24f4",
+   "title": "Gölcük'te Aralık Ayı Mesai Dışı Poliklinik Takvimi Açıklandı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV2E0b3htb2NhRGZoMVEwQkZtVnpRZTNzQmpZSUNJeUltaDAxOUZoR01jRnhDTlRUcGNJbVVRNTVwTWdHYVBjQXRudTlxNVE0MjB6UjJGUjh5Zkd2aDVzUmdoRGEyTlowbHNHbmllWTRSNndGWUdLUy0wSVlxYmpGQ0pMZzJoQjZEbTVTS0l6RWVXM2d2dDAyMXhRU1cxR3dkQWxUQ1lvLVZvOUnSAasBQVVfeXFMT1dhNG94bW9jYURmaDFRMEJGbVZ6UWUzc0JqWUlDSXlJbWgwMTlGaEdNY0Z4Q05UVHBjSW1VUTU1cE1nR2FQY0F0bnU5cTVRNDIwelIyRlI4eWZHdmg1c1JnaERhMk5aMGxzR25pZVk0UjZ3RllHS1MtMElZcWJqRkNKTGcyaEI2RG01U0tJekVlVzNndnQwMjF4UVNXMUd3ZEFsVENZby1WbzlJ?oc=5",
+   "source": "Gölcük Gündem",
+   "published": "2026-12-01T08:33:00Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "ba95b12be572fa6b",
+   "title": "İzmit Seka Devlet Hastanesi Yemek Listesi 1 Aralık 2026 Salı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeGJFd05waXdzUjJXVjdrZ1Q4dVJyRnZVUkxBOG43R3l2OFlPY3czbzdQQktmTjFGYmw3Vmh2eTFvaG5URXlHbzBkQ2ZSd2RYbFVTT0JPN19ZVE1fbXRubFdXaUYwcXRnQ1FpVXR4STNjeEI2QmtGdEY5V3FhTEZ1WDlMdmVpSlFjc3RCTmFGNDF0d2tSVjVB?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-11-30T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "SEKA Devlet Hastanesi"
+   ]
+  },
+  {
+   "id": "eaefae62c2b24c63",
+   "title": "Derince Eğitim ve Araştırma Hastanesi Yemek Listesi 1 Aralık 2026 Salı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXh4V0J0S0xPaXVxeGdZSno4SWhlX0oyVHNDalR2UTJvTXVKcXJPR3VNRUdwYmg5VFFGTDNhR0pfbHpOeHJjOTVBTFVzUF9sdWVKeVVXeUU4eTlpNkJzcEZNV055WEtrbTBXMDhobHNHS1dudk1xVHYzbElrb3FDcFhqUmwxeENMM0V0eWQzNVoxaWhJUFpBbFR6SnBMRzc4MC1jYg?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-11-30T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "Derince EAH"
+   ]
+  },
   {
    "id": "cf7e63bc0591e2bd",
    "title": "Kocaeli Şehir Hastanesi için 3 akademik kadro açıldı! İşte başvuru şartları",
@@ -254,6 +308,18 @@
    "published": "2026-11-29T08:08:36Z",
    "image": null,
    "hospitals": []
+  },
+  {
+   "id": "1f5422d47b0e4ca1",
+   "title": "Seka Devlet Hastanesi’nde Tıbbi Sekreterler Günü kutlandı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSDVvSFVrWGZhNUdnajVjU3ZWUy1hS1dabVk4SU81bmpKRDNyTUZSM08teTdyY1lFQkRSXzZBQ1pBTm5KRWU1dnU2V0l1akRuRkc4Z3Q5RS1QZ0RabUpIT1Y0RWlhSENobHIxeEp4QzN3alkwdEpOdTNrQlJVZ3o1Sld6NDhZbERPS2Q1c2tvOEFIZw?oc=5",
+   "source": "Bugün Kocaeli Gazetesi",
+   "published": "2026-11-29T08:00:00Z",
+   "image": null,
+   "hospitals": [
+    "SEKA Devlet Hastanesi"
+   ]
   },
   {
    "id": "4550e8b88685cf69",
@@ -4345,76 +4411,6 @@
    "published": "2026-11-08T18:44:00Z",
    "image": null,
    "hospitals": []
-  },
-  {
-   "id": "b34af6936f9e72f0",
-   "title": "Ağrı’da Sağlık Misafirhanesi Yeniden Açıldı! İlk Misafir İl Sağlık Müdürü Acu Oldu",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdWJwMUJaNURNM3RtNHJkdGRObHdNbkVaSll6SWlxVG94SG80WFdpR2dXbnNVWWc5QVVUTUc5d1ctaFZqRHZDQjJQY3JfcFZ3eEFobzY2b0JOQUIxcmhKWG52cXloeXlfV2xjak5pSTRNQ050U0tiZEFaNF9OT29MUGszbjV0M3d2N2dmelpWVHNvMmowb2s3dDQ2cnBSVHBXbHVHTnVRNEY?oc=5",
-   "source": "Ajans04",
-   "published": "2026-11-08T13:40:15Z",
-   "image": null,
-   "hospitals": [
-    "İl Sağlık Müdürlüğü"
-   ]
-  },
-  {
-   "id": "b8c81654a16f006e",
-   "title": "Kocaeli Spor Camiasını Üzen Haber: Ramiz Kahveciler Hastanede Müşahede Altında",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa0ptdGUxX3h0Q0RhOHhQcGRHX3VmN09DTEtNaTFrMkdpdmtJallFM3ZqZ1JWaWFHOWYyQTFNMHB0dXdvbW9VR1JkVEsxN2oycW1qd2pUa1NDU0NXN1BIeXNwWFhDTEFRV3lwOXhzX2JPcDlKNG5mMVAwSHJhcHpRZTFCeXVjZUtxXzJRb3BHVE5CRGpaLVpVVDdwX2RLdHg1SkM2N2h0VFEyTW9hV0tHQjYtdFladEFxN2RoNzB3?oc=5",
-   "source": "Bugün Kocaeli Gazetesi",
-   "published": "2026-11-08T13:14:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "672045153d5adf1c",
-   "title": "Gebze Fatih Devlet Hastanesi yolunda karanlık tehlikesi! Vatandaşlardan aydınlatma çağrısı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUDd0cTV1VWtKTDIwRzhLTm5takd2ZVZTdGtiTmhjcUVDVUJEcktfcy1EMlg2VG1ZN00waFcwQUVsc3pIQmlScV9OV1JaVzRnbW5xWXpUTzhUTWd3UWVXWFhLemdBRFJDcnU2RHZRWDFyMWNqLU11anBicUc3VThCMk1PdFFkNjk0cnRCYnQ1ano0RnpCX3gxVmc1X1FZcG80WFdnemtiTklDeTB4QnNyaVlFMDNFZEU3MncwYlBCSFZDRlJVckZrQWJjSUk5bXU1a0E3Tk94b9IB3AFBVV95cUxNX0JFM0x6M3QtQU40UFdoX1VCYXVqZ2pZYlNyYmI2VG9sXzNsZHYyb19SOFhWYWwtYUFCTVI4MkZjVTJlWnNBMjJqT2M3NGVySUxQcTFQeDZsdWwtY2tCaUl2Yl9Tekx3VkpIcTF6VFphc01fdUNVZzNUdm9zN3d4UTRVd2FldWNmQko1OWMwLUVtWEMtbXl0c0oyME91SDhvQmluSWdidktFRnRuRlZwVkFLVmhsMFoxOVhEWEZkSlNGU0tvY1BMNndhMjI5X0l6N1d0X2FRRHFWSUc3?oc=5",
-   "source": "Mavi Marmara Gazetesi",
-   "published": "2026-11-08T08:53:00Z",
-   "image": null,
-   "hospitals": [
-    "Gebze Fatih Devlet Hastanesi"
-   ]
-  },
-  {
-   "id": "d1e705bc4bfbc9a9",
-   "title": "Kocaeli Şehir Hastanesi'nde yine aynı iddia: Hastalar neden şikayetçi?",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTTNEaG43Vko1Z2tVeEd3ZGNEOEJXdFVvYWJWUkNnTW1pT2dFd1YwQUcwQVpyZ21TMUVYS0hZdUpjckw0TVdnVzlUOXlZOENGX1l4emRDWmxYb0VvMnp5RGVMLThmbVBkdnJQMURFOVFyUHVoV1pNQzJLXzJLSXJUV19ZcUh1MTlYd2RCb2ZQTVJrcWVoWU1KangzNEdaUkFqWG1BZjZla3JBWlRvcVB0ZVYzM01fcUUtOEtJ?oc=5",
-   "source": "Kocaeli Barış Gazetesi",
-   "published": "2026-11-08T06:52:30Z",
-   "image": null,
-   "hospitals": [
-    "Kocaeli Şehir Hastanesi"
-   ]
-  },
-  {
-   "id": "ce71320efaa93ea3",
-   "title": "Kocaeli Derince Devlet Hastanesi yeni binasında",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZGxTWFVZNnk4XzhPNDlHcFpwazZ3LWwzX3JyaWdzVURBZ21hWHdJekdJVWE4a1ROdVI5SW5XTHFKSkY2VVdCZElpZjIyWEV3TlpUUW95SmdMQm5FT2IwaUFQa2J0X3NwT05Na2NtelBpa29sNzNtNFFzdlJ5YkhHVzNuQjlGMnllc1JaMVRUaw?oc=5",
-   "source": "Medimagazin",
-   "published": "2026-11-07T08:00:00Z",
-   "image": null,
-   "hospitals": [
-    "Derince EAH"
-   ]
-  },
-  {
-   "id": "d44f0c5f97d9731c",
-   "title": "Kocaeli İl Sağlık Müdürlüğünden binlerce litrelik ihale!",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcndQMVN5UlVyMXpiU29kb3dnTWJkc01FRm5kWWNsSnVrY1RRckNRNUxZbmU3MEFtLUg0SnU2cFdoeXNZTFBvdUdJQmlsUlY5aWwwNE9wdFpWN00zME4tUWs1OWFIdzV0dU50eWJ3U0Q5M0VoWHkyR1h5TW0zeklSbTZtNjJlM3VzcjhGUldLY2Y1cjhIRmplRDNpd0N3WUtBUmlXcW5TSzBiVWItTWM3MURJY2l4aHFWUmV3ZQ?oc=5",
-   "source": "Nokta Gazetesi",
-   "published": "2026-11-07T06:59:53Z",
-   "image": null,
-   "hospitals": [
-    "İl Sağlık Müdürlüğü"
-   ]
   }
  ]
 }
