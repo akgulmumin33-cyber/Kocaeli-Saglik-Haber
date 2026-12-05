@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T23:26:20Z",
+ "updated": "2026-12-05T04:38:37Z",
  "items": [
+  {
+   "id": "6b8ebfe3c293cfd8",
+   "title": "2026 11. Aile Hekimliği Ek Yerleştirme Başvuru Listesi",
+   "summary": null,
+   "link": "https://kocaeliism.saglik.gov.tr/TR-397879/2026-11-aile-hekimligi-ek-yerlestirme-basvuru-listesi.html",
+   "source": "Kocaeli İl Sağlık Müdürlüğü (Duyuru)",
+   "published": "2026-12-05T04:38:37Z",
+   "image": null,
+   "hospitals": []
+  },
   {
    "id": "8134147ad141342a",
    "title": "TOPLUM YARARINA PROGRAM (TYP) KAPSAMINDA GEÇİCİ PERSONEL ALIM İLANI",
@@ -328,6 +338,18 @@
    ]
   },
   {
+   "id": "60e53aab92732459",
+   "title": "Gölcük Necati Çelik Devlet Hastanesi’nden 100 puanlık başarı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUmhNckpzdVNrNVRVdE9yam9Qb0dVLVBQcE52V0toZEpsVmFHcXJWZXppYzN6ZU9BMzNHd2hLdUNLNUgxUFFDX2Nva1hUMU95SU4wVkdJbGlJQ2pnb25sc1RkNFd2dlNoTEVhMXhpRzlCMzRlX1NYVWYtNlFJdHVtRjJFa19hWmRHOEtZSTVrU2dLN1VqWWtyYy1VYlZPWW1vVTJFem5B0gGrAUFVX3lxTE15WlFGMWM0UWZ1QzVtSE1rUG5EYkV1YlAwby1fbEtPbnlzRkpZbW5YbTVIS0RubWRXTEVUXzdQMmE4a2kyZ01xZnVkbXc4Zmh6WjZyOXZyMk5NWGFndG8xQzFCRXZjRk1GVmNVTnNRb0FRb05oUU9fYm84dGdVQ3phME5wNjMtMldKVUZHSTdVenY0cFR5Wmg4cFBvZmtXMWgyQ0pFZEl6TDFNTQ?oc=5",
+   "source": "Kocaeli Fikir",
+   "published": "2026-12-04T08:29:00Z",
+   "image": null,
+   "hospitals": [
+    "Gölcük Necati Çelik DH"
+   ]
+  },
+  {
    "id": "eca98b3013e18412",
    "title": "Gölcük Necati Çelik Devlet Hastanesi'nden büyük başarı! Bakanlık değerlendirmesinde 100 üzerinden 100 tam puan",
    "summary": null,
@@ -456,6 +478,16 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY3NTOEg0dWlyeVprbmQ4TzRfYVh1ZUlldWk5aERzNUlkS0l5c0dyaTNxUDFVdmJNbDdkcTQ1VGJXY2ZlSW9MeGU5REpPRmpKR1ktVTBISWdPaVVnYzdCSUxjVDNQLWJDc1B2N2c1V0x3N2pubmVHWHhWTk9yR0liMjFLV0wyYmlTaTRXc19ZSFVVVlNNQXRQclVR0gGaAUFVX3lxTE9jc1M4SDR1aXJ5WmtuZDhPNF9hWHVlSWV1aTloRHM1SWRLSXlzR3JpM3FQMVV2Yk1sN2RxNDVUYldjZmVJb0x4ZTlESk9GakpHWS1VMEhJZ09pVWdjN0JJTGNUM1AtYkNzUHY3ZzVXTHc3am5uZUdYeFZOT3JHSWIyMUtXTDJiaVNpNFdzX1lIVVVWU01BdFByVVE?oc=5",
    "source": "Kocaeli Gündem",
    "published": "2026-12-03T13:00:00Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "38d106c00973b216",
+   "title": "Kocaeli'nde Sağlık Bakanlığı ile Hekimlik Meslek Kanunu Üzerine Görüşme Yapıldı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeTFJTkxRNFNWSVFsakxPLVdiWkczWnlMLTVTWDQ4dW9ZTWxGbEFDRl9CQU42VTdXdzBlU1lpamFXLXJTcVUzb2p0eXRUQXZocUtCal9vU3JSekpDMWVXbUkxZ01aVHdrR25qQUpOQ0hkcjg2b1pmMC16TmtNQTd4RDAxZ0ZqMlVuWGdMV1VYLUdlaUNVVXBfdFkwWnlER0NhUER5ZDZNbXBRSU5OV2FCSWRSSHB0eUdOalg00gFXQVVfeXFMTnJnQXZ0em52Y1NCYzBXcF91ak1KTVpHZXByNWNHQlktV0pSanVkaTJpZm9NM3g5cWl3VXNSYWNhN2l2ZFE3bVJyN3FXSmdienROazA5Qk13?oc=5",
+   "source": "Mersin Haber",
+   "published": "2026-12-03T11:06:00Z",
    "image": null,
    "hospitals": []
   },
@@ -1242,6 +1274,16 @@
    "hospitals": [
     "SEKA Devlet Hastanesi"
    ]
+  },
+  {
+   "id": "0aa84184dd6610d9",
+   "title": "Kocaeli'de yolcuların verdiği mantarı yedi! Annesi ve eşiyle yoğun bakımlık oldu",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU3RaUVJYMWJOcE9KQ3VBSjhXekNfeFMxRUE4QWhGeERDV1ZpZmJuVmdZelhha1NZa1BqM3dOWktBcGd3UDNUaHhYVVJ6WDNYcjVhZkhpSDFVVWhoVU1wZkMtY3liRG1GOTB6LUNsWTVCck4wVUNRVVhzTWNETDc3dWNiNk4tN3NMVWhlQkFrdVc0aTB5Z1p3WkJ2X0ZvUU5leEotdkI3R1dQbWhtOHRiSEpCSXBUbXk0eVpyV1JwQUU5UGZ60gHKAUFVX3lxTE9aN0VmUnBFZnd5Nm0tY19aT3Q1dUIyVTV2OURkT3JodnltazVtb1NWa2FOcm1Ha1V0ckZYZThTM0d1WWVfdDF0VnFHa1dPR3BRMU9Kdkh3THlyb3dwc3BBcjZPeWV1Mi1uNTZnZU5KWlFwYndoQjQtVS1Jek9sYkpHX3B5eHI4d2hQUWdUUlByQXZiUW5ENzJ5OXZvV2sxNU1rUWU0WDlIdnBzRkhFZk9SM1dMalgzdmRSS3F6RmpGSTZxUnVObDRncHc?oc=5",
+   "source": "Çağdaş Kocaeli Gazetesi",
+   "published": "2026-11-29T07:21:00Z",
+   "image": null,
+   "hospitals": []
   },
   {
    "id": "4550e8b88685cf69",
@@ -4363,52 +4405,6 @@
    "published": "2026-11-16T06:32:00Z",
    "image": null,
    "hospitals": []
-  },
-  {
-   "id": "548b2a09d0e4874a",
-   "title": "Kocaeli Basınının Tanınan İsmi Erdal Sertel Hastaneden Taburcu Oldu",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1FMYzVVRWJCSUpKRmNsRXZiaVZDVkRzWDlNMHN6NEtxN2l4UmVfeURwOVNhel8tYkZ3SFQ0bTQ2Y0llcDViZExzZ3g2X2NuMFVpd2FjZW5vWWl6a0NEZENmdkQyS0VlVzRxZ3hKSHVzSFctQUNkTUVid2swRHR4VTJEc0ZoZjYtbGpwMnhxUFd2SGNXdHRablFuc0xRSDRO?oc=5",
-   "source": "Bugün Kocaeli Gazetesi",
-   "published": "2026-11-15T16:29:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "e122e6bf85da70da",
-   "title": "Kocaeli Şehir Hastanesi hakkında yeni şikâyet: “Ben ne yapayım, git o doktora götür!”",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOGstNUlpMV9nYmhxNkI3ajR0ZjQ2OEZnQ3hQQUk2dDlmTk94TVAxUmZBbVJfY2c3T1VMcmVZOEJFclU2Q1VMTDJGVmtmZ3NqamZ6RzZ0SFZoZHNRMk02cFQwSUtWbzlSX3M2bUZoVjdRbDBxSk53OVJVYk56b0tpdnp6Ti1Rb2lTcHIwaHBxeVJEbFY1dzRERnEwb2pGejE5ZTNodWJKUFE2S1Y0Y2ZxNG9MT0lHLVJRU3BZeUVnY2VmbFp2a0wtUndB0gHPAUFVX3lxTE54cTU4UDkxdldEYmstaDVrd1JoNTRnMEpzZGZ3SS1vYWFfVlE3U0Z4c1pLSzRIU25Ya2dyM2VDY1pRT0FFMXNNdmpRUVA1ekc2cVU3bzJxQmYwRGtDbGMtQklCQWZ2WFNnN2piVGVHQ2JWelRhQzZyMmp6cXI3UWJ2NS1YZUZzQkc0TzdmdlM5UENHNkk4VE1uWnBLOENYR0ZyWldtdlAxQUFpdnI4RW5wVmFpd3Y2WnRFZDVsYzVmVUFsVXNFOVdoVWRsZnNKQQ?oc=5",
-   "source": "Kocaeli Gazetesi",
-   "published": "2026-11-15T07:24:00Z",
-   "image": null,
-   "hospitals": [
-    "Kocaeli Şehir Hastanesi"
-   ]
-  },
-  {
-   "id": "c1176202ce9e1f79",
-   "title": "Kocaeli Şehir Hastanesi'nde doktordan azar işittiğini iddia etti: \"Ben ne yapayım o zaman?\"",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZHpXZERBY19XWTFjVktLdlpxeXRJdmgwRk5JbGM3MXotUHE5dS1PTGZ3LTU0WFB4QjJxVFJTTzVGZS0xQS03QkFjLVFUS0hYSDRsNFM0VnlCOFZXRFBZN055TUx0R3lSaHRJdGh2WUZHUWRpYVVJYnFraXdiQ21Ub0pYYTQwcm81eVdGa1hkNjhvazRJMFhXbnc3c2Y4bUZIdXUzYWFpZFdPclBHNnNuYThPeGNDNzdEM1ZVTmo3aWJmRzV3c2J4cTc0VHM4RnpUbTRMNg?oc=5",
-   "source": "Kocaeli Barış Gazetesi",
-   "published": "2026-11-15T07:19:52Z",
-   "image": null,
-   "hospitals": [
-    "Kocaeli Şehir Hastanesi"
-   ]
-  },
-  {
-   "id": "5d456df3065f62f5",
-   "title": "KOÜ Hastanesi’ni de kapsıyor: Başhekim seçimi ve mali takipte yeni düzenleme",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV2VrSnVNdkxybGZwbXdFOEhmY0tRZ0lXaV95amx1TE52T1llUXJsbjE0ZzNLNHZ6QjJrZ1BOMklqWmMzSnpZSC1pT1d5WHlVMXkzeThSamp1eklxNXljVVJXR0NOUkcwaXJJMVYtZXNXeFZvaFdKQktKSkJkRnNXMTJVVWxRd0FmN0xhYWt3Y2ZYRlpjUGVpZDNjai1ibGlUdVBDbzFMeklTODhCV3p6ZlVPblA5VFN5Vjd2MmM5cnJzYXBIN1JSWA?oc=5",
-   "source": "Bağımsız Kocaeli Gazetesi",
-   "published": "2026-11-15T06:21:11Z",
-   "image": null,
-   "hospitals": [
-    "KOÜ Hastanesi"
-   ]
   }
  ]
 }
