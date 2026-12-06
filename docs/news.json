@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-06T10:57:29Z",
+ "updated": "2026-12-06T19:08:41Z",
  "items": [
+  {
+   "id": "c0c5321ca602e09d",
+   "title": "Sakarya ve Kocaeli İçme Suyu İhtiyaçları İçin 8 Milyar TL Yatırım Yapılacak",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WZG1rUlExZmFqT2xsNFNtVGRtdEpTemFpenhoYndTcHFpa2pJckRDZ1hzY3NEc3BPZFFtbkl5ekZhMGxUMG1kOFBaYUxQRzIzLVdITTFBONIBV0FVX3lxTE1WZG1rUlExZmFqT2xsNFNtVGRtdEpTemFpenhoYndTcHFpa2pJckRDZ1hzY3NEc3BPZFFtbkl5ekZhMGxUMG1kOFBaYUxQRzIzLVdITTFBOA?oc=5",
+   "source": "Mersin Haber",
+   "published": "2026-12-06T16:13:00Z",
+   "image": null,
+   "hospitals": []
+  },
   {
    "id": "5b4f96895d3e1c55",
    "title": "Kocaeli’ye iki yeni ortaokul yapılacak! 64 derslik için ihale tarihi belli oldu",
@@ -8,6 +18,26 @@
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWGNvbFlqbXZOSDRVSTlRWnFQbkdTNnB2dU5jcWR3UzFZQmh0ZGV4QktXVG1TaEhNdW96c0tKa015elJDY3IyQVVEakNkSUVkTWhqdU5JZlZaX2lJbmU3NF9OSUtJNGJWRUZtZ1BmR00yTlpQQVkwanNuRlNIUkxyWWFqc1k0cXRwNml5Nk5JaERraEVZRmtKNGRLRmJ5Y2NVOFdvWXg5cmZOMmFuNFV5M1YwLWJiYjQwaHB1d0FwWXVBbjjSAcgBQVVfeXFMT1RxMV8yV2dreDI5eXMwNDczODlaTk5lOGkyTDlXZzhlc1pOaHlLRzRDR2d3RDBpbTczMTJrczlnb18yZWhaYjhORHNTUnE1aFpFczlOOXVtbnR0YWx5cm10aUxGc2VjNi1lcjRLbUV5WmYxZmN2WkxTeWE1ZTI0UE9wRGJXX2NYdVpUQmp2d2hfYm1rM2N6S0ZKQ2ZLc2hVejN2dG9OYjh6WDhXSE5kTndlU2VwNDE5di1JTFVoY3N4OWNNUXVuUW4?oc=5",
    "source": "Çağdaş Kocaeli Gazetesi",
    "published": "2026-12-06T08:40:00Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "98b74c6f9db40600",
+   "title": "Kocaeli’ye iki yeni ortaokul yapılacak!",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNVNIR2E2YUZlalc5TG9PV09DWTExa3k2THBPTVg4WGlkYWh2eTlTMmc1c1g5VzdsUnl0SFdKN2ZWWFB5aTRlbHM3NVRuYmZYY1dCRmoya0tJMHpISXhmZnYxb18zRUtRUlRfY2U4M29jS3JlRnp3eUhob2hIXzBkbHNZaERnWHJWb3R3WkFaOWcxMk5Yb2dISWdESjVuR0J5YXloOA?oc=5",
+   "source": "Nokta Gazetesi",
+   "published": "2026-12-06T08:03:23Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "cb824b28e310dc64",
+   "title": "Kocaeli İl Müftülüğü 3 ilçede personel alacak! İşte görev yapılacak camiler ve başvuru şartları",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYVhyUndWeVM3UkFiN0FZTktoSjF2amx0OXpOREcxWEZpMmFWcFFYUmQxbFozYk1ycXdDQzY5SG5GZ0ZTTmt5RHVlWFFFVWNRMFRGQnA1aDQ2d0xIYjM0Z1FNVmZaeUtsWXd1RDMtNXpUY3hMQU1WT29vSjl3X2RVaGtMQjEtVTlsNFJKTTdWcTlkeXVYQVlfR1Qwc2ZLdDNMamhTX2M2NUNfQ08zVXNRVVNaa2hnQnBVemRGemtMNi1jQUEtcG1kVlB0cVNIUEE0ZFhhZmItbS1xbHVU0gHiAUFVX3lxTE5TcExTU2I5TTA4Ty1HZjRoZmNjQTZUQmRDQnpFUWVlWkdGQmpYQlJ6aXFXTFF2V0FzNUVGNUw1SW56V2U4aDJ6cEVUQTk3ZFFHd0FHVkJ4eEJhR3lrT2ZlbG43SE5JOWR4RUpwZVRUTmtaUTBZQm4yS0JfTTlxMnFxdzNacjN5UmRYUnNKWm9QVnJPMzZ1b1dqN1U5ZVppd3JydExhNEZoVlhMUDUzNkdJNm1CbUJFbVZSVkRnLUpfOWNVNTQ0Sl85R211c2YwbzNJNlRORGxZMTJpUXhsSlZ0amc?oc=5",
+   "source": "Kocaeli Gazetesi",
+   "published": "2026-12-06T07:57:00Z",
    "image": null,
    "hospitals": []
   },
@@ -456,6 +486,18 @@
    "published": "2026-12-04T08:38:36Z",
    "image": null,
    "hospitals": []
+  },
+  {
+   "id": "f8e9a5de4d946c77",
+   "title": "Gölcük Necati Çelik Devlet Hastanesi, Sağlık Bakanlığı incelemesinden 100 puan aldı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRVJOTHZRRkViUktVaGhLNVNzOGpnbXpIQXlWeTFkb0Nyb1FjM1JjREg5a0tDMWJJNmctRnU4SVFSZEFJRDF6T3Z3U3pfcXRGSVAxekN0aDVRUWZjMTh2bmVUOXFfMWYtZ2NiOFVIaGpyMlFMbGhfZG1GMm1WMm5ncGFoby1wX0RWQ0JIa3YzV3FUdDdQSDJv0gGTAUFVX3lxTE5LYTExV0pybzR5YVFUNWs4WGJDUFRwak1zWEx1SGpwa1VxYVNoMk9hcFJmRnVRYzQxM2hMOThEWkFkYXRqZWpxZ1ZzSVdGdlEySkY3Z2R6dWdGZUktZENib08tOGlwZloxa1MyLTVvUEhfMUJHSHRYaS1IWXdXOFN5RDlSQWM4dGNYU0tOYTBESmFVTQ?oc=5",
+   "source": "Haberler",
+   "published": "2026-12-04T08:38:36Z",
+   "image": null,
+   "hospitals": [
+    "Gölcük Necati Çelik DH"
+   ]
   },
   {
    "id": "e8e36649306e6e7b",
@@ -4359,48 +4401,6 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ0R3Y3kwYXBKbHpOMEgyVno5SkVGQmNjcU9zSFctQ2xBdHJsYW01LXJEUElmUGdYX2dyM3FiWTd3Mzl3YjFuTFFIS3BSdDFYV3lWOVVKV1U2UXpBRUdXVEp2WXZ5Wm1xaUlaZHFtRFh4SmdIZGdreXMtdEQ5cng4THdDcllESllGWDc1MFJBZ2pXbEdUNEE?oc=5",
    "source": "Özgün Kocaeli Gazetesi",
    "published": "2026-11-17T06:28:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "3b5175bbf6e2239e",
-   "title": "Gölcük Devlet Hastanesi kantini 1,7 milyon liradan ihaleye çıkıyor",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUmFFdXhFX21vcjRjZ1hKZHlsY2pxZmFFRDBHbW8wajhPaDdCczBPZG0tTVM0enk4Q0JCdWw1eDZhZWFOWkJfbC1LY2NEYkI5aHJVcGhyTUpnc1JoemFPVEhvSzZRYnYzcTZTSUdacXRHRWlvV0l1VTQxS1R4bXlWXzkxb3d0MXQ5NjNXUFRlTmVHMUk4V1Y0ZEhlUEF0RGZUSDQyUkVnVDFpbEQ3LXRVdlBQTTU?oc=5",
-   "source": "Bağımsız Kocaeli Gazetesi",
-   "published": "2026-11-17T06:12:35Z",
-   "image": null,
-   "hospitals": [
-    "Gölcük Necati Çelik DH"
-   ]
-  },
-  {
-   "id": "2b49f058ea837879",
-   "title": "Kocaeli'ye yeni hastaneler geliyor! Hülagü 5 ilçedeki sağlık yatırımlarını açıkladı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNLaU1RLTh0QUxnLWhPTkdmRWt4RE4yNkliLW5MRE8tSUZ4aXlEanRMZzNWeU1oLVFYWUpOZkZOYVJrOWI1VHRRaEVqWURsS1ZPcUlaMXJ1aUJZeDIxTGIzMUR6Y1F0QVk2TFZxNmhBQlhTMjdsbmk2MnpuZXNLS2pEQUFYWldsQkUtS1ZBeDZsM3k4aHN6VlpLYkdhOHBESGgxcElIQzU4SHFwQ0VF?oc=5",
-   "source": "Kocaeli TV",
-   "published": "2026-11-17T06:01:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "ccf7a32288c9f548",
-   "title": "Kocaeli'ye Yeni Hastaneler Geliyor! Hülagü İlçe İlçe Sağlık Yatırımlarını Açıkladı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSkpIUUl4YlNURmt4ZlZYeWFleGJSSlIwVHhtRDFiZW1PTnNCVEdxaWhiRmNtcVNZQUNHUERhdVlXeHNIaXBRcEpnWFpTaEVMcnpvbHI5NGZTUUlKeWZsdnJEVEtOXzlPLUpmOEMzeFN3dEFaZjJGc0pyUlpzR0txWUJvSjFDeGVxNDV3UVpLRjJOdExBb3drMjVqdXRZQXRCRjJ5OVgwbFZ0MUlyM1FUQnFGZk9taExhMFE?oc=5",
-   "source": "Bugün Kocaeli Gazetesi",
-   "published": "2026-11-17T05:43:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "2f811a34590684e3",
-   "title": "Kocaeli'deki hastanenin sancı odasında neler oldu? Doktor hakkında inceleme istedi",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdTc0cnhncmxqWi1ab2tJQU9WUUlrMjFtYnprbWZEUEJGb1J2X2t0bGpNLXFiVHU2VGtkeDdyMFBqaU92UVpELUhPdmp1ZzJSN2ljQXpQNVpFREFYaXI2TEJMV3BHYXUyTWp5XzhBLWQ5ZjZXOGItSFc5S1ItVUJIM0N0cXAtUmdJa1VXUnBEVEpvMkQwR3JUMWlUZWtMdGpKbTBNUlVuLWh5UzlxM19lR05DOUM5S2M0VUF3WGxUT0tqZk8xQ3R1ZXFRWkY?oc=5",
-   "source": "Kocaeli Barış Gazetesi",
-   "published": "2026-11-17T05:21:16Z",
    "image": null,
    "hospitals": []
   }
