@@ -1,6 +1,152 @@
 {
- "updated": "2026-12-07T09:56:09Z",
+ "updated": "2026-12-07T23:40:12Z",
  "items": [
+  {
+   "id": "e9e0255fd7d4a5fb",
+   "title": "Körfez Devlet Hastanesi Ek Hizmet Binasına İnceleme Ziyareti",
+   "summary": null,
+   "link": "https://kocaeliism.saglik.gov.tr/TR-399770/korfez-devlet-hastanesi-ek-hizmet-binasina-inceleme-ziyareti.html",
+   "source": "Kocaeli İl Sağlık Müdürlüğü",
+   "published": "2026-12-07T23:40:12Z",
+   "image": null,
+   "hospitals": [
+    "Körfez Devlet Hastanesi"
+   ]
+  },
+  {
+   "id": "0fdfed9da86fdfe5",
+   "title": "Darıca Farabi'den bir ilk: Meme kanseri tedavisinde yeni yöntem!",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVXBRLUxwLVk2eHZKM3F5MDZKclhfdU5lWEZhWXFFRU5zbGN3MjFpcHN2SVhXcVhxVlpEVnRkTW5hd2xvajBtMDlZeTBDcDJaX2ZxaTBJZFJwNTRNWmthbUo1OUh3cjFxMXduREQ5VDJENjlxYW90M1h4eVdkbWpqbDFvREVZR1pmSmswWmpLMHR4T01KRG5zZkNxZDRjLVFqOHhB?oc=5",
+   "source": "Darıca Gazetesi",
+   "published": "2026-12-07T21:50:45Z",
+   "image": null,
+   "hospitals": [
+    "Darıca Farabi EAH"
+   ]
+  },
+  {
+   "id": "459fdf5c937d3551",
+   "title": "Kocaeli Üniversitesi Hastanesi Yemek Listesi 8 Aralık 2026 Salı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcVdwbGJCUlFTVmhjUGtjbGx2bXNNcG1ldnFLZTZFRl9EMlBGOHZxS0otWGJuajZzZlc3dUhBcGJ6eGY5cjJlcHVFN2ZNaVU0aW82YWZyNnExd2pSeGhSXzFGVm5SRVpwRThIbEJQUk1kM1N6UWtyckh1V19MN1pYMFYwVmFNT2lfLVhUZjFWVEtfUFZyMDJMR2k2MA?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-12-07T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "KOÜ Hastanesi"
+   ]
+  },
+  {
+   "id": "453e287f18112f4d",
+   "title": "Kocaeli Şehir Hastanesi Yemek Listesi 8 Aralık 2026 Salı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdElWNkFNQVRfU2pWek43RUpXNFB4VTY1cm5HMmNXMmtVeFR2czZZVGhqSFdhaTYxVDBYc0tsVEw5dEVhWUQ1dVpSdkxkSUlkdmNFVWpBVmFyTzJ1Y1I5WEtTRWJnNk5HVmQxQmNyRzkyVnFZcnBIdV9GN05NSmRZZmRvc1p5XzJQamhVbFVFOENRdw?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-12-07T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "Kocaeli Şehir Hastanesi"
+   ]
+  },
+  {
+   "id": "035322ca63118cd7",
+   "title": "İzmit Seka Devlet Hastanesi Yemek Listesi 8 Aralık 2026 Salı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPclEzazgtU2FKc3NxOWNETHgyTW1RQTRqd2R2NWZIbUl5OHFtVC1MeFdDSUVyV0pjQmN5cGduX2tfMWVScTZ2SVZ4TDdDcEpaT0pHTno2T1RDNlh6dmgxOE4yYUFKTVFOclNNVTFuS09UUHJpT3l2SVNBNzFtMEtqZ2l0SHNBSTF6WUJHUWs0bnRQYk44bTNJ?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-12-07T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "SEKA Devlet Hastanesi"
+   ]
+  },
+  {
+   "id": "52c8159ecffce4c9",
+   "title": "Derince Eğitim ve Araştırma Hastanesi Yemek Listesi 8 Aralık 2026 Salı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1YxWFVTaURkcDBPWDViVnpQeEJyZ2FLU2MtdDcyT0ZjYlNraC1QOTNKQkJGZ1B2Mmpyd0RXb0VFck5zZEQ4WTdpdlBIQl9wbVlUaTFVczFZcUdQVjdPLU1SNzQyNk9qcHJ1Qi1yMlZJN0xfbVE5WWhTOWwzaHEtZXJuYmV4NGNsNHc2Z2hQckc5dlluT2NDYkx1XzRHUk41bFNFRw?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-12-07T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "Derince EAH"
+   ]
+  },
+  {
+   "id": "9e282e751b1442e7",
+   "title": "Gebze Fatih Devlet Hastanesi Yemek Listesi 8 Aralık 2026 Salı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFhuSGNKRjJRNHBXakJIYmJpNlZDRVlVN0JWT19hRHdRY0FaNmhtOG9uN0JHeEIxWDVPR2ZKT0dGN3U4aTFFVkRYWmJweTl1NXNLUW5wN1hubkhxRmpqdm45bmxBMEcwN1Rxak5uamlRRk1GeFdzektNd19XNGw2ZzlwdG05aXZOdGxNd3p6eFVXM0FrMXQwRw?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-12-07T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "Gebze Fatih Devlet Hastanesi"
+   ]
+  },
+  {
+   "id": "dbba86a3986f79bf",
+   "title": "Körfez’de Ev Yangını! 76 Yaşındaki Adam Hastaneye Kaldırıldı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTVB0X054WFlJYmQ4d1o5WHJnb1hlQXJqYUxnd2FxQ2laNENDYVA0RW54NWRRbVZ1VzFJdktJU2pkeUJIUGZQdVdWS25ndzNoZVhwU1JpSmhoNVNKVWlIWjFoVXJQbVJHUzJiaXRyOVB0WTV2MDdDU3FRcGFIZFN3OUYxVWRzV25MUDR5VWU4UG4?oc=5",
+   "source": "Kocaeli TV",
+   "published": "2026-12-07T20:16:00Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "a3b1436bfdb4b87e",
+   "title": "Kocaeli'de sobadan çıkan yangın korkuttu! 76 yaşındaki adam hastaneye kaldırıldı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMWNSX1NjOEZLMl9DUHdRb2NOZm42cVhIUVhiNTB0RXJmcm9aYmhaVW9hTkpncVhSaXhHSGhYVk90MjVmRlVUSERqOG5OYWc1UzRsQVgxZ2JaNF9RN1R0ekpxaVFEOGk0NnB1dE5TMlRLTjNOM1VOa0FmNFAwaW9mcDhNY0hXcWk0S3ZhMXJTakxrcW5HTlE2aHBhc05NQ0w0OTBKdC1IaVBDSUpqLVd5aG4wa2ttSnl1YmItel83dGhWRV9rb0NKbtIByAFBVV95cUxOMWNSX1NjOEZLMl9DUHdRb2NOZm42cVhIUVhiNTB0RXJmcm9aYmhaVW9hTkpncVhSaXhHSGhYVk90MjVmRlVUSERqOG5OYWc1UzRsQVgxZ2JaNF9RN1R0ekpxaVFEOGk0NnB1dE5TMlRLTjNOM1VOa0FmNFAwaW9mcDhNY0hXcWk0S3ZhMXJTakxrcW5HTlE2aHBhc05NQ0w0OTBKdC1IaVBDSUpqLVd5aG4wa2ttSnl1YmItel83dGhWRV9rb0NKbg?oc=5",
+   "source": "Bursada Bugün",
+   "published": "2026-12-07T19:57:18Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "9b5d402b731bde34",
+   "title": "Kocaeli Körfez'deki yangında yüzü ve elleri yanan yaşlı adam hastaneye kaldırıldı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTDZtRzh4SnJhbXYwc0VjRFhEejlIYmh5d2RDVjVYWXB0LUNiWWNvTVdxX2tSbEZVc0pnVWNXWW1ELWNtQ2pxN21UMWp1OW5kdnFBaTNjU01HZzN2X0ZBZDREMFRFeWVPQzlEakY1MVk2VkdRV24zY3pPcWJGaWNJY0pfWE4xS3BmeWNsSV9oZzBtdUc0V2x3X0RLWdIBmwFBVV95cUxOTDZtRzh4SnJhbXYwc0VjRFhEejlIYmh5d2RDVjVYWXB0LUNiWWNvTVdxX2tSbEZVc0pnVWNXWW1ELWNtQ2pxN21UMWp1OW5kdnFBaTNjU01HZzN2X0ZBZDREMFRFeWVPQzlEakY1MVk2VkdRV24zY3pPcWJGaWNJY0pfWE4xS3BmeWNsSV9oZzBtdUc0V2x3X0RLWQ?oc=5",
+   "source": "Son Dakika",
+   "published": "2026-12-07T19:54:59Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "3ddc2e857c13f1f2",
+   "title": "Kartepe Teleferik 8 Aralık’ta Kapalı Mı, Ne Zaman Açılacak?",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yUEx5aEs5WkNDUlQ3OXdldzcydm9NWEYtd3Jpc3Jqb1lUTmw5WDZrX2VwWE94d0FDTDBxQjR6ZzdxelBDMHMza1Zfb2NvbTNFdC1XZEFuaTc4dU8yX05RbGx2SU9qRVcybWFHUEo1a1oyeTQ?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-12-07T17:16:00Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "adf9d92914105b67",
+   "title": "Diyarbakır İl Sağlık Müdürü Emre Asiltürk 112 Acil Servis çalışanlarını ziyaret etti",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQkxhMXZUbDlhTWFzdG1ScFFRT0xoNldReGwtTy12WUlzNGhSWENwS2lRdkNMRTEwbFNqN1I4bzZ4Vy1reS13enRqcWF0cjJHajNLSklvRmZIdmRKM0xob3pycldZeDZPYk8zM1pjQmdyLVRneWlyVDhxS1duOUZxSHBjeEFWeWZydlNkNEo3VmRHYkh4a3hqMDM0QWpLNnpYZUJMN21nRkY5ZGV4RWE4cEtZal9xbTgyWUE?oc=5",
+   "source": "Haber Sunum",
+   "published": "2026-12-07T13:25:17Z",
+   "image": null,
+   "hospitals": [
+    "İl Sağlık Müdürlüğü"
+   ]
+  },
+  {
+   "id": "c8c05722f8e36122",
+   "title": "Kocaeli’de iki ilçeye yeni okul müjdesi! Toplam 48 derslik yapılacak",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb2J2RmloWUYtcWtjNnhxVGd4dzN2TUlvckxvYloxckVvMXF1ZzNlcUJGYUV3RU5xSGxRc01MN2JwQV9lRFNiM3dSd2k5WFlHOE5MaDBoUzh2R1ZKU2d1WFZaOUw4LUhheF9zRXlsVWFBY0h2alFuNm5mREh2WHluaUVDNjY2bFFZQVNvUVVBRDRuckszaG1YSmdodml4cXRXbDZGbzRoZEg4RGFxeGc?oc=5",
+   "source": "İlke Kocaeli",
+   "published": "2026-12-07T10:56:07Z",
+   "image": null,
+   "hospitals": []
+  },
   {
    "id": "595f7642508c22d1",
    "title": "Kocaeli’de 50 bin ton tuz stokuyla kar mesaisi! Öncelik hastane ve zirve yollarında",
@@ -8,6 +154,16 @@
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeHAySzdoTXVoVERMZmJ2MXcwby1ydzZkNkl3aEdXQjVjWGxTNEdXLW9XY0ZVSXdOVjlkb0xQRzl1SnJudjB5Ym5fNGtZRE5oNmpnM3ZtZ0l2WHRBazlaSTVKMzBGNVZDbDl3NWhUU3JWZHRGLVQzOHY4MHBScmVtc2VGNnpUZVYtcnZjVVZWeF9ScGNuWXpSMjdyX04za1k5T3N3YVpaNWNHZ3BDQ0JHcHlaWEo4Uy1kNjU2XzlCa3BCVS1HWTYwVERUWmFtbFloTEhBc0tJa0p2YnNqbktv?oc=5",
    "source": "Nokta Gazetesi",
    "published": "2026-12-07T09:43:04Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "f74cdab556d35e27",
+   "title": "Darıca Hastanesi’nde bir ilk: dakikalar içinde uygulanıyor",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR0VRR2tRaVZoRHRyTUt1cW1oMllkanNDSmdGNTh2blhJNnZrVFEzVTJ0SzhMVlo5a1JOeDdmZTh4UkdvcG0xM085UVIxaWh6SEcyWjVMTmlYRUtiaXpNZEZHYzFENWJnTVR1MGZ4WHgxVlBCbnhFRXlpYnJOeE41WHpnQnd6bm83Y19EalZhQ3BIQXFYY05rUy1WZDVXUTV5OGszdXdFeFZGU2fSAasBQVVfeXFMUEdFUUdrUWlWaER0ck1LdXFtaDJZZGpzQ0pnRjU4dm5YSTZ2a1RRM1UydEs4TFZaOWtSTng3ZmU4eFJHb3BtMTNPOVFSMWloekhHMlo1TE5pWEVLYml6TWRGR2MxRDViZ01UdTBmeFh4MVZQQm54RUV5aWJyTnhONVh6Z0J3em5vN2NfRGpWYUNwSEFxWGNOa1MtVmQ1V1E1eThrM3V3RXhWRlNn?oc=5",
+   "source": "Özgür Kocaeli",
+   "published": "2026-12-07T09:43:00Z",
    "image": null,
    "hospitals": []
   },
@@ -20,6 +176,18 @@
    "published": "2026-12-07T08:54:00Z",
    "image": null,
    "hospitals": []
+  },
+  {
+   "id": "93e2ad6ca10ca048",
+   "title": "Gebze Fatih Devlet Hastanesi’ne nükleer tıp ünitesi kuruluyor!",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSWpVTFhSMGZjTEZRZkFwRHUwYUJOaVVtZ1otRHBtWHh0XzRybnkwSTJpQU0yTXV4VmVXU0JRUDcwU0k5RG5pai0tWHdiTG50NkF1Tmx2dTNMdWFXMUhyTWFxNVF2emVIN0phS1duSmhzb09EUU40U3MwNEFwaERxZVExd2tOVmxwRklDYXRVUE80SFNHanY3UC10MGMyTkNaWXVfRmY5eDRNbGlNanhFM9IBtgFBVV95cUxQcWI5MFZJNElNSmN1LXI3OFB4Q1MzMXRpSERfTmljaHdIM1NUdnJUNDZxRERYTGNfUzRiN2FXVTVrVU9YTFBiVkJGdC0zTktucDNmczNYcHVMYmpjNFY3ZGpFSGs2dS1rT19INDdZWWhQZF9iWlZfVHJPUDhhRGtNZFgzeUdxcEN1N3RBYkFSbE1VOU5zeFczYmdNelFJS2hWakJqcG1NWmZEZ29BQU5WbEdJLW9tdw?oc=5",
+   "source": "Mavi Marmara Gazetesi",
+   "published": "2026-12-07T06:19:00Z",
+   "image": null,
+   "hospitals": [
+    "Gebze Fatih Devlet Hastanesi"
+   ]
   },
   {
    "id": "d11cb05584b51aa8",
@@ -130,6 +298,16 @@
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYVhyUndWeVM3UkFiN0FZTktoSjF2amx0OXpOREcxWEZpMmFWcFFYUmQxbFozYk1ycXdDQzY5SG5GZ0ZTTmt5RHVlWFFFVWNRMFRGQnA1aDQ2d0xIYjM0Z1FNVmZaeUtsWXd1RDMtNXpUY3hMQU1WT29vSjl3X2RVaGtMQjEtVTlsNFJKTTdWcTlkeXVYQVlfR1Qwc2ZLdDNMamhTX2M2NUNfQ08zVXNRVVNaa2hnQnBVemRGemtMNi1jQUEtcG1kVlB0cVNIUEE0ZFhhZmItbS1xbHVU0gHiAUFVX3lxTE5TcExTU2I5TTA4Ty1HZjRoZmNjQTZUQmRDQnpFUWVlWkdGQmpYQlJ6aXFXTFF2V0FzNUVGNUw1SW56V2U4aDJ6cEVUQTk3ZFFHd0FHVkJ4eEJhR3lrT2ZlbG43SE5JOWR4RUpwZVRUTmtaUTBZQm4yS0JfTTlxMnFxdzNacjN5UmRYUnNKWm9QVnJPMzZ1b1dqN1U5ZVppd3JydExhNEZoVlhMUDUzNkdJNm1CbUJFbVZSVkRnLUpfOWNVNTQ0Sl85R211c2YwbzNJNlRORGxZMTJpUXhsSlZ0amc?oc=5",
    "source": "Kocaeli Gazetesi",
    "published": "2026-12-06T07:57:00Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "b2056257ccd2d190",
+   "title": "İzmit’te otomobil dereye uçtu! 2 kişi hastanelik oldu",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2JLRHdudUhFSjFGb1owbHVfejFXcFBOR3lrUVNEcFB5dVIyRTRiQTRLMnN4ai14WXlKQ3JrS1J5WEp4Skc4dEJuV0NUSFJ2NzJLZGVMWl92VHZxazhLMjcxckJySmhoaTJlaEthNkRxeGRmdng3OXFHQm9HcVpEZVVlVUd5dEhnVUtSckNtTzFSZTN4cEJDeHF3TDhXTVXSAaQBQVVfeXFMTXlpOVREWFpJeV9sMDRmVlZub0xxX1lBNVBmcktBemczQlR3TGZ2eTloU09RcXhyVXItU280TERWbTg3U1BUQVBkM18tZWtieHNYenZDNktIbWJzZkY3dHA1X3BpVmxockRkSVhpc0pmNjRKNmNwbXp4ZVBTdXpjNXdmcnRmaUg3ZDNtal85MTc0elMzZzRoeU5DdHEtcmM2RUJ1TV8?oc=5",
+   "source": "Kocaeli Halk Gazetesi",
+   "published": "2026-12-06T06:43:00Z",
    "image": null,
    "hospitals": []
   },
@@ -4247,170 +4425,6 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45NC1EMnV2LWpHdVpsa1NBQmRwRk9QOWE5Zk9QQXAtel9ibTB2TTV3Y1lTR0tBVWhjLUJ2ZHdfbVBnRVYzX2JkbnpKNUZDajV3bmNLaTlCVXdtM2RJVUo5aXlZenEzV2U1N3Z0SEhFdE16SzhHakHSAX5BVV95cUxOUlVmQlp5cE5fLWRHUlZtNktlVEFHRldDdFhwVHQ2dG4wWHJMYnQ2S2kwanpMemdOYmc5ZVVfbjRXcWF2djlvNmowbU5KR3RVX1E0dklRY0V0emNPUEVzWkhCdnRuU005WG13M055dWJVWGl0MTFVZ2hUNWpMNGc?oc=5",
    "source": "İşte Kocaeli Gazetesi",
    "published": "2026-11-17T09:51:57Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "3f4fe47b3e77e03e",
-   "title": "Kocaeli milletvekili 4 ilçeye devlet hastanesi istedi!",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY3JESXVlTlhxai1aODRUWWlZTkkyNlFCWEh3eTBmdEJWU25EZ3dFMFlFUmpuSUVUbmtPVzZNMTFUdk1YOUdfenRYb1lYaU5lN3NidTJtcmg5LS1iNUJMSG9haGd0OUEtTEFRdklTYUdtcWkxemNXemlENU5qRGw4cFNIMFJQMkFOWFAwM0s4NnBYQUZ4LW1GVG4tTHl1Zjh4TEFUTXpB0gGrAUFVX3lxTE9hRGhBNHJ2VHItMXl4VjJkZXEyTnNFS1ZBYVB0TEwyalFQbGgzX2R0YnBUb1FjNkhORk1nUTV1ekZKR1NfWVJUNUowcUc1RmJXUS1CeDNfSlFOT21EM2VzLXlGYVlzUWxZOEx2S2pOejhkMlg2WlRoNk5UUGwxbGtqS2R4Rno4TEwtOU5TUE9Zay1aNmFDTldwQjdReDBrTGJyblZtcENCTlB2SQ?oc=5",
-   "source": "Kocaeli Gazetesi",
-   "published": "2026-11-17T09:51:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "71885e907a703024",
-   "title": "KANKO: “KOCAELİ’DE HEKİM VE HASTA YATAĞI SAYISI TÜRKİYE ORTALAMASININ YÜZDE 25 GERİSİNDE!”",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWmNOZ1lCRUdTNjZBOVBJeUtiMkdMQzhBOHpkNG5QcGZaV21wRjM2d1NOV0JmMFVRcmEyaG1kbWtNWFNWTVVoRXpEdkJEMXp1LTBTT2dFeGt3bUllblBuQlNQMUVIOHBhUW1KUHhKSDRtMlFLbXRJakZqaEJPb25jTENSWTJyMF94WE9NSndhZGJFclpTaHlFZ0s1SjhFUDZoeWUxYzhzYS1HSkJPVGFyN3VfSktLZFRDY2R2dDAzUVpmQjg?oc=5",
-   "source": "Darıca Gazetesi",
-   "published": "2026-11-17T09:49:01Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "3e16056c0d311045",
-   "title": "Derince’ye 120 yataklı sağlık tesisi geliyor",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOVFPTHB0cDloZ0dNVTd1Y0lWVG5RN0ZaZUlEV1NoVlotaFdnZU9NdzZ4MHZHbTduZmdwa3BQZ1RjbGxhNFA0MHhwSUk4LThqenVOdXptYU50Q1Zrd012Q082NnhVOVBqRW5DQkt5bXVEQVpWWWRpdEsyUjZTVGt3Qg?oc=5",
-   "source": "Bugün Kocaeli Gazetesi",
-   "published": "2026-11-17T09:11:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "9be093f439563d37",
-   "title": "Birinci Basamak Sağlık Yatırımları Yerinde İncelendi",
-   "summary": null,
-   "link": "https://kocaeliism.saglik.gov.tr/TR-398161/birinci-basamak-saglik-yatirimlari-yerinde-incelendi.html",
-   "source": "Kocaeli İl Sağlık Müdürlüğü",
-   "published": "2026-11-17T08:51:12Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "c794e26a1e1b64ca",
-   "title": "Kocaeli’nin Sağlık Yükünü Hafifletecek Öneri: Gebze’ye Şehir Hastanesi",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNm1tSzVwYXhJemI3TjktQnVRQVh3WlIyWGNPTzNHMzFEajFvTXFPNGNvcmlmUzd3U2VQUDFGVDQ4SEJsdDFNQ29mQkNzcWNmN1JoUXBVa1ZLalNPdlFLcTRzOXFaQ3pLRUkzbGx3OS1xel90SGZveGtHcGZQSTF0SjZ4clladlliVG4xajBoVlM0Y0FWQkpka0RPd1BFZFNJNWRVWEFUYWY5VTJyUkxyYjRreVk3VHBZd2fSAb8BQVVfeXFMTjFNdU02bGR6dlo2NDJvYlpKdkFVZ3VWSkZuNzRsN255cDhra2QwZzZmQXRSUXV6N0dYa3RmeFh2WDJTVHpUNTRyMTkxZTdRWGZlTFRERkF3Q0JRYWxRT3NCUU84Nm9RSTJJQWNRS2VmQWJPVExRUWhLaDZxTEJaUm94ZXVjYm9UODF1bUd0eXZBQldjVGthZkRMSUZLWDN4bjNIN2xMMHJFandGLWY1cmdZOW9QWl9UTk5tVW5jc00?oc=5",
-   "source": "Mavi Marmara Gazetesi",
-   "published": "2026-11-17T08:43:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "f46e6fb1a723e7f4",
-   "title": "Kocaeli Üniversitesi Hastanesi'nde hasta yakınından şikâyet: “Doktor sistemde var dedi, röntgen yok dedi!”",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZFhxemlIVTBnalY1QThRc1dRVHNWVkMyUkVFWXE4SHBqbEJ0Y3ZjVlYwaVZaZ01UMHpob01YV0FPUHdOT2gzbDVtNGwyR2lMb3lBTEg3aGVwYmZ1TFdKbUhmeFE0a3FRS1Q3dnE1M1h6MEw1bDlYVTNhLUs5RmNzZFlKLWFycnB2QWdobkJ4RDROX0dHVXAzeTJjanlBTjNUakJuSjZleVlhYUc2VXc4MFZQOWc1dU41cGx0OVJIYW9QdFd3QkNscTYyaEMzZ2c1RHpSdzlNRXB6aGwwMHNiMWNVSU_SAeoBQVVfeXFMTTduXzlYQlRTWGpuRVhCZVNySE5jYVEtYnFZWDFraWVWM2lBLWJJMnBXRHZ5QmxmOG1XZmlleXBNSVY1Qm9vak0wZmppUFVMZFZyS1FCM2VMcjRvZ1VXSXRiSkZpU2RBUHFBeEF3LXFkM2xJUTBiZ0FpanNpdktDTTFvT1BlOUZQeVloMnpkdnppTThyNTZkSWU5NDRZWTRnMDVuN1d5Y0s4ZDhKT21PMkhUMGhLWWx0R3JSLTdNZEYzZUg1emQ5WXlpZEJSXy0zTHJTbVdyczNURXNrZ1dWaG8wZzZ2RWY4Ui1B?oc=5",
-   "source": "Kocaeli Gazetesi",
-   "published": "2026-11-17T08:22:00Z",
-   "image": null,
-   "hospitals": [
-    "KOÜ Hastanesi"
-   ]
-  },
-  {
-   "id": "a1fde3e93d68b7fb",
-   "title": "Derince’de 120 Yataklı Sağlık Tesisinde İnşaat Yüzde 40’a Ulaştı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbHRCNEdqbHBaaG9sWUhId04ydjJhMlB5LXprZTZHdDdVWXRMVmlCNlE2TFFSY1lNTUpoZHozWGcwZ2pBZFlQQjhwUllURkMtenpoNlhfRjlKVTgxQ3dRLUhJcEFsRGU1WUhrRTQyNUxyZExuOWl1VW9KOVZFck9YS01PcklBZGl1TXg0UVdaS1EydGhGOWJV?oc=5",
-   "source": "RayHaber",
-   "published": "2026-11-17T08:19:36Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "8baa6c41f554e99e",
-   "title": "Derince yeni sağlık tesisi | Derince’deki yeni sağlık tesisinde ilerleme yüzde 40 | İşte Kocaeli",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KQVNmS19teWxWLVRoTUVDYVd3VUJjVkdQd0pKVUx6MGZSRldIRlB2X00yNkVUUzkwcVRZNTAyRVhPeXZPUXFpZVgyOVdmN0hwZ1VMa09aaElOSWxMSnZxcTc1R1ZRdjg0b2hDZ0hkVdIBd0FVX3lxTFB3TEZZYVB4cm9qbkI0aUMxUUFsWFdnRUtlVzlYZXhKUXVoVV9vd1pIeDJDaDRjWjFkVk1KZjVyRUJKX2J5Mk1RYjVmanZKNnlscUstSGtYSEI2aE8ybzdka2FhZ2VoYnBUVV9yUERvVUZ1T0xFMFQ4?oc=5",
-   "source": "İşte Kocaeli Gazetesi",
-   "published": "2026-11-17T07:50:26Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "e0a270a35ac8e58f",
-   "title": "Gergerlioğlu Meclis'i ayağa kaldırdı: \"Kocaeli Şehir Hastanesi uğruna İzmit'teki hastaneler feda edildi!\"",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQ0pXWjJmYV9wTmVCVkJDUks2QXBya3ZhY01uMlM4VG1xY0pVTWxzU0x0dm1qVl9tRzZfMUJ5YUJkMjZWU1lJbWF4RkxoUEtIZV96Qkd1ejVWZ2h2LUNnbW52dHZDamRQdWw4VHpER2E3TU5tdkgydE44NktScU9QSk1mR2E4c25Wd2VmY05JZGdxSTF3TVAwTnl4dGUyc1Q1OHVXaWdaOE5qMzQyMy1OZHFGRllTbldDWmt5bXZtNWZqRDh5SDBqekNmeC1iZnVZQmQ4TjJ5RkfSAd4BQVVfeXFMT0d6N0d2YU5tUDNTVmxTTFB0Q3J2NG1VZjJiZ3lCZkJVeUVGNkRzYmszNlNUaGtwLWdzMWxTTGRYQlJ5S1Vib3ZYNUdsWHJ4VEprOVJENWx6Vi13Y3psN0FxdEh5UEVKdUdYQzZoLU8tbm5ha3RQel9QcWl0bUkyeG4xUkFEZzdDaHdtbU9DWC1xbFR5NHFweDdjLXdvSjRUcFdHMV9Fb3I3ckgxY2EwVzFIVzZlUEVZWUthbzB6MmxVY29QRklFQXNyZGJSbzRqUFRuQ0JUenJkcmtZUFNR?oc=5",
-   "source": "Ses Kocaeli Gazetesi",
-   "published": "2026-11-17T07:49:00Z",
-   "image": null,
-   "hospitals": [
-    "Kocaeli Şehir Hastanesi"
-   ]
-  },
-  {
-   "id": "473932936c3262c5",
-   "title": "Derince'den Şehir Hastanesi'ne aktarmasız giden otobüsler",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdFlVdEQ0RElScEk1OUpBbFYyV05EaUVLX2Z1QlkxYTBKUnh2N0xZem9zMlk0bkhKN3JMeTh3RzJxRF82X0xHNGxpZlJlTU1OaU5PMWs1eEg0U3FXdlhuaWJZREdRdm1NY1BLM1RHM3MzQnR2OUdIVXdZcVBxSzhFem4wUTRqWjlOa2dMUlM1MEE?oc=5",
-   "source": "Özgün Kocaeli Gazetesi",
-   "published": "2026-11-17T07:40:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "af2f13743317b545",
-   "title": "Derince’de 120 Yataklı Sağlık Tesisinde İlerleme Yüzde 40’a Ulaştı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdHMwQ2N3ZENZZS1JbnNFQzhSZnNSSTEtMlh1M2lubjJoUHZBZ3RXSDFwSVNFZ0RtODRieFJacVpfd1lacEVqSDR2Q3JaOFFHNHloa0ZEbGhpM2QtOGtXY19VNEYwTDBFMmR3czRSMFB2Y1RFemdzSzBzSS1aQ2tvM3FtdEtsdzVQZ3ExN3ljZ1d3TTFVZFBmODdxYw?oc=5",
-   "source": "www.tireboluhaber.net",
-   "published": "2026-11-17T07:35:03Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "c0494674560d406a",
-   "title": "Derince’de yeni sağlık tesisinin inşaatında ilerleme yüzde 40’a ulaştı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLVRtTDliVGZoYnB1SHNteWlpYV90UU5pR2dpY3ljVVo4ZjdsUV9iX0l0ak53dXRXWVY3V2huejhNYlJZczVuUERkMjNMejFvQXhHY3U5WVRCaS1iLVdwbjlLMUxLT1lmdkxSNHctNU1xcnVjMEJFYWtyaWdiNTByTE1BM2E5eDRKdGxmNGVYaGtLX19kMkRTYndfZmNSUWRjRVVmWUFUMWVTTVdHY1BqMA?oc=5",
-   "source": "İlke Kocaeli",
-   "published": "2026-11-17T07:30:49Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "7072afefef103201",
-   "title": "Derince'de 120 yataklı sağlık tesisinde çalışmalar yüzde 40'a ulaştı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbExlaGV0TmthSTNtT1V2dVRvOExuTDE3b3NIRjRLM1R4ZUpzLXc4ZmMtbWVGUURfSUE3SUh0aXhQUzAtRVhZNWgyZVN6LUxONG9oUGhmUXdlUnd2TzZEbE5CLUFqc0RIV3J5cVRteUZGRFVLbG15b216NmNEdmIxRmNHSHV5WWlEcWowc21VbktwX3RySTBkSDhidmpKbTVoVkZpd2J2M0RTeEp0eGNlbWlMR3JPcFQ50gG-AUFVX3lxTFBsSThiczlNeV9vT0IxYlJTUXVlQlhsM2hfM0xxTmw2Z2c1aTlmTnRYRDBjZDg1ODdEVzhLRWtzN1d4UlVkM1JlbmhhRjY2ZDJuOE1GNjhIVXhfb05wMzFjWDlTWFJZYlF2bU42ejVaVGJxMVlZZkpSaXk1Y2JkRXViRXNHY3BnU1R4WmdJMlFRQ0drS3lZblZNSmxaOGNGLXFvUnNQNGtOa0dPYXNNdXB4R0FDLWdNYlI0b0szZ0E?oc=5",
-   "source": "Mavi Marmara Gazetesi",
-   "published": "2026-11-17T07:30:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "34643c993d580e22",
-   "title": "Kocaeli Derince'de 120 yataklı sağlık tesisinin inşaatı yüzde 40 seviyesine ulaştı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONFdxRVk4aXprOTRyc254cHQybGFySnBselJ6aVVwQmFxeWY0eFhWMlNxSnduakRwYUpqU2NVbFFwVG1vbEgwN09iRGNwRU9zVXVoNUdWNk1kZkdqU25wTHhnTXJpMW5oYVItZGwzRlJGQmlNd0k2NFQ1YTN4ZXJUenNuUkFfQmZ0amxqLWVGOHo0T3RwcXp2bmZFenczc2dW0gGcAUFVX3lxTE8yamVyMlhvbEhNWjZUUFhHcU83LUJqeHB2U2JmQlBFdTNvVy00cUx5VVJwWHc2dnRZVHhTckdTVHN4dXVobW1HTml0aW9BY001bVJjMTFWWi1kd2lOUGZVZ1ZfMTVNUEg5cWd0eFJEaU9ucEtGZ0JaUWxKWXNReXo3d0dVSThQalIzZHEtUzBkWUxab0h1anp0U0NVNA?oc=5",
-   "source": "Son Dakika",
-   "published": "2026-11-17T07:14:04Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "0ec3856e076b7fba",
-   "title": "Kocaeli'de sağlık tesisi inşaatında ilerleme yüzde 40'a ulaştı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSkJ2Q3R4dG8wMUtmcExaajRjNFJKckxrRTcwd2FsN0RtZUxFQ3RsaGpyX2xPT190aTVIM0g3SGZNNHV4V3VxcDhsaFJlaDZwY1lYX1BhQVVVRWVZNllIaVFyNTBUMFVPUFBNQmZaQjcxZmJYU0pVc0hfUjZhdWFhUE9aUmU5OFgtMVRtLXhPd01yR0pyTGZ3aWVDN1RMWVdUcUQwTVl0aXI?oc=5",
-   "source": "Milliyet",
-   "published": "2026-11-17T07:10:43Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "8064669355d74db1",
-   "title": "Kocaeli Derince'de 120 yataklı sağlık tesisi inşaatının yüzde 40'ı tamamlandı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM2dObTNlZkRXR0JrRC1md3lFMWk3Tk11ajNXaGR5c2drcVozUWd0V3ZvYkl2RUJ4RmJjdmVJOVk3Q3BxUHdCNWUtNGp5cGhUVE90c3A1Zy1hV0xZQXptR3cwVG1xd01XRk9LTVBGWHBmYUthUVVmMlJpWHIwV3FpbzVCdlZmQWNfQ2ZSZTFBZnFTSWV60gGUAUFVX3lxTE8zZ05tM2VmRFdHQmtELWZ3eUUxaTdOTXVqM1doZHlzZ2txWjNRZ3RXdm9iSXZFQnhGYmN2ZUk5WTdDcHFQd0I1ZS00anlwaFRUT3RzcDVnLWFXTFlBem1HdzBUbXF3TVdGT0tNUEZYcGZhS2FRVWYyUmlYcjBXcWlvNUJ2VmZBY19DZlJlMUFmcVNJZXo?oc=5",
-   "source": "Haberler",
-   "published": "2026-11-17T07:10:38Z",
    "image": null,
    "hospitals": []
   }
