@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-07T01:11:44Z",
+ "updated": "2026-12-07T09:56:09Z",
  "items": [
+  {
+   "id": "595f7642508c22d1",
+   "title": "Kocaeli’de 50 bin ton tuz stokuyla kar mesaisi! Öncelik hastane ve zirve yollarında",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeHAySzdoTXVoVERMZmJ2MXcwby1ydzZkNkl3aEdXQjVjWGxTNEdXLW9XY0ZVSXdOVjlkb0xQRzl1SnJudjB5Ym5fNGtZRE5oNmpnM3ZtZ0l2WHRBazlaSTVKMzBGNVZDbDl3NWhUU3JWZHRGLVQzOHY4MHBScmVtc2VGNnpUZVYtcnZjVVZWeF9ScGNuWXpSMjdyX04za1k5T3N3YVpaNWNHZ3BDQ0JHcHlaWEo4Uy1kNjU2XzlCa3BCVS1HWTYwVERUWmFtbFloTEhBc0tJa0p2YnNqbktv?oc=5",
+   "source": "Nokta Gazetesi",
+   "published": "2026-12-07T09:43:04Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "f793151ad28f0a8c",
+   "title": "Hadi komşu, açıl artık! Kocaeli’nin gözü Sakarya Şehir Hastanesi’nde",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSVJnTXFVS3ZCVTJxN3l3bGU5RTh3NHNYcjFoQS00MTJaRHZmXzdSamRtSVhVa2VnY3hyZHgtaVVnRThIbXM1RW81NEU2ZHA2UDRpY0NQMkswMk83ZHhMcU5TTldORzNIU2MwTWJBai1SeUotRDFMQjItVnU1TXVIOUgyV3k3eW9RQzVJUURXTGF0WmhNNU1MZjZuemZVbFJLaExHNU81SXFOdHU4bHZMRkRveTAxVV9zOXfSAboBQVVfeXFMUElSZ01xVUt2QlUycTd5d2xlOUU4dzRzWHIxaEEtNDEyWkR2Zl83UmpkbUlYVWtlZ2N4cmR4LWlVZ0U4SG1zNUVvNTRFNmRwNlA0aWNDUDJLMDJPN2R4THFOU05XTkczSFNjME1iQWotUnlKLUQxTEIyLVZ1NU11SDlIMld5N3lvUUM1SVFEV0xhdFpoTTVNTGY2bnpmVWxSS2hMRzVPNUlxTnR1OGx2TEZEb3kwMVVfczl3?oc=5",
+   "source": "Kocaeli Gazetesi",
+   "published": "2026-12-07T08:54:00Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "d11cb05584b51aa8",
+   "title": "Gebze Fatih Devlet Hastanesi’nde nükleer tıp ünitesi için düğmeye basıldı!",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ3RTS2dIU2htd21kMmVQaDZHTkw2X29UbGtLQWlUdWJCd1llcDR5QWZSWXljdUR2alBDYWp5V1ZsQi1vdzR6d1ZhSjZHYklwZ3BBd3lSOVdqY1VzZEZxckRzVmlRZlFRdldianVlZkFKTE5nYkxHZzk4ckxBYkRNMkFDcWVwTHdUNHZnNUNIX1hzT2JYVkliNmpNcnpmQWhCa3pyU0NfazNMWGlUOWVVbThScjl4VzRkWEVoc1VpU1JjT0Vm0gHEAUFVX3lxTE1ndFNLZ0hTaG13bWQyZVBoNkdOTDZfb1Rsa0tBaVR1YkJ3WWVwNHlBZlJZeWN1RHZqUENhanlXVmxCLW93NHp3VmFKNkdiSXBncEF3eVI5V2pjVXNkRnFyRHNWaVFmUVF2V2JqdWVmQUpMTmdiTEdnOThyTEFiRE0yQUNxZXBMd1Q0dmc1Q0hfWHNPYlhWSWI2ak1yemZBaEJrenJTQ19rM0xYaVQ5ZVVtOFJyOXhXNGRYRWhzVWlTUmNPRWY?oc=5",
+   "source": "Kocaeli Gazetesi",
+   "published": "2026-12-07T06:11:00Z",
+   "image": null,
+   "hospitals": [
+    "Gebze Fatih Devlet Hastanesi"
+   ]
+  },
   {
    "id": "37277cd3818334ea",
    "title": "Kocaeli Üniversitesi Hastanesi Yemek Listesi 7 Aralık 2026 Pazartesi",
@@ -4379,38 +4411,6 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM2dObTNlZkRXR0JrRC1md3lFMWk3Tk11ajNXaGR5c2drcVozUWd0V3ZvYkl2RUJ4RmJjdmVJOVk3Q3BxUHdCNWUtNGp5cGhUVE90c3A1Zy1hV0xZQXptR3cwVG1xd01XRk9LTVBGWHBmYUthUVVmMlJpWHIwV3FpbzVCdlZmQWNfQ2ZSZTFBZnFTSWV60gGUAUFVX3lxTE8zZ05tM2VmRFdHQmtELWZ3eUUxaTdOTXVqM1doZHlzZ2txWjNRZ3RXdm9iSXZFQnhGYmN2ZUk5WTdDcHFQd0I1ZS00anlwaFRUT3RzcDVnLWFXTFlBem1HdzBUbXF3TVdGT0tNUEZYcGZhS2FRVWYyUmlYcjBXcWlvNUJ2VmZBY19DZlJlMUFmcVNJZXo?oc=5",
    "source": "Haberler",
    "published": "2026-11-17T07:10:38Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "9660429e6cc09c04",
-   "title": "Kocaeli'de 461 milyon TL'lik sağlık tesisi! İnşaatın yüzde 40'ı tamamlandı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUXJZUzQ2VW43TUJSMHNCcnBrWFZlUDJlcWtwaXJsWmJQNVViRGJKS3Y5TUVyMGp4NTZuQzItd2lZTHFqUG1oc04wc2tZa0R4VkFQTXpROXpBNm1sY0c1THVqNUxMeDdVSjFyRW5CMFoyeHY5R0o0RFQ0M1hoUjgzZnNuUDI1WFVkbFNsRmE0bXV1V0RoZEJ4VmpJdG80MExsZjZGTFJISWlMZkY5UGpEdnd5TTdCdkpQZ01rdTZYcUVRUdIBwgFBVV95cUxNUXJZUzQ2VW43TUJSMHNCcnBrWFZlUDJlcWtwaXJsWmJQNVViRGJKS3Y5TUVyMGp4NTZuQzItd2lZTHFqUG1oc04wc2tZa0R4VkFQTXpROXpBNm1sY0c1THVqNUxMeDdVSjFyRW5CMFoyeHY5R0o0RFQ0M1hoUjgzZnNuUDI1WFVkbFNsRmE0bXV1V0RoZEJ4VmpJdG80MExsZjZGTFJISWlMZkY5UGpEdnd5TTdCdkpQZ01rdTZYcUVRUQ?oc=5",
-   "source": "Kocaeli Gazetesi",
-   "published": "2026-11-17T06:54:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "2eba16baf318f0a3",
-   "title": "Kocaeli İl Sağlık Müdürlüğü TYP personel alımı! 5 temizlik personeli alınacak, şartlar ve iş başı tarihi belli oldu",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQkwyWnlZSTducllyTTZ5TDU4OEhfV0hra0tfODlVQ0FmY0FESjd1RTREQ2ZPTDF2WTdoVDliUzVmOWUxQkptNDdQamFpcGZzX3E0ckQ1SV9DOWZYTWZvVUtnMm8tX092ajdQLUpNMEZBV1ZNV0V5OURaLV9KSm1NWDkzT2s4aF9VSkk4WUluMm1oeFFZTU5mcUNnYUpnWlhJdGstODRiS1VxcTQ1czJwa0RSMG83Um9VYU5vQ1dVckU3aGQ0NEVQVUNKbUtLaTFXN05CbUFjNHgxaTFkYzd4V3haSHlyWU1nbGc5TmtB0gHzAUFVX3lxTE4wOGliX0x1SDR6Q0w3S1d3dUJqQU1iODE3VU0tcFlGNDNRclpGa3U5ZVpYWUR4OTF1dm1vYVZSWmJGMjJ3YUNXLVVuTUFxSm9ab09feEFsdHVFck5Mb0hsRFA2NkllbFVQcy01M0FwTHJWOHhNTVpMM01VZUxlSjRfVmZ4TkFHNWhjQW1QNTI1amJYMUNMVDV4REpLa2xYYUlndFNvNlVqaGYxa3MzRWNfSkZrR2VBRThkYktPTlhkZXJfSEFQSnZScU01MFY1Q3hWUHczT1poNWZHX2QwbFAxOUMwdlFWeEhPSUlzSFBVN3pGcw?oc=5",
-   "source": "Kocaeli Denge",
-   "published": "2026-11-17T06:52:00Z",
-   "image": null,
-   "hospitals": [
-    "İl Sağlık Müdürlüğü"
-   ]
-  },
-  {
-   "id": "0daafddef6c1fd2f",
-   "title": "Kocaeli'deki Yeni Sağlık Tesisinde İnşaat İlerliyor: Yüzde 40 Tamamlandı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM29Wa2syb0pNd1JxTGhkM1BlZ2dFUnBMcVhaN1dMVjA2dk9kVDVEQW1RaUE0LWV2UWNrVWgyTGNmWlJVWm5mMlREc1hFTjRKZWlnVmRYVG5GdFFvUUtpY2d2UldzZUl5ZDdZY0pJN3NIWUpxZUhYY2s3aGNnSk02NHZqRnJiTExoNnI2d3k0c1pEdlFtQUZEVV9FZw?oc=5",
-   "source": "Ajans04",
-   "published": "2026-11-17T06:49:00Z",
    "image": null,
    "hospitals": []
   }
