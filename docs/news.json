@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-08T20:51:10Z",
+ "updated": "2026-12-09T05:20:13Z",
  "items": [
+  {
+   "id": "13f851a7d2422b55",
+   "title": "Kocaeli Üniversitesi Hastanesi Yemek Listesi 9 Aralık 2026 Çarşamba",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUjVxNVFWRTU0VzF1WUpDTDJaUFliX1VMTEh2TVNKcWt3NG96OEhYUHJhcUE2cTdNWmpxM1pzWEJGZ3RVVTRuX1gxLU53TmNCVXQ0VUVNaHNrdkNrSnV3bGVuNmhiUXc5b2xwYVlsWlhhM1loMGhldDFuQ2I1d0g4blpPTWRyRzRoWE8xb2tkeWctckF1UVI0UjhvdGtxYVkw?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-12-08T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "KOÜ Hastanesi"
+   ]
+  },
+  {
+   "id": "8bde11f8c8648c76",
+   "title": "Kocaeli Şehir Hastanesi Yemek Listesi 9 Aralık 2026 Çarşamba",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVjFUTk1FREg2dXVKZmFYVWU0OGN4TVlySy0xZ214Z284QXRBMGN5X2czZVlwcWV2RzNwYVpWN2FhU2ZqNXNBMy1Jc0hRc0RUSW9ubnZ2bDhpRVBkN2xTVEJ3TldOdEd1Y21xMHdiVFJUQ00tbGJ1VkktZUwxQU5wcmFIcW5Bbm5EQmVrcmZTN1lNMUJzSEhF?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-12-08T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "Kocaeli Şehir Hastanesi"
+   ]
+  },
+  {
+   "id": "fb6cd21fbc6af183",
+   "title": "İzmit Seka Devlet Hastanesi Yemek Listesi 9 Aralık 2026 Çarşamba",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLVVmaUtOaUVoSEg0MnRRdXZ3TTFxdkdKTXBFU3A5LWRFS2JTTWVPZUVGTU1RZmpJcVI1YXVWUkJ3ankzTEk0dFd1WjJnM3VNMS1rT2c4VkxFSjROYkhHNXMydlZ2Mkk2bVQwZ0dCMmlGYVVCRm5UT29UR0xJbHlDUlV4eXpiZWRGNlpMNFZ1SnhEdkh0Smh4Z3FzYjc?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-12-08T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "SEKA Devlet Hastanesi"
+   ]
+  },
+  {
+   "id": "f24c7a2fdff32faa",
+   "title": "Derince Eğitim ve Araştırma Hastanesi Yemek Listesi 9 Aralık 2026 Çarşamba",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWWxsR3lqazF4WlROU2lIRl9Fck9veFRPdnlOLUhxaVZ1b002OHM0dXFFSTU2SnJfZW1YVkUtVmJodFQ5aTU2T2l0MkdNN2FPazF5NnJPMzY2YjZUSDJMQTlsNUwwcXpPR0JFRnRnN1NLd1k3UzgwM05ENXh0ajJKd2hsOXcyRjliczQxZUN2cmZHYm40ZHhQdUtrR2xXUzdrMEQ4WmJSOTFudw?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-12-08T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "Derince EAH"
+   ]
+  },
+  {
+   "id": "c76fb7c35d053473",
+   "title": "Gebze Fatih Devlet Hastanesi Yemek Listesi 9 Aralık 2026 Çarşamba",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGlMRmlYY1YxN1FEQ05ORjdUNm1Ec052b2RHT0xEOXA5bnBVUXA0NmxfUzdCUzFMcHEtYWlwODRmWDBPVU53WGJWZ2s4TGlZaTJMYUl3TE9nV20yamMxYktlc05RaVBUYUhTZGJSOFFSMTZhcGlET215OFcwQ0hGdWxDM18tY3ZkaFFOR21iSGNDazFZdTBCdktSbFlZUQ?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-12-08T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "Gebze Fatih Devlet Hastanesi"
+   ]
+  },
   {
    "id": "a57320d8b6e86012",
    "title": "Lastik-İş Sendikası Şube Yönetiminden İl Sağlık Müdürümüze Ziyaret",
@@ -20,6 +80,16 @@
    "link": "https://kocaeliism.saglik.gov.tr/TR-399855/ilce-saglik-mudurleri-degerlendirme-ve-paylasim-toplantisi-gerceklestirildi.html",
    "source": "Kocaeli İl Sağlık Müdürlüğü",
    "published": "2026-12-08T20:51:10Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "6d2bd71a0ac844c6",
+   "title": "Kocaeli Üniversitesi'nde kanser tedavisi gören çocuklar için destek odası açıldı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYUNyeHFmU2I1NmItbmZWMEQwZFRyMldPR1k3em9KQ0w0UnowQlgyQV9HMi1ubThsckJNeEdCSWp6RXBHMFhPT3hRbFpOc3l3di1ZM1pRS3VvMXZ3d0h0d0ljQnA5a3hlTV94ZllKYzN6emM4OG1aS3JoSzFLZGRhWndYR1BrSXY5czVTZ3doOWs1SXlnUjRPUXBmUm5yZ2NmTndrR1pqaTVWWElTWkV0SDRTT2p6WjZwOGxvNkZjY27SAcYBQVVfeXFMTmFxSUVxaGVyR0dORHJqa1EyYVFILW1tTUhNLUJZc3BaSUduMzVDX1pIMmJZNjJWTGkyakxPRUlMLUJoWnNkakNJSVpWVDJaNG9TZkpYLUw5TmZJVWhuT2NkdFR5ZHNkT2NCZnJtUlNOdHlCYkJ1UzZZaXpXNU92bWlIWFh0bHJUanU4RnhnaW1xSlRJSHY5bmd3SW9Xb3FyRmpzdFdlM1RtV1VZTnJ4amVZYWxxX2ZOV19sVTRURlhENFdYLVJn?oc=5",
+   "source": "Kocaeli Denge",
+   "published": "2026-12-08T12:37:00Z",
    "image": null,
    "hospitals": []
   },
@@ -4357,76 +4427,6 @@
    "published": "2026-11-17T18:09:00Z",
    "image": null,
    "hospitals": []
-  },
-  {
-   "id": "84068e1d51dcc470",
-   "title": "Çayırova Devlet Hastanesi'nde 5. Kat! Yıl Sonu Hedefi",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNclRjeER1Wnpkd2xkVkpQMUJscDBsdDFqVjREeFUzdFZ2WGJJREFUejY4Unc4TTVWUFZ6eDRyenByQ1g2ekc3LVl5VnBFbmxiNVVxdHR6d2pSdjUwUWZSNU5ZV0pKbURMSzI5R0U5Znh4ZXZjUTVkcmVGYzl1ZzhPMEFzWDZtUnZMdGRDcldDRlVGQV9S?oc=5",
-   "source": "Özgün Kocaeli Gazetesi",
-   "published": "2026-11-17T15:04:00Z",
-   "image": null,
-   "hospitals": [
-    "Çayırova Devlet Hastanesi"
-   ]
-  },
-  {
-   "id": "8191268177751de3",
-   "title": "Kocaeli Derince’deki 120 yataklı sağlık tesisi inşaatı yüzde 40’a ulaştı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbUFtLXEtT2RMLU1CbmNFc3k0RE5idEtxXzlWZW03WlFveTB6M0Q4RFhNdmMtbDROQnZHTWhwNmpvY3VUZWxBTzUtdkpQNDZFTXE0SFVBMjlYNk1hZkpmR0Nrc0tXSWJ1bnk4eTlTeGdxV2dvZkRQYUItUWpMbXR4UFlDUW9OVWRCS2gyOF85X1p6eWxidFE?oc=5",
-   "source": "Tek Haber Ajansı",
-   "published": "2026-11-17T15:00:41Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "0696fc8cb99d37a0",
-   "title": "Kocaeli Üniversitesi Hastanesi Yemek Listesi 17 Kasım 2026 Salı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQWlhVFhsV0pfV0xqUU9EVER4a2dad29nU0liYXhrRlpwR3pFSjY3bUYxLVBJTXRocW9ZVFhMbHJzaVNfal94Y19nZWoxUnNUM2g5LW1yODBfVFVoZjRsMlI3TDNJc2FZS0tDSjBlZVhTNUoyTlFrY2FiZmgybmdyNG5IWHA3d3dOTGpvUzVIbHFhRUpic0gwOWRlQQ?oc=5",
-   "source": "Özgün Kocaeli Gazetesi",
-   "published": "2026-11-17T14:12:00Z",
-   "image": null,
-   "hospitals": [
-    "KOÜ Hastanesi"
-   ]
-  },
-  {
-   "id": "bcb8143f0cfc3432",
-   "title": "İzmit Seka Devlet Hastanesi Yemek Listesi 17 Kasım 2026 Salı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ19mU1VQTVF5b0VpYlJQd3pUNG5mSmlwS2xsLTVyLW1yVEFBZ1pGSUwydjR4cTVpSkZtZDFoRGxBSDRQcTI2NFBpTFNEUkJGbEd5cVlQd3NoalVzZEoxU2VQcFJiWHhxRFJfOWtiNjFhbGVLcC1GaUlKM0lOUWx1RlBKZ0gwNlBSWGFSbnhQd0kzLTZOM0Vr?oc=5",
-   "source": "Özgün Kocaeli Gazetesi",
-   "published": "2026-11-17T14:04:00Z",
-   "image": null,
-   "hospitals": [
-    "SEKA Devlet Hastanesi"
-   ]
-  },
-  {
-   "id": "1cb14b9dc1430373",
-   "title": "Gebze Fatih Devlet Hastanesi Yemek Listesi 17 Kasım 2026 Salı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZHJyQmp1bWVNbUotOG1xQUlxQURYcFU0dElhdUswOXF4VERwdk1TM3M5VkhLX0N0V05WR1I3U2FwZ3FNR1p4M3FCZTl5UUNRdWZCNTZyQ1piRXBCMjZFaWZyVzF0SDZYSnM4NjRtS3JQNkpMc245bEhYVUhZcFRnUnZLcGhTVWFTQWpRUDVsZ2xDOTR2UmFaYw?oc=5",
-   "source": "Özgün Kocaeli Gazetesi",
-   "published": "2026-11-17T14:00:00Z",
-   "image": null,
-   "hospitals": [
-    "Gebze Fatih Devlet Hastanesi"
-   ]
-  },
-  {
-   "id": "2ee545ea36add365",
-   "title": "Kandıra Devlet Hastanesi'nde bir ilk! Yeni poliklinik hasta kabulüne başladı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYm5QSFBObTl3X3ZRbWhnVHF4ZEYyMW1MN0MxNTV4eHZWYi14S1dEcUJSU1kxMmF4WlV0UDVGY3N2eFZaM3ZDd3BUQTNZMWJfX1BoMFNGb1NQQWZFbnVrMUlyU2tIbUgtazJRMEx2bF9CcGtxa2VHX1MtNlU5N0ZuUFItRV9PMXFwSzQ4U3lwaV9kcU5CT3lmZFJDV3pvT3E3UU5sVElEY1BhalZVcW1MMmZHem4xN1ctdWFGbTVndEg4V1lq0gHEAUFVX3lxTFBiblBIUE5tOXdfdlFtaGdUcXhkRjIxbUw3QzE1NXh4dlZiLXhLV0RxQlJTWTEyYXhaVXRQNUZjc3Z4VlozdkN3cFRBM1kxYl9fUGgwU0ZvU1BBZkVudWsxSXJTa0htSC1rMlEwTHZsX0Jwa3FrZUdfUy02VTk3Rm5QUi1FX08xcXBLNDhTeXBpX2RxTkJPeWZkUkNXem9PcTdRTmxUSURjUGFqVlVxbUwyZkd6bjE3Vy11YUZtNWd0SDhXWWo?oc=5",
-   "source": "Çağdaş Kocaeli Gazetesi",
-   "published": "2026-11-17T13:48:00Z",
-   "image": null,
-   "hospitals": [
-    "Kandıra Devlet Hastanesi"
-   ]
   }
  ]
 }
