@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:30:57Z",
+ "updated": "2026-12-17T06:34:06Z",
  "items": [
   {
    "id": "49436e6588f09e7e",
@@ -875,6 +875,16 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMkstbWsyOVdpaHFGVDdqckhjc3VFX0Rid3VDVmNrd2lKWkctTlIyRzM1d3N3ekhuSW5OWF9tU2RIeldLaFV3WlJNdzdjYlR2eURLcXpxWnNqNkxCb19fYW5vVlJPd1N6djlXZjltczhDbnFHTEJFREN5d2hDSXY4Mm1KTjZSYThsbnRQTEFNdTlRcEtVR1BuRGRVYnh6c2FE0gGcAUFVX3lxTE9pVVJPMjlVZUxJTURWYy03TVVrTDJsZ1F4UDVRZmJyOHFmVm5fS1kxeV91ZDBGb2pLQ29TYW1IdUdSYmtMaG12Nk1BanpxOS1scVBiT3lla1J3RnhQZzlid0xqWmRjR2cyRU1UMzJfOTZETDlMamZOM3RuMVRoUWZXbEhJNFZCSnp2cWpWUWJVQXh3aHppaE1maGFWQg?oc=5",
    "source": "Son Dakika",
    "published": "2026-12-12T17:02:23Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "ca6c91f35e306c0c",
+   "title": "Kocaeli’de TOKİ ve Kentsel Dönüşüm Hareketliliği! İşte Konut Yapılacak Mahalleler",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDE2a0N1NnpLTXFrcGxoanlwWk5DSTBnNTlxT2tmQzR2Q2EzU0dpQWVEWFRiaXZ1Z09mVkRvYUhyTVhQTWdVSFRiYmp4VTVJeGNHZ1JkY3JmcmNFel9fVW1rN1g2MXM0S3lVZzVTYmJ0dzMzMkx0TkVEVlJyNUMzQVBTYXZ6T0x4RHJLR01GYk1tM09BVmQtS21RN2VhYTZsQ3N0VzNFaFBERzZr?oc=5",
+   "source": "Kocaeli TV",
+   "published": "2026-12-12T12:45:00Z",
    "image": null,
    "hospitals": []
   },
@@ -4394,18 +4404,6 @@
    "published": "2026-11-26T22:08:57Z",
    "image": null,
    "hospitals": []
-  },
-  {
-   "id": "c702f8e2a4263ad8",
-   "title": "Kocaeli Üniversitesi Hastanesi’nde 20 kalem tıbbi malzeme alımı yapılacak",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdnFwOTlkSjVvWm5zekQ4bnFHbkg3czVvekxtZDNSWlZrQ3ZlX192UGhxZ0Y5ekRBN3Q1SW0tcVVtS0lrS24wc21pckJsYTZjejc1ZUJNelBUYmVvbl9ia3Bma2h0UVZsZm9keGNRSmIzYnppQXl5Nm9IQi1ITXFJRFNDcjltZkgxQWZBRHhhc1U2NDdqM0xrdnluckt5ZWZzb2VUdEZyN1BPMktzTlVnY3pxa0JPeGNqRThfWGxR?oc=5",
-   "source": "İlke Kocaeli",
-   "published": "2026-11-26T14:15:41Z",
-   "image": null,
-   "hospitals": [
-    "KOÜ Hastanesi"
-   ]
   }
  ]
 }
