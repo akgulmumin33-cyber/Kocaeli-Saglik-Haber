@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-19T17:41:34Z",
+ "updated": "2026-12-19T20:35:35Z",
  "items": [
+  {
+   "id": "3fb5dc0557f72930",
+   "title": "Aile Hekimliği Uygulaması 2026/11. Ek Yerleştirme - Eklenme Tarihi : 04 Kasım 2026",
+   "summary": null,
+   "link": "https://kocaeliism.saglik.gov.tr/TR-396824/aile-hekimligi-uygulamasi-202611-ek-yerlestirme---eklenme-tarihi--04-kasim-2026.html",
+   "source": "Kocaeli İl Sağlık Müdürlüğü (Duyuru)",
+   "published": "2026-12-19T20:35:35Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "33a9bff1c206b457",
+   "title": "Kocaeli Şehir Hastanesi’nde bir anneden üslup şikâyeti! “Hemşire bankosuna gitmeye bile insan çekinir hâle geliyor”",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdlpnV1Z6V0YyTGo3OEhqdExXX1RCN1dHQ2lHLVd0WHJKQjRLZjRPdGRQU2xwMXpNXzBGU1JEbkktaHFxalZlLW5fdXBHUWl4QlM2elRPeElNTV85d21BbnJmdkFVTEJFWVgxaUhQZlU5RW92NnRrRkx2RkZoM0d2TWlfT2RlQ0JHbXhwM05VbWhkQ3F5N25kOXFweDc0eWh1Ul9remJVZ1BTLVQyNWdjeEdGdWVXMjZnRFpocTY0Y0xfOFRWSGt4UW9zbnBHamRFWE1GRnFld3BOR3RxTjA3aFhaRFR3ZmZQUldUQ2ZMcUEyYkdfYXo3dGtCS3lhTEVmQmxSeTFvMA?oc=5",
+   "source": "Nokta Gazetesi",
+   "published": "2026-12-19T17:49:38Z",
+   "image": null,
+   "hospitals": [
+    "Kocaeli Şehir Hastanesi"
+   ]
+  },
   {
    "id": "64d9534dc728d2d5",
    "title": "KOÜ Hastanesi’nde iki asansör için 5,7 milyon TL’lik sözleşme imzalandı",
@@ -584,6 +606,16 @@
    "link": "https://kocaeliism.saglik.gov.tr/TR-400484/kocaeli-universitesi-danisma-kurulu-toplantisi-gerceklestirildi.html",
    "source": "Kocaeli İl Sağlık Müdürlüğü",
    "published": "2026-12-16T18:25:55Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "ee47fc6e477e3319",
+   "title": "Başiskele’nin yeni ilkokulu 2027-2028 eğitim yılında açılacak",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzRSMjB1ekxTT1g3UHlTWlA3SkRJaGhZQWFMZVFWbjRGcVRvZUU4X1RRVnZyTDY0YUlGRWZGa1NTVFdKYVBURUZtZlY1ZmFEb19Ob085ZnhNT1JaamU1S0pXRkoweGNaOWlTSGhYcWJtYjNGWHF0M29hb1dCT18yQWRxbVdqMlI0V0ozMy1uSGQzRlctWGpz?oc=5",
+   "source": "Bugün Kocaeli Gazetesi",
+   "published": "2026-12-16T14:31:00Z",
    "image": null,
    "hospitals": []
   },
@@ -4396,40 +4428,6 @@
    "published": "2026-11-29T08:08:36Z",
    "image": null,
    "hospitals": []
-  },
-  {
-   "id": "1f5422d47b0e4ca1",
-   "title": "Seka Devlet Hastanesi’nde Tıbbi Sekreterler Günü kutlandı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSDVvSFVrWGZhNUdnajVjU3ZWUy1hS1dabVk4SU81bmpKRDNyTUZSM08teTdyY1lFQkRSXzZBQ1pBTm5KRWU1dnU2V0l1akRuRkc4Z3Q5RS1QZ0RabUpIT1Y0RWlhSENobHIxeEp4QzN3alkwdEpOdTNrQlJVZ3o1Sld6NDhZbERPS2Q1c2tvOEFIZw?oc=5",
-   "source": "Bugün Kocaeli Gazetesi",
-   "published": "2026-11-29T08:00:00Z",
-   "image": null,
-   "hospitals": [
-    "SEKA Devlet Hastanesi"
-   ]
-  },
-  {
-   "id": "0aa84184dd6610d9",
-   "title": "Kocaeli'de yolcuların verdiği mantarı yedi! Annesi ve eşiyle yoğun bakımlık oldu",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU3RaUVJYMWJOcE9KQ3VBSjhXekNfeFMxRUE4QWhGeERDV1ZpZmJuVmdZelhha1NZa1BqM3dOWktBcGd3UDNUaHhYVVJ6WDNYcjVhZkhpSDFVVWhoVU1wZkMtY3liRG1GOTB6LUNsWTVCck4wVUNRVVhzTWNETDc3dWNiNk4tN3NMVWhlQkFrdVc0aTB5Z1p3WkJ2X0ZvUU5leEotdkI3R1dQbWhtOHRiSEpCSXBUbXk0eVpyV1JwQUU5UGZ60gHKAUFVX3lxTE9aN0VmUnBFZnd5Nm0tY19aT3Q1dUIyVTV2OURkT3JodnltazVtb1NWa2FOcm1Ha1V0ckZYZThTM0d1WWVfdDF0VnFHa1dPR3BRMU9Kdkh3THlyb3dwc3BBcjZPeWV1Mi1uNTZnZU5KWlFwYndoQjQtVS1Jek9sYkpHX3B5eHI4d2hQUWdUUlByQXZiUW5ENzJ5OXZvV2sxNU1rUWU0WDlIdnBzRkhFZk9SM1dMalgzdmRSS3F6RmpGSTZxUnVObDRncHc?oc=5",
-   "source": "Çağdaş Kocaeli Gazetesi",
-   "published": "2026-11-29T07:21:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "4550e8b88685cf69",
-   "title": "Kocaeli Üniversitesi Hastanesi Yemek Listesi 29 Kasım 2026 Pazar",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVUVHTlluNUo1a0JmZlJJY1o0NmNDZlFHTGZfRWdLMWdDcTBxYkxUaERrZlR4ZHRHTmx3VEFPaWY4NnRmWGxBcml2UjJSUHBMWG5zQ0gwblhya0FKajhiT3JfQjdZcXh5T1Bkak91VGdjLW8zdXdrM0tHSDRmOFFObGlVVmhScW5LcDZQZDJpYzFWd1V1Z1k5WGxsRTY?oc=5",
-   "source": "Özgün Kocaeli Gazetesi",
-   "published": "2026-11-28T13:30:00Z",
-   "image": null,
-   "hospitals": [
-    "KOÜ Hastanesi"
-   ]
   }
  ]
 }
