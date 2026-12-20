@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-20T18:54:56Z",
+ "updated": "2026-12-20T22:08:54Z",
  "items": [
+  {
+   "id": "4c383a418210a092",
+   "title": "Kocaeli Üniversitesi Hastanesi Yemek Listesi 21 Aralık 2026 Pazartesi",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVVJqdXFqcm5sQVJmMzJSbG5TSXNlYlMtTkRVQ2RRWEZvNnl0aDhCYUZfMzYyWUw2MEdoVmFSTUxSeVJ1X1dVOHRGd0cxLWJUZ0RBaU5EZG5mV1Z4Nk1rNFlEdnpxeWhFdllWRXJ2X0djcWFJTkhhSUdMWER4SzJJYTZFQ3ZEY05RRnEyd3ZKb0p3OFB6OUxoWWxaOHFOcXFXeGZz?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-12-20T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "KOÜ Hastanesi"
+   ]
+  },
+  {
+   "id": "55c9486e710f1d33",
+   "title": "İzmit Seka Devlet Hastanesi Yemek Listesi 21 Aralık 2026 Pazartesi",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3JEdXNiX0wxS1RYSEhJZDZpY2NyNTRqb0NVQmJ3bW9aV3h3WXc0MEdFYWRaMTFmOXZtS0J6UWE5ZF8zVnFFRl9udzljRUZ1NkhMYWgyYjU2YVBESnVHQWpfbzNfaUpVZmNnaU9qSlpfaGlKVGJodnRWVlZpcnF0c3NEQWw1dFBjQmpLaDU3aE44TWEtVlF6SnBjWjZDN3M?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-12-20T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "SEKA Devlet Hastanesi"
+   ]
+  },
+  {
+   "id": "7c10206847c016af",
+   "title": "Kocaeli Şehir Hastanesi Yemek Listesi 21 Aralık 2026 Pazartesi",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcXdpNkMzRWRibl8wckh6aFVfUnZTbE9PSmdMTzlIMU9TcHY2T0hzSW5rdzhhOEZ3TE5hZGdCWUZrWVlRMWFQczhsYlUzZ2p3N1N6dFF6bmZCMDBac0pidnZmc2pma25nVW9rTkdSLVhNOGk5N19iV1A3WjEzc1JVR2pXU19zYVZGVnpFRDVlM1d0TWN3STRDMll3?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-12-20T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "Kocaeli Şehir Hastanesi"
+   ]
+  },
+  {
+   "id": "11c0deeab1857a4f",
+   "title": "Derince Eğitim ve Araştırma Hastanesi Yemek Listesi 21 Aralık 2026 Pazartesi",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRDdSTHZ3MGE5akFIeDgxR2N5cVBVdnB1Zkp0UUx6dFI5OUprNGxVc1lXN2FYcXhwdHpSdkJ3ZXY1aDk4RDZPTnhRRl96YTYyc19TTExhMXJkQnZqY19UX2Q0bzBuOERyS2xQTzVVbGNwZXN6dHk4SkE4OHJ2UGs5SExkM2VjWkVMRXV0TzVDV01xZGF5ZlBPV2JxT0hJVWRNd19xSnZfVy1XNWRy?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-12-20T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "Derince EAH"
+   ]
+  },
+  {
+   "id": "0b2053e790d4bf02",
+   "title": "Gebze Fatih Devlet Hastanesi Yemek Listesi 21 Aralık 2026 Pazartesi",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbXdiRTFqcFJMQWZEZnpQemkyai04clU2OV9XMjhNZXRSSUM2YWN6VVh6bDZScTk0YURySmVOYlBPekdkQUJxTTRYZ3pDOTVIY2EwZ242UHhJSWQwd0szM08xZzN0TXdpdWxaRFowUXY2Tm5MRVpuUU42akVmUmx3WnRUQWdBNzlWb1NNQ1pwOE02alJ5Z3lCcVh2MmdURUl0?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-12-20T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "Gebze Fatih Devlet Hastanesi"
+   ]
+  },
   {
    "id": "0d46abd223f8856e",
    "title": "Kocaeli'deki o hastane 44 kalem tıbbi malzeme alacak! İhale tarihi belli oldu",
@@ -4369,60 +4429,6 @@
    "image": null,
    "hospitals": [
     "Kocaeli Şehir Hastanesi"
-   ]
-  },
-  {
-   "id": "6abbc378fb01712a",
-   "title": "Kocaelili diyabet hemşireleri Azerbaycan’da eğitim verdi",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWW9oUDBMbjFDYTN1OHE2ZnZIZVdDR0JueWtsSzcxQlJMYTF1ZVZWSVJtT0JySlpwRkhscXNXYkp2OUdvVmFVU19rOUJGUXhzaTM5WkMxallFSmNSbC1rNklQanBQZFo4X2t0bmtELS1OM1hpMG15YXRhZk1GM0sxODVOajFHUU5VdTdJUzlYclQzMzBLdlZ5S0h4akxHOUxXVkZVYjJqYmVZVTluaGfSAa4BQVVfeXFMT1lvaFAwTG4xQ2EzdThxNmZ2SGVXQ0dCbnlrbEs3MUJSTGExdWVWVklSbU9CckpacEZIbHFzV2JKdjlHb1ZhVVNfazlCRlF4c2kzOVpDMWpZRUpjUmwtazZJUGpwUGRaOF9rdG5rRC0tTjNYaTBteWF0YWZNRjNLMTg1TmoxR1FOVXU3SVM5WHJUMzMwS3ZWeUtIeGpMRzlMV1ZGVWIyamJlWVU5bmhn?oc=5",
-   "source": "Kocaeli Gazetesi",
-   "published": "2026-11-30T06:47:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "60670e8aa14a2ed2",
-   "title": "Kocaeli Şehir Hastanesi'nde 3 akademik kadro açıldı!",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZjJsU2loRWpRanBWVmlyaE9VdUpvcjc2N051VS1DZEJ4QzV5dUZ2Y1pGZVZfdHNucHB6TjU2WVprZ09DeWs1NWJZa1lLWU5iSjFldzE1cERhZnp1a2JtaDZKZDlWZ1R3cXFMQVdraGJNRzJPNVA4bFR6UjFzREp5ZWFKNW02eTNGTUpfUU8tUlFid9IBlwFBVV95cUxNVUhJYl9ocHAwWGs5ZVVhNU5lSDhzRzdjNGl1M0hLenZrYTB5Q2JyUlNhZGtidFJHaGpZTF9YUXlVRWs4WHNsYmVhN2c3cW1EZFBzcmZtMHRWZUIyVUJuZFJjbEltdWltZEFkODJEcC1PUVBKbHlTTnlqRl9NRHJFcTM2cDZvbkNTRDVlV21ac0NmMWswZndJ?oc=5",
-   "source": "Son Kocaeli Gazetesi",
-   "published": "2026-11-30T06:39:00Z",
-   "image": null,
-   "hospitals": [
-    "Kocaeli Şehir Hastanesi"
-   ]
-  },
-  {
-   "id": "9484b346ac2c946c",
-   "title": "Tahir Büyükakın’dan ameliyat sonrası ilk görüntü - Kocaeli Haberleri - Son Dakika Gündem Haberleri",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaUhLaVZiRld1YWszbHJVZFZXVWNWTUNneEduVVo4aUtZX0JPa3VuUmo0ZF9tX3FSS29HSEl2VkREV3hKWG5seENyMFE3cG9lam5Vc2dZOFRHd1R0LWhfRDNvZGRIVEpxRnllOFJSVUtDMHBfUC1NUVdZZVBGM0FWVGw5YzF2SDNiVlU5TWFQM2lWZ2x0dXBJRjJ3S0R2X0E?oc=5",
-   "source": "Özgür Kocaeli",
-   "published": "2026-11-30T06:29:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "a64aefe8b317cdea",
-   "title": "Kocaeli’ye müjde! Şehir Hastanesi’ne 3 yeni doktor geliyor",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVTdHS0pWWFQ4WE1kX0RMcHZoYkdFTjNPTXp6Tlh1dGNkUHlUOUJmTk55NEJpRDZSWVA2aHQzQVVNbHI3T0N4NEF4WUN6LTl5bWNVcmV2MU83OS1QbWlZWE0xcnFFUEEyVlczVHQwZTE5YWFZQnZlQ0w5YkxSb210RVo3TGFJQ3B4VlZDVnVzQ0F5NEZRdS1xTGg4UEE2NEtO0gGmAUFVX3lxTE5oajZvTDk2WEd6YmFwdTFlekR6NE13Ny1KQkR4ekU2QlZ4Ui1GcEtuOTFVZFZubTZkUW00OUMxZXRRUzFZQnZENl9Vd1JuandaYXExamhfSnE3RGlnenJ6OTNvRjFHSy01RG5MSWtoMjd5VG1rNU9VSGFvbC1HZjFrODh6M3lneUFLYW1ObWtxZWRBbmN0c29lNW1aNEVQLVF3aFMxc1E?oc=5",
-   "source": "Kocaeli Denge",
-   "published": "2026-11-30T06:28:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "166015c008dae538",
-   "title": "Kartepe Devlet Hastanesi projesi hangi aşamada? - Kocaeli Haberleri - Son Dakika Gündem Haberleri",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSG9XR1NKbWctamZ3Z3Ezc3J0NDhCcUdwWlU1RmplZ1NRZUgyY0c0OEphRHp1SEN0VmdPb1poOGlqN25VLUExcVZnQUJ3VEt6bnBWNDhYVjdFMnlsdW1TZHVxQ0tER29RSzVvUElIY0l0LW43Q1F1dHJZa0ZRSUg4SFFuS0tvYU5IS2xoc0NjeU9jMVBKRVFGZ2x0YlV0Zw?oc=5",
-   "source": "Özgür Kocaeli",
-   "published": "2026-11-30T06:00:00Z",
-   "image": null,
-   "hospitals": [
-    "Kartepe Devlet Hastanesi"
    ]
   }
  ]
