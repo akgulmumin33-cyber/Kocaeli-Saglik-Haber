@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:32:24Z",
+ "updated": "2026-12-22T04:11:04Z",
  "items": [
   {
    "id": "0ed829a5fdb98505",
@@ -71,6 +71,18 @@
    "image": null,
    "hospitals": [
     "KOÜ Hastanesi"
+   ]
+  },
+  {
+   "id": "6f2522fb29d7d9c2",
+   "title": "Darıca Farabi’de yoğun bakımda yeni dönem: CRRT ve sitokin filtresi hizmete girdi",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWWNLUG1wMnJSY2s2ZG52blVRejFjVHBoc1J5YTlmZTBVU0ZPTU5qRmE5anR4ZkNjalNGdnlPNVpQOEtyYndMX0RlNWtMcmk0R0RNQWNnZWxvY0ZZNVRibVVIZlc2Tk1hNWZLLXFUdXB4YXdZdlVuZ05rdS1BLTZGQWxFaS1xMzUwWmhkZUhkcVRvRVhGN0JRRzZOdlpza2JJTUdKNm5sZHJKX0lLRjlCSVBISTM2dkVQZnY0VG05dG9mOFJCOHV0enNn0gHPAUFVX3lxTE9NWjd6WXNjWDMya0s5Rmp4TUJaaVRzSVZmWnhfNG85QnVtVkNldk9qclR6RGotQ2NnMEd0T21BUXlGeGxhZ0JyOUJzZWR3WjR2Y0ZwY3NaN3ZUU042OEpvRGl6Y0k1YXh6NDZxUWZITVZPT24tNEtEWndaOUMxa3Fxdm9rQkV1QVNUZUpCdlg3VEEtd25zcGtMOGd6V2ZCaU5qMG9ZaGM4QWFlTzlkaks1ajVDZHBCQmEyWHNNdTJjOEZCUkZHMm5MSm13SUNuWQ?oc=5",
+   "source": "Mavi Marmara Gazetesi",
+   "published": "2026-12-21T13:00:00Z",
+   "image": null,
+   "hospitals": [
+    "Darıca Farabi EAH"
    ]
   },
   {
@@ -4422,16 +4434,6 @@
    "hospitals": [
     "KOÜ Hastanesi"
    ]
-  },
-  {
-   "id": "876b66ecfd3d0a88",
-   "title": "Kocaeli’deki hastaneler için tıbbi cihaz ihaleleri: Biri 19 kalemden oluşuyor",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWWgzZjJPcE5YVHk0Q0w1R0lwUl8ySnNFR0h6YjBmMENmMS01N2NfREp4REpJeTc2Q1NMajlPaEhtTjZ3eWtFcmFyX0RPeEhWalF1UDJLNmFkNDVzX0hpZHZ5TUQ0R1ZURUdJX3c0eENRN0plYVFYLWlmSlhnWVNpZm1lVUc4M2ZjcUlfS2w1LUMxeVVnSEZWd2lEYTFfcUd6N2RDYWVsQnNhckljdFQyNFdIRmdIRFg5S2ZqRTBBMlUxb1hWVmc?oc=5",
-   "source": "Kocaeli Barış Gazetesi",
-   "published": "2026-12-01T10:02:52Z",
-   "image": null,
-   "hospitals": []
   }
  ]
 }
