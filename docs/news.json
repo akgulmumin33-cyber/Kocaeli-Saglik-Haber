@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-22T23:23:11Z",
+ "updated": "2026-12-23T03:30:37Z",
  "items": [
+  {
+   "id": "8d667db7b2dbe659",
+   "title": "Acil Sağlık Hizmetleri Haftası Kapsamında Etkinlik Düzenlendi",
+   "summary": null,
+   "link": "https://kocaeliism.saglik.gov.tr/TR-399215/acil-saglik-hizmetleri-haftasi-kapsaminda-etkinlik-duzenlendi.html",
+   "source": "Kocaeli İl Sağlık Müdürlüğü",
+   "published": "2026-12-23T03:30:37Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "fb1f43da7d45a848",
+   "title": "İl Sağlık Müdürümüz Op. Dr. Yüksel Pehlevan, Beyaz Önlük Giyme Töreni’ne Katıldı",
+   "summary": null,
+   "link": "https://kocaeliism.saglik.gov.tr/TR-399213/il-saglik-mudurumuz-op-dr-yuksel-pehlevan-beyaz-onluk-giyme-torenine-katildi.html",
+   "source": "Kocaeli İl Sağlık Müdürlüğü",
+   "published": "2026-12-23T03:30:37Z",
+   "image": null,
+   "hospitals": [
+    "İl Sağlık Müdürlüğü"
+   ]
+  },
+  {
+   "id": "2170fd2164d2c81d",
+   "title": "Aile Hekimliği Uygulaması 2026/12. Ek Yerleştirme - Eklenme Tarihi : 01 Aralık 2026",
+   "summary": null,
+   "link": "https://kocaeliism.saglik.gov.tr/TR-399209/aile-hekimligi-uygulamasi-202612-ek-yerlestirme---eklenme-tarihi--01-aralik-2026.html",
+   "source": "Kocaeli İl Sağlık Müdürlüğü (Duyuru)",
+   "published": "2026-12-23T03:30:37Z",
+   "image": null,
+   "hospitals": []
+  },
   {
    "id": "d408ec69d9263bc8",
    "title": "Kocaeli Şehir Hastanesine yeni akademisyenler alınacak",
@@ -4417,42 +4449,6 @@
    "image": null,
    "hospitals": [
     "Kocaeli Şehir Hastanesi"
-   ]
-  },
-  {
-   "id": "4ab948c3cf7c0d01",
-   "title": "İzmit Seka Devlet Hastanesi Yemek Listesi 3 Aralık 2026 Perşembe",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTVowallXQjQyLXlCdUF2WkdaOFJlS0M2VmZ5NS0yWHNCTjlSamVMUDc0c2x5UVUwSFpWelJmcU5Yd1JxVnV4TWRkRHRiQWZIMHJrLTc2bmJURnVMaXJ2eDh1Q3VzeDhwc3JBNlRPMHRfSEdYV3ZyQVlRdHRNRS1NdUp4ekQyeHhvMTl6NG5VdFBuUkdPNkRkb3h4Um4?oc=5",
-   "source": "Özgün Kocaeli Gazetesi",
-   "published": "2026-12-02T21:00:00Z",
-   "image": null,
-   "hospitals": [
-    "SEKA Devlet Hastanesi"
-   ]
-  },
-  {
-   "id": "47991ff2234f60c4",
-   "title": "Kocaeli Üniversitesi Hastanesi Yemek Listesi 3 Aralık 2026 Perşembe",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORVItMTE0QmRJenlad1JsMGplRjZHQ3ZXQzNuMGxKcEdtb0dXLVByRzVvdVVBZll4Y0c2WjF1RjZYemlGVWNKQmFETFYySkNhcGhYdjRkeXNNWl9lMVlyYVU4Wld5bm5qb3ZjQ3ZiWXBSTVh3aF83LUdfcklSUTVjRUU4R0hzdnRmM0ZxSUNoenVXRjVhaDVGUVlab2Q5bEZu?oc=5",
-   "source": "Özgün Kocaeli Gazetesi",
-   "published": "2026-12-02T21:00:00Z",
-   "image": null,
-   "hospitals": [
-    "KOÜ Hastanesi"
-   ]
-  },
-  {
-   "id": "1f03b2390998c0bf",
-   "title": "Derince Eğitim ve Araştırma Hastanesi Yemek Listesi 3 Aralık 2026 Perşembe",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWtFcDhpSEtCMWJiR0RWS3RVdGtIRWJCWDlESGN3Q0I3TVJEMzEyZ1lSYkExVnlaVHFuVGc3cWNPVzVELUo2UlR1WkY4dWsxQUo1UGE0T0pNcWRSUWFBeVhmVm9ITENSRFpXeUE3SlBMVXJrUW85TGJGa0JQM290WHk0clZUaFk2cEk2RjZIM1V0MzZTR1E3dzdlZGhUUGlYLTRycVRmanZsZw?oc=5",
-   "source": "Özgün Kocaeli Gazetesi",
-   "published": "2026-12-02T21:00:00Z",
-   "image": null,
-   "hospitals": [
-    "Derince EAH"
    ]
   }
  ]
