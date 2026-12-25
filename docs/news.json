@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-25T08:40:58Z",
+ "updated": "2026-12-25T16:00:28Z",
  "items": [
+  {
+   "id": "6b8ebfe3c293cfd8",
+   "title": "2026 11. Aile Hekimliği Ek Yerleştirme Başvuru Listesi",
+   "summary": null,
+   "link": "https://kocaeliism.saglik.gov.tr/TR-397879/2026-11-aile-hekimligi-ek-yerlestirme-basvuru-listesi.html",
+   "source": "Kocaeli İl Sağlık Müdürlüğü (Duyuru)",
+   "published": "2026-12-25T16:00:28Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "d48fc30e80d76e55",
+   "title": "Op. Dr. Sedat Vatansever Derince Eğitim ve Araştırma Hastanesine Döndü",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSmVHVGMzZVlDbm1hbDZDOVp5YURaS1NtVW9DZWVSRTdtSHg4QjczR213Vm03Z0FESFdfNEhvd0N5OHFfcGhZeU1NbHpOYnlrc1hJYWtfVnBsX2RmREhxbkhfa2FwVHRzRUZrb3RaYVdkRWhEWlVIOTZOTlAtQlVuQUc5MmV5SldzeEo5WkpQWDJIVDREMVZXM0VsQVJkQQ?oc=5",
+   "source": "Kocaeli TV",
+   "published": "2026-12-25T14:40:00Z",
+   "image": null,
+   "hospitals": [
+    "Derince EAH"
+   ]
+  },
+  {
+   "id": "f636bc10561e3477",
+   "title": "Çayırova’dan SEKA Devlet Hastanesi’ne Nasıl Gidilir? İşte Otobüs Hatları ve Ulaşım Rehberi",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcVM0czlMOUZXR1dmQkRseWxKU2NhVU13M21naTJzUUJ1Q1dpZUgyQ1Q3XzRBVnNqTy14d0RqT1JURGcyMGZ3RWMwS1BPcFo3alhGZkptdVFFQ0M4dzRWcmZyWkpBX1lZNHdtYm5iTzdRbHdsUzVYeXpVR0RSeUF1YnhUemtENExqdEhtT3MyRE0wdGYyN2pmNk8tZHU4VWNzNzlCSHRKU2xfTWFQUEQxRVZsVzRVMms?oc=5",
+   "source": "Kocaeli TV",
+   "published": "2026-12-25T14:00:00Z",
+   "image": null,
+   "hospitals": [
+    "SEKA Devlet Hastanesi"
+   ]
+  },
+  {
+   "id": "e06f99dd3b0ed08a",
+   "title": "Plastik Cerrahi Hekimi Derince Eğitim ve Araştırma’da Göreve Başladı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iVGI2eUUwNS1DdS1ySEx6RmxUcnZkVUZ6OUxYbU5TRWNZZmdKaURTVjFFaGd5eTZ4d0ZERktOSkRFRVc3aFdPX0FOU2RuM0RXQUY3RHBuZ1U4TVNuU3NWcWFBRFhuZzVfRU1UdGdXeGFJeHZy0gF8QVVfeXFMTlQwSkQwM3M1Z1RkYlprVExFc2hhZmp4MmRQcUFsV1lLbDZMSjR6ZFRSRjNMYjJEeXNGZ0dobmdjRllTenZZVExBTGNmSkdkS3Zkc3hWOEJydURLLWlDa3J1LUN4YjFaTXd2NWhqZnJUVl94MUtOWDNXWHd5Zw?oc=5",
+   "source": "İşte Kocaeli",
+   "published": "2026-12-25T13:10:45Z",
+   "image": null,
+   "hospitals": [
+    "Derince EAH"
+   ]
+  },
+  {
+   "id": "9e5aacd0493212f9",
+   "title": "Op. Dr. Sedat Vatansever Derince Eğitim ve Araştırma Hastanesi’nde Göreve Başlamıştır",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNmNSRm1NUDZUUEd2RExXcFBBTGRrTEpOakw0RnBEby1vZ2NJTGJ4cjN1ZVktT1pQOW1VVk05bHRIWm9ucmJXRGpMNkk5Z1ROWW9pUEtUenBWNGxvajdJMXZYY3M5bUZvcV9pN1N4SDhmTDd0RExPNUpIV1BlRTQ4OUc1M3dTWE93ZzgxVXcyQVJZZktaNFpGYUozRnRjM0FaZHJjOUY2Q2RRZkNlcy1vUGtGMWI?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-12-25T12:22:00Z",
+   "image": null,
+   "hospitals": [
+    "Derince EAH"
+   ]
+  },
+  {
+   "id": "33aaeba179b1a066",
+   "title": "Derince Eğitim ve Araştırma Hastanesi’ne yeni plastik cerrahi uzmanı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaHdPSXFMUF9USnVVVTFrUVZodWc0VkZLWWxWRzRfVm0yS0xLZTNNaFkwV1AtdTVfUXowamdKRGhmTC1OdjBGWldMcGpmN1ZJTFduQ2Q4Q3NBMENPXzBPdTZtVGJfeDhLam5GbXhJTHloMTd0UDk4anZ3MlJRbmxuNWQ0elZnRkR1eFFiMFdJTU82SHByZnJuOVgwR3JUUXJKaE5oYWE0Mzk3YmNPS0HSAbMBQVVfeXFMTzJOSTdfenN3bktRbEd6M0xNRkNtb0Z3dTJEaTNfa0c5VWpaa2wwQWpTVGlpVVZQNFVhMVVXaUIxSEVJSXhFazd1S0lBdDZUOUp6THJIV0ZPbDN4c2NtWFJOVVpyUzdHdk9Tdm5EMXRKaXcyWUVnOHNGUVlPLW1ZT2VTdXJCcmlnZFhtYk1sUUt5RlVMSHFFdHdPeGppMTJwTmFwUWJlRlY5Ri0xeXVGU2VDMlE?oc=5",
+   "source": "Derincemiz",
+   "published": "2026-12-25T11:17:00Z",
+   "image": null,
+   "hospitals": [
+    "Derince EAH"
+   ]
+  },
+  {
+   "id": "de4464be2cd5cc41",
+   "title": "Kocaelili İş İnsanı Sami Pekdemir Ambulans Uçakla İstanbul’a Nakledildi!",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSXhHMWIyN0I0d3g5R1B4bU5uZ1NzaXVybDQ2LTFXUmlsRE9tQnZpdlJ5NEo2OW5IekZNWGtSWXl1blJhbnd5Uko3QjdLVGs2Qjd5MG03S0ljRFNfdXV5ZlBCV1EtbFY2LVJmdDRWblJtQ0FnbXNXeGgteE5yRzM0VWxHLTR0b0hDRmNIM19hcEtzeHd1Y0dsVXJ6RndxTGln?oc=5",
+   "source": "Kocaeli TV",
+   "published": "2026-12-25T09:19:00Z",
+   "image": null,
+   "hospitals": []
+  },
   {
    "id": "8134147ad141342a",
    "title": "TOPLUM YARARINA PROGRAM (TYP) KAPSAMINDA GEÇİCİ PERSONEL ALIM İLANI",
@@ -4366,80 +4446,6 @@
    "published": "2026-12-05T18:01:10Z",
    "image": null,
    "hospitals": []
-  },
-  {
-   "id": "b7983efcef30de43",
-   "title": "Çekmeköy noktasından Gebze Fatih Devlet Hastanesi noktasına toplu taşıma ile ulaşım",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUGRFY1A4SWY4N3JlNTlxc09XV21rQ1FsWlUzc0dQSTBGTklSVm9uOEYzNjFYRkFKQ0JPc216RXhuNEFtSHVvRkdabV9qVC0xRm9NSDdPMVVBanlic0czR2lUd0RtQmRLdzNfeU5LZWRySEJpQl9SQ285MzdxSUNLS1NHNlMyT19HUU9lVFJFYXg0dUJ6WGFwNFJISTREQQ?oc=5",
-   "source": "Moovit",
-   "published": "2026-12-05T12:00:00Z",
-   "image": null,
-   "hospitals": [
-    "Gebze Fatih Devlet Hastanesi"
-   ]
-  },
-  {
-   "id": "581f964b753c0283",
-   "title": "Otogar noktasından Kocaeli Devlet Hastanesi noktasına toplu taşıma ile ulaşım",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2JHUDdSTEhuTUxKa2pUekVfY1lacTlEb0twcW12MGZrV1FaT0Z4bEMzM0gyVElQT0ZhaUdkVjRscUF3N0RVRnFTaEVzUkJwYUZkVmVJNm5WQ3pBamFUNGxlaGNXQ3NMM2Q5a1YzeVBvT0NiRXl3U2JBYTJ6VmFHYzRHVUFVTWhrNUl1MWF2aXpiZWx4NkU3OQ?oc=5",
-   "source": "Moovit",
-   "published": "2026-12-05T12:00:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "383ca530bfebcb60",
-   "title": "Gebze noktasından Fatih Sultan Mehmet Eğit. ve Araştırma Hastanesi (Sultan Mehmet Eğ. & Araş. Hast.) noktasına toplu taşıma ile ulaşım",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORlg2XzJZQnoyVTlINGUzMEVMNDdLYTBfZmZNX3lvbEpOUHppNGVaNnVkMXg0UGpWdDA3S1Y3cVJ2MVlULWhmMnNySF9xMk9pTEItdFR4aVhVMHZIb0ZjYmdwbkJLcUQwMmpVR0xZTkRiQXVRaTRZeHpSeEdhUWo2Qnd5ZEM1TFhZQ2cxMm5TTXJXTkpSejFMcjV0Y2V2b0wzNTJBUmdiX05lc0JDQkRXNlZVdXZhYjhEZzNCdWhCaW5HNi02akVBSXNtWFZKQmdIc3lIbUVJZmJFbzg0aHJtWlFwaENIYUE5aUpHamdncEhDLTNnYVlfb2plZlc?oc=5",
-   "source": "Moovit",
-   "published": "2026-12-05T12:00:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "18dbb0fcb38bf1d0",
-   "title": "Kocaeli Üniversitesi’nde canlı obezite ameliyatı! Zayıflama iğneleri de gündeme geldi",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUGVra1htU3Z3ZGZrWWg5dGZEUFU1Y3pFVXF0TDBMQTBxNzBsaTBuMFFWSlJJMzVTU3dFRzd3V2hMYjhyVEtzckRhNGozZVZxVkcxWmlkVnFGU0hEQU01YVpFVjU4RHFCWGlwcVFoRnY2akxUY2FUQnZEcGFvV191TGdDcE5DMVJObXNUVnpNRkc0TVRaWS1saHdVNFNUZG5wejE2dnJIUUZFZXpSSFhFVDdVQUI1VzdOaFZmRVFGN1Z0YnM5UzhIZUpIUdIB0AFBVV95cUxNZ1BzRUNZMXhrYUFQcGxBS1YybjBBdmZuVERTenhVMHkxdlNJbUYyY2dyaFIzNm9yN1RJckVMdno4WmpYTVlLb2l6bGhGMUJ2XzN0dmlWVnZORUZLUERRSHp4WUJ3ZWpaY2VSeFJoNFI0OWlXMFM0X00zeHRQNTROQjcyMnRoVWNNcUNWUEd2RmpJNkdzazlpazVpQXVtcmdlemh3OG96Wk1PZWNSZmRkekFscTZiaFBHaDZ1R29uUHV5RUpfS1hxbHFXTV96bzEz?oc=5",
-   "source": "Çağdaş Kocaeli Gazetesi",
-   "published": "2026-12-05T10:49:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "7b9efcc8d7a2e252",
-   "title": "Kocaeli'de canlı obezite ameliyatı yapıldı! Rektör Cantürk'ten zayıflama iğneleri için kritik uyarı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbE43bVI2bnZ4ZXM5YzQxTDIzc0FTSDdTSVQxT2JidzNPM3VpZ3ZaMVV2YzVfc1hBT29jTGFPbVdrRVc1SHhhZHc1a19oWjY3bjVFU3U4M3RWOFMyakFURUNEQkZVM3R6SEd4eW9RUDk4SHNuSXk0dnNhUXdLQ0dwYVFDakVUVXJhQ2JIeWI2VXNGS1NDMHJmdk9LbmVlQXV6bXF3NVp2MTM1RjVGT2FtNl9xRzN4amt5T0t1dERZX3RJR2hsVS1oVTluUlBYZ2MxTVJiOEl0ZFJSS0xfOXc?oc=5",
-   "source": "İlke Kocaeli",
-   "published": "2026-12-05T10:44:58Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "7590c03d284a717e",
-   "title": "Körfez’e yeni sağlık merkezi! Genç fizyoterapist çiftin açılışına yoğun katılım",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTnVIajdyMkVnVHdpRXVHaGV5eEVaNXdielNCUVdUeExTZ1prTU1Nd1hndXhVUXg4QXRZN1VZN1dFQ0JfYUVMRjVxY281WTY5dzY4RXFGWTR6cjFmdWhVelpkUW9HdGVQdk5tM0ZtbXYtdEtXTnVqcVhHMDVPcF9TOUt1MlNKd3NmMG9oS2VQajFrck1sUGg2azlTVFBuMzNxVWVnOGxEWFNEMTVYV1JiWjU1enYya3g0ZnRpaGxUeVB0RC13N0HSAcsBQVVfeXFMUHc3Z3czVTkxeFY0dXk4Z3JJSUxydGlHd2JxeUtWamJ0cGVrRFlPNkI4eFJFTXpNVm5XYlBiYnZaZHp6V1JuTkNmcFJyZ1V6SHRMcjZXdmdHekYyTzdmalJwbHVCUm1mOTF2ZWVzRS1WQmF3U3paeGZydDFDLXBiV0s4VTk0VTdFYm9WeFdIb0RNQzBpTUdOQThNZmc0NGhueThKWmwtUU9fUEJUV05tWG1WS2ZtTGRUYl9ZbTZBZWx3T0JXZ1JFWjN1Zlk?oc=5",
-   "source": "Kocaeli Gazetesi",
-   "published": "2026-12-05T09:23:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "7871ec077d72c1f5",
-   "title": "Gölcük Necati Çelik Devlet Hastanesi'ne Bakanlık denetiminden 100 tam puan",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOWRwMlhHMlQzeVVlRnZueDlCaTgwWWtpU1ZtVGxfbWZ5Qkdiem1rTmdFV1F4c1l4VVhLRzNwVW5PQld2Z01jVmJkRnBjUXg0WjlzN24wSVBrTUtTemVjeUJ0TVlZd2tib19ma3E0WnpwbHBUaXJuOTZVNE85MWxKY2VhNGw2eS1DcDBEb2dOODEyU3Nrckgta3J0QkpCSXkyU21LbHRFSW9jcUVyaE1HZVpXYUN2TWZZ0gG-AUFVX3lxTE04elRHSEg5UzNHbzJSOW8zdGRYNG5YZTE2YWd6Y3NFVlZDemtiUXBaYUZPVmZ5NFVGTU84ZVBTQU9CZzhqSGU4MllHRTlKUEZ4SkI4MGpIMXdmdU9rV3lNWlN0dWtKUC1sNWdXcUF2SjFqRmxaNkhiQ05uV3lmQmU4blpvN2lvZXF1bGlpMVNhQ2taMUVtMFZtNHRxbFFSZGUxVGE5SXR2NHRfTHo5VnJxN3FBdGRScXE2VWZCM0E?oc=5",
-   "source": "Kocaeli Denge",
-   "published": "2026-12-05T07:30:00Z",
-   "image": null,
-   "hospitals": [
-    "Gölcük Necati Çelik DH"
-   ]
   }
  ]
 }
