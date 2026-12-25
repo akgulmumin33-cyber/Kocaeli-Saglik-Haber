@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:40:47Z",
+ "updated": "2026-12-25T01:55:38Z",
  "items": [
   {
    "id": "37051c4dcf2c5bc6",
@@ -80,6 +80,16 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUkZSaG83czlaT0NCS01LdEpyLUZBd25IQ3RNelJ4NHRzRFYtb3NFSExlSzI2aTZNbl9JeWtIdE1EZnpRQkVCcW9mV0w0U19nZjVsUGxRQ2VnVGJYdnB5MDZkclFWMHYyeWVXaUJsVkdqUmlBSFJHTUVhUGFzVFlJeE54VzhhM2JkR256cGE0YlJFNjRSTzhhZHpFaVFXaDFMNkE?oc=5",
    "source": "Nokta Gazetesi",
    "published": "2026-12-24T20:03:26Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "ec2c38c8bb98691f",
+   "title": "İzmit’te görev yapan aile hekimi hayatını kaybetti! Cenaze programı belli oldu",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeW5aZW52R2lCUjZjLXI5NWItYURvc204ZHpJX2IxSzQtZ2I2ZVU0ZVhPRU45VkR6dXVSSmJleFFQRmRGUkhKYzEyVUZCRk83TDA0ZlA0b3g3anAzaEx4TkN1TFl5cXdLSzZYYmlSU1N6T2hYYl9FZGRpVlllRHF5UGZwMXRzM0Iyc3NWeG5YX2k3cWZFZG4tano5UktOVEREUGxlOEwzT2lnRC1SSVRvUzlUNkNHRWlXRFp6cGtydWhJWnly0gHKAUFVX3lxTE0yVDVrZHFPbVBET21jVDBTbWFxVnFQdVM3NHdCaktzeHFybm9ROUNDLXVXT3RBYmdGcnh5M1dCYnc2QjFaM01TdGhuQTAzRnRKUElHVjU4Qm9fS3h5Z3hSM284cFhhdjRKdmtlVFVSUmg3ZTZzdXdGT010MHNmT2Qxam5QUkx3eF9valhHMGNhLW9nUElNSlBhM0MyR25zbFFDUmdRMGJ3OUprYW1rQ3VLUzhCMzhnbnAyNXJjYVN3N0tfUTUzTTN6bVE?oc=5",
+   "source": "Kocaeli Gazetesi",
+   "published": "2026-12-24T19:16:00Z",
    "image": null,
    "hospitals": []
   },
@@ -4428,16 +4438,6 @@
    "link": "https://kocaeliism.saglik.gov.tr/TR-397879/2026-11-aile-hekimligi-ek-yerlestirme-basvuru-listesi.html",
    "source": "Kocaeli İl Sağlık Müdürlüğü (Duyuru)",
    "published": "2026-12-05T04:38:37Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "8134147ad141342a",
-   "title": "TOPLUM YARARINA PROGRAM (TYP) KAPSAMINDA GEÇİCİ PERSONEL ALIM İLANI",
-   "summary": null,
-   "link": "https://kocaeliism.saglik.gov.tr/TR-397591/toplum-yararina-program-typ-kapsaminda-gecici-personel-alim-ilani.html",
-   "source": "Kocaeli İl Sağlık Müdürlüğü (Duyuru)",
-   "published": "2026-12-04T23:26:20Z",
    "image": null,
    "hospitals": []
   }
