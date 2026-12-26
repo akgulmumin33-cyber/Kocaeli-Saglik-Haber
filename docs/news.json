@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-25T21:16:50Z",
+ "updated": "2026-12-26T01:21:28Z",
  "items": [
+  {
+   "id": "52d3b55ad96a19ce",
+   "title": "2026 Yılı Kasım Dönemi İsteğe Bağlı İl İçi Naklen Atanma Kurası Yerleştirme Sonuçları",
+   "summary": null,
+   "link": "https://kocaeliism.saglik.gov.tr/TR-398111/2026-yili-kasim-donemi-istege-bagli-il-ici-naklen-atanma-kurasi-yerlestirme-sonuclari.html",
+   "source": "Kocaeli İl Sağlık Müdürlüğü (Duyuru)",
+   "published": "2026-12-26T01:21:28Z",
+   "image": null,
+   "hospitals": []
+  },
   {
    "id": "07e6752a0eb9919c",
    "title": "Kocaeli Üniversitesi Hastanesi Yemek Listesi 26 Aralık 2026 Cumartesi",
@@ -164,6 +174,16 @@
    "hospitals": [
     "Derince EAH"
    ]
+  },
+  {
+   "id": "85bec3be0ce9b863",
+   "title": "Kocaeli’den Galata Köprüsü’ne 150 otobüs kaldırılacak!",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY3hhYkc1a19VY3pYeUlTYXladDJqelJuTXZJZmY3TkhPRUxyaExIVk5FcDZPV3JSSFZpUXo4VWRITmtQZHlxaUYyZ0YwRGF6MENndGk2c3pvN2cteVNCLVpxTUNTV3JwTnFIbGgxVXFoTjBWZWdvbzROb0tLN1RIUndaWERzM1dFdDVF?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-12-25T11:10:00Z",
+   "image": null,
+   "hospitals": []
   },
   {
    "id": "09561206c0ea9cdd",
@@ -4432,26 +4452,6 @@
    "hospitals": [
     "Derince EAH"
    ]
-  },
-  {
-   "id": "c0c5321ca602e09d",
-   "title": "Sakarya ve Kocaeli İçme Suyu İhtiyaçları İçin 8 Milyar TL Yatırım Yapılacak",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WZG1rUlExZmFqT2xsNFNtVGRtdEpTemFpenhoYndTcHFpa2pJckRDZ1hzY3NEc3BPZFFtbkl5ekZhMGxUMG1kOFBaYUxQRzIzLVdITTFBONIBV0FVX3lxTE1WZG1rUlExZmFqT2xsNFNtVGRtdEpTemFpenhoYndTcHFpa2pJckRDZ1hzY3NEc3BPZFFtbkl5ekZhMGxUMG1kOFBaYUxQRzIzLVdITTFBOA?oc=5",
-   "source": "Mersin Haber",
-   "published": "2026-12-06T16:13:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "5b4f96895d3e1c55",
-   "title": "Kocaeli’ye iki yeni ortaokul yapılacak! 64 derslik için ihale tarihi belli oldu",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWGNvbFlqbXZOSDRVSTlRWnFQbkdTNnB2dU5jcWR3UzFZQmh0ZGV4QktXVG1TaEhNdW96c0tKa015elJDY3IyQVVEakNkSUVkTWhqdU5JZlZaX2lJbmU3NF9OSUtJNGJWRUZtZ1BmR00yTlpQQVkwanNuRlNIUkxyWWFqc1k0cXRwNml5Nk5JaERraEVZRmtKNGRLRmJ5Y2NVOFdvWXg5cmZOMmFuNFV5M1YwLWJiYjQwaHB1d0FwWXVBbjjSAcgBQVVfeXFMT1RxMV8yV2dreDI5eXMwNDczODlaTk5lOGkyTDlXZzhlc1pOaHlLRzRDR2d3RDBpbTczMTJrczlnb18yZWhaYjhORHNTUnE1aFpFczlOOXVtbnR0YWx5cm10aUxGc2VjNi1lcjRLbUV5WmYxZmN2WkxTeWE1ZTI0UE9wRGJXX2NYdVpUQmp2d2hfYm1rM2N6S0ZKQ2ZLc2hVejN2dG9OYjh6WDhXSE5kTndlU2VwNDE5di1JTFVoY3N4OWNNUXVuUW4?oc=5",
-   "source": "Çağdaş Kocaeli Gazetesi",
-   "published": "2026-12-06T08:40:00Z",
-   "image": null,
-   "hospitals": []
   }
  ]
 }
