@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-26T07:38:55Z",
+ "updated": "2026-12-26T14:27:10Z",
  "items": [
+  {
+   "id": "0fad97ac8c728c79",
+   "title": "Derince’de 461 milyon liralık hastane inşaatında son durum!",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSlg5dXFXMjhvVVI1RTlWN2NmX1h2SUEwaGN1ZEJpaFU0dG9tMFAyMldLSDY4eFQzVDI3c2VnUUVnSU1GX2I0eHRsSHd6UlRaM2E5b2lEMVhwb2RXbnU2YS1ZUDZIem81VGRTNmVveS1yYWhLS01KTmZYV2lBc1ozaDNyLW5scmd3V3BMMURadldYckdRcWdRQ3BsTjY0ODdQYWdGazhaVlB6YXPSAbABQVVfeXFMUEVIanRTSkpuWDFjRDVoTVE1SHpoYW1BV2NIY2RIeXM1ZWpiazJaVkZFb1dmOFNVMU8zOEQwcHBVV0JKa0xnQkdOQmUxR1pOektJRE5kVGVoXzYyQ2VkRzlMVjhUcDBmV1NfVFZlYlVHZFdpWHQxZmN4LTJ6bUxDVnBOQ3RfQThaV0NqNGZiWlVhbVRyVWRFOUFmay1DNzhOVHM1UDVGWnVaWWVVS2NxRkk?oc=5",
+   "source": "Kocaeli Gazetesi",
+   "published": "2026-12-26T11:38:00Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "1aab53f3decbfd8d",
+   "title": "KOÜ Hastanesi’nde bir refakatçiden tepki! “Bu kış gününde yastık da battaniye de verilmedi”",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSGlzaDNZM01ESEF4cHpQdnFDUzJwbXZIV2VTT1VIck9GRW1EU1FHUi1nUklSY295LVk1Z1cyTDZ2Q0ltY2kzSVNqN1dJSGNoM08xMWJsZWgycnUzZ0NiY3UzcjU4Q2pOMVdhTWtOclVhWDlHMVBTajl6b1doWU15b1BzNllrZUFNbEI1N21Sa1BGYVNjNWkwNFNCUnRQNlpQSVV5cFJ4dk4tWDJ5VVVqS3ZNblgza1dxc3NFUDNBUUVrVEQ2dEo4RmxiOW9GWVdKVV9xWlJUWldhN3g3N3JEVjd0dTBoTGc?oc=5",
+   "source": "Nokta Gazetesi",
+   "published": "2026-12-26T08:56:27Z",
+   "image": null,
+   "hospitals": [
+    "KOÜ Hastanesi"
+   ]
+  },
   {
    "id": "3acde796fedcf8f0",
    "title": "Derince Eğitim ve Araştırma Hastanesi’ne yeni doktor!",
@@ -224,6 +246,16 @@
    "link": "https://kocaeliism.saglik.gov.tr/TR-397591/toplum-yararina-program-typ-kapsaminda-gecici-personel-alim-ilani.html",
    "source": "Kocaeli İl Sağlık Müdürlüğü (Duyuru)",
    "published": "2026-12-25T08:40:58Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "87c5835583850459",
+   "title": "İzmit'te Görev Yapan Aile Hekimi Dr. Aşur Dost Haliloğlu Kimdir, Neden Öldü? Ölüm Nedeni Nedir?",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRDZYdl9IR2haVXJYSlJldkpVZm5vY0lNRnpPc1lwOFpBR05lQjVFd0xuS3B0VUU4c2tkck81b3ZXeEZUOURIU2ZWTmFla3RTY2V1ZTFnR01hNEFqT1hQZkY4aU9mS0VORVMydnFGazdiak4wVFh5T3cyWTdvbG9WbjZZMVdSVjBQTDVZdkl6TDF4NFpmTmlDc3pJYTZTdGN5Sm15cnFwemRfaHVtZVgzcy05RUplZXFES3RBZQ?oc=5",
+   "source": "Kahramanmaraş Bugün Gazetesi",
+   "published": "2026-12-25T06:18:00Z",
    "image": null,
    "hospitals": []
   },
@@ -4415,42 +4447,6 @@
    "image": null,
    "hospitals": [
     "KOÜ Hastanesi"
-   ]
-  },
-  {
-   "id": "a642ba01acc30d87",
-   "title": "Kocaeli Şehir Hastanesi Yemek Listesi 7 Aralık 2026 Pazartesi",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZm5Kc2xDSjlvMEN6ZXJPemNJV1lWa0c5S0JtdEtzUFBmTmU3bXVSUDhrcmNMblVRRWVPT2FkWm50MmY2Z19PNmwyVVFKWGxCRnV5SXFzdjlGLWMyQnNxWHFrWHJBWlRSNU8yYzdGektVQlRlVHUtNF9PMmlseFdTVFBfZ1k0OXRjclNKS3dPZ3NhVTNkdXlzQQ?oc=5",
-   "source": "Özgün Kocaeli Gazetesi",
-   "published": "2026-12-06T21:00:00Z",
-   "image": null,
-   "hospitals": [
-    "Kocaeli Şehir Hastanesi"
-   ]
-  },
-  {
-   "id": "2d75657e5603ab2e",
-   "title": "İzmit Seka Devlet Hastanesi Yemek Listesi 7 Aralık 2026 Pazartesi",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa1UxQVA1cS15ZkV0N002WktvNDZDN2hVYWM2TE9xMC1JdVNuMmgyNWQtcks5aTZoVks4VmdyM2ZxbUx5QWIzVG1YN2plOThGREI3OWhNMGVFUUFFYU9jbExWM0RaZzF3LXJaVm9JREI0VUloYVc2cW5NNk9id18zMkttLXhvekpoY0ktWkVyNjNsUUxEMk9IQ0tSRFhBZw?oc=5",
-   "source": "Özgün Kocaeli Gazetesi",
-   "published": "2026-12-06T21:00:00Z",
-   "image": null,
-   "hospitals": [
-    "SEKA Devlet Hastanesi"
-   ]
-  },
-  {
-   "id": "279b32b57d29ca93",
-   "title": "Gebze Fatih Devlet Hastanesi Yemek Listesi 7 Aralık 2026 Pazartesi",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMlJ0SFEzNVRlSzJrQUVvLVpXeV9KVzVWa3VtM1lsRUc2dm5SMEFNSEw1bV8teVJ4Uk1Oalg2dTIzb0JsVXlNTHhMMGlVdEloTWpRS3Vqem5oN3RNMDVVZE8za3JGR01oellfaWszZURCYmk4aWxvcmNMeGVvNHdqdW1RQmVMMjhQQXpUVXhQN1pDUTc4bWtfZTNtNmdfOWc?oc=5",
-   "source": "Özgün Kocaeli Gazetesi",
-   "published": "2026-12-06T21:00:00Z",
-   "image": null,
-   "hospitals": [
-    "Gebze Fatih Devlet Hastanesi"
    ]
   }
  ]
