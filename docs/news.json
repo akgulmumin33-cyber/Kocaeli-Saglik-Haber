@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-26T01:21:28Z",
+ "updated": "2026-12-26T07:38:55Z",
  "items": [
+  {
+   "id": "3acde796fedcf8f0",
+   "title": "Derince Eğitim ve Araştırma Hastanesi’ne yeni doktor!",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMUthWV9nbUlVbjdzQWV2ZU9ERWtxcHB0U3luaFhQeXNNX2o4ZzVNeGpzUUp4OU1qc2tjZmpOLURWLUJkdVI3cnduOFlaa1dKaGYwVnU0SUU0Y01fekJ5UWpnOGg4Vjhjekh5VTIwcjIyTkZRbTZvZ2RNTXJoWWN5amwycFlCZzJQb2c4?oc=5",
+   "source": "Bugün Kocaeli Gazetesi",
+   "published": "2026-12-26T05:48:00Z",
+   "image": null,
+   "hospitals": [
+    "Derince EAH"
+   ]
+  },
   {
    "id": "52d3b55ad96a19ce",
    "title": "2026 Yılı Kasım Dönemi İsteğe Bağlı İl İçi Naklen Atanma Kurası Yerleştirme Sonuçları",
@@ -4439,18 +4451,6 @@
    "image": null,
    "hospitals": [
     "Gebze Fatih Devlet Hastanesi"
-   ]
-  },
-  {
-   "id": "30f89316794628a9",
-   "title": "Derince Eğitim ve Araştırma Hastanesi Yemek Listesi 7 Aralık 2026 Pazartesi",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWnlPVHpIT3hDRFdQVUtBR1RNZWhXSXg3T3k0T21FQnZsRkdXUEdaemJOLURHRWxEM2wzSnluU1pYZ2tDOV9WRjVPYUpCWHNlVy1XTzhlM2lJNmk3bGZqdUNRVGtuQWRWUnZfUVBGVVdZdHVuZEc2cUI3R2VrR2UtdzB2Y19zY0VyNnYwTFV3MExDR3lKTWJSUEtfR1dxVE9KakU5SDFZbzR5T2M?oc=5",
-   "source": "Özgün Kocaeli Gazetesi",
-   "published": "2026-12-06T21:00:00Z",
-   "image": null,
-   "hospitals": [
-    "Derince EAH"
    ]
   }
  ]
