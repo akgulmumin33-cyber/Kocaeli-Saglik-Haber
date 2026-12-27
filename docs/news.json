@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-27T15:38:50Z",
+ "updated": "2026-12-27T20:01:45Z",
  "items": [
+  {
+   "id": "073b804b94676fd5",
+   "title": "Kocaeli'de acil servisler doldu taştı: Sağlık Bakanlığı'ndan salgın ve kapanma açıklaması",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdDVoWmtaaFBwdzhwMVNCb0JLelp6OEZ6UzdjU3ZnX1FEcGhuXy1YQ3ZIdDc5ZTlnWDlqcGFWV0JJMG1RR1ZXWmt5bUNxeGZMNWFILWpjTDdSa2Utc0t0UXVZeHAybEVDMHYzY3l1S3hQVThwNnBZQWdQNTZFWi04THhnNFJhZnZEUnF4ZU01Wm9YRl9JRVA2TGpSanRGcXpYdTRFSzFJTTlwWkxBaUlEbDRHdmNDd0toaVZ2aS1QQdIBxwFBVV95cUxNc240Q0tVbThnMW5ZbHB3M0RhVjJCRHRqUzNneW5DTms0My0weXZLOHdoNHdVMno4MXBNZld4VU1qTlliV3FFR0VLS0t1YTU3YmdNMVpVTkZPdzJNaVluSWw5VE5lQXR0WVhfbUQyVUhhVjBRNG5tdEt0eFJoUTdPWDh1MHhySzdETkVKbkRNUVpMSmZRYnBJc2VpeXI5cW9ZZkpIcTRLT294MENSSUtKQmx1SGxtaHFZUHdrcHhhZGh1ZnRPalB3?oc=5",
+   "source": "İşte Kocaeli",
+   "published": "2026-12-27T16:11:51Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "ae68f088808def05",
+   "title": "Dağıtmak istedikleri DERİNCE HASTANESİ Türkiye sıralamasında",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLXhSTkg4aG9SWFEtVEh3THEta3ZvdmVzek1tdXBNSTZ0ZXJ5Y0IxR3ZYOTBRWUVXR3Vpb3FFQmJaWGRoYkRkdXpISzRlTkdCM0U4dWJYWlVDZld4bWtqekk2endDeExDNGpPOFRZLUV0Y0RweVNpaDM1VTBGNGxITE41UXFHcVc0SGtra2xheU1YOWlGWjRxaGRxS0VsUThsZG55WHcxU2ZYSVNIdi04bUxZUFdkUjZmS1dsTTl0S0Y0QdIBxwFBVV95cUxNTmxKTUp1UnBmc04ycENhU05fVFN4WFJUZXduRExBVFhJcEhHYk9LbVNqdk5SQnlTMHZDSFpqNE9SenI3anRCNXQwYUU0ZnNoR0p0cXNKd2ZueGJFa1JVVEJ4WktyVjdxSG1ScldzalNsTkVDVW0yZ2xUUHRycmRKM2RQMXFHRjZtakhxNkdnME43c2g3SGZXUU8zYVNiQ2RGNGVGcTlGV1k2cWgwby02Vzl5R2R5bGVaTnNpSlAtb2V6NkpHRDNV?oc=5",
+   "source": "Kocaeli Gazetesi",
+   "published": "2026-12-27T15:00:00Z",
+   "image": null,
+   "hospitals": [
+    "Derince EAH"
+   ]
+  },
   {
    "id": "fcc461e9e1fd6752",
    "title": "Hürriyetçi Sağlık-Sen Gölcük Devlet Hastanesi'ni ziyaret etti",
@@ -40,6 +62,30 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUjNrQVBQbENmVzM0bG9yYWZ6Z3kyUUdYOHZVNzA2eWEyY1VaR1BLZjlhLThTTkZuZF81bmZOdWZzVm9KMWNkcERxMHBfdlNLa0JuMG9zRTlpaVVRZVVudnI3Sk5pdUJWc0xNMXVrS05Edm53bjdtWTBCVFhuN0xWS19pYkgyNmlUWlVhSnF4ODR3bmNELUJjbkRUWUFGQmhCSGZVdlRNdVI5cUR4X2tN?oc=5",
    "source": "https://www.bursa.news/",
    "published": "2026-12-27T13:17:30Z",
+   "image": null,
+   "hospitals": [
+    "Gölcük Necati Çelik DH"
+   ]
+  },
+  {
+   "id": "32048c4026cda01e",
+   "title": "Hürriyetçi Sağlık-Sen'den Gölcük Necati Çelik Devlet Hastanesi'ne Çözüm Odaklı Ziyaret",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTkFEUlZKaEx2Q1I4Y3hUYVpzTUZNTzZKM1hqYVE1UWg5b3E4Q0tBWmkwNXZZdFlfSFFzM0NBN0dJbHY0dHNqblNDalAyQlIyQzZpT3hnR1dIalpDWnozYV9DNW1tcDRTVFByRnBGemg4X0ZURHlCY3VYUjZNYW9UMlB3cFhodzB3REZGcVBMakpyRE5Dbk5GY0JSeEJWTWpZVTVwTG5wYmdubnpTQktEZ0xmemR5OXdXdmQ4MkFYOA?oc=5",
+   "source": "Anamur Ekspres",
+   "published": "2026-12-27T13:17:15Z",
+   "image": null,
+   "hospitals": [
+    "Gölcük Necati Çelik DH"
+   ]
+  },
+  {
+   "id": "c76c715fe757d363",
+   "title": "Hürriyetçi Sağlık-Sen Heyetinden Gölcük Necati Çelik Devlet Hastanesi'ne Kritik Ziyaret",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYWRSbTduTHdiakJFeXV2MDVDX3JhRkE5cXpiR1FTVzdMV2ZNSW1wcnZodV85Wm5FR1E5enAxbDNJLVM5UVluTElrLTFqWTRLVzNCaTZJa2c4NTFMOXlseng2VGVxZXBWeVJTYUJrYWhxcElONjc2QTVLQjBKTU9NV1BQYWM5em50WTdpSFpzWXFnRzhEbldhaTB1OV8zbndFUFR4X0hQVExCTkYzVVhXbTVrZ2Y4TC11bGdEeU5fONIBxAFBVV95cUxQXzUzOG1uTGs0QXU3UVB5NG0tUDVrYTAtWWdCZ19VQnE1TWJPaFpqTkZfR2ctV1YzdlNFSEFsWjFqVTZoaFhZX3NsTi13d1B2alpqQjl0TUZQOUZrUFdSdEtPb21rRW5VSzBXeVZ1bHhFQnUyWnQzVENHS2RyQUFJSXZDNE1qcENVWG84VTRUNHNyQmVQVVA1N3JZLW9fckZJaHVMUnAxYlo4RFZnV3ZNMWIxNXBjaE1DenhDaTV0ZHAwX1ZX?oc=5",
+   "source": "gazetegundem.tr",
+   "published": "2026-12-27T13:15:41Z",
    "image": null,
    "hospitals": [
     "Gölcük Necati Çelik DH"
@@ -4408,50 +4454,6 @@
    "published": "2026-12-08T06:39:00Z",
    "image": null,
    "hospitals": []
-  },
-  {
-   "id": "190f914476ca7945",
-   "title": "Kocaeli'de 24 derslikli Anadolu imam hatip lisesi yapılacak! İhale tarihi belli oldu",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWkJIeWdVdm9xd251UzYzOFRfQUpVdG13eFNBNDNpXzNWRDVWa0JrNDRuXzlMUXloeXRsVnhjaUN6VFZ6T0hySlNteDBwU1JIWnR6VlVBM1EzNmVkcUhIZ0dqdGlac19oNEJ5cUM1MER5LXJjQk10UENxckgxcy0xLXFyemlSdlgwcmliNy1BZkliVzg2MUkzNGhFUXNLQVhwN2U1YUlpcGtvZWc5YmJiTUpOZGtfTFpVOC1FQUs1Y0ZPUDVZWWVfTWYyLWdzZFhJZ3fSAdIBQVVfeXFMTVpCSHlnVXZvcXdudVM2MzhUX0FKVXRtd3hTQTQzaV8zVkQ1VmtCazQ0bl85TFF5aHl0bFZ4Y2lDelRWek9IckpTbXgwcFNSSFp0elZVQTNRMzZlZHFISGdHanRpWnNfaDRCeXFDNTBEeS1yY0JNdFBDcXJIMXMtMS1xcnppUnZYMHJpYjctQWZJYlc4NjFJMzRoRVFzS0FYcDdlNWFJaXBrb2VnOWJiYk1KTmRrX0xaVTgtRUFLNWNGT1A1WVllX01mMi1nc2RYSWd3?oc=5",
-   "source": "Kocaeli Gazetesi",
-   "published": "2026-12-08T05:27:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "f2a95e0aba53b036",
-   "title": "Kartepe’nin bu mahallesine 24 derslikli Anadolu lisesi yapılacak! İhale tarihi belli oldu",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVC1qMThwTHh6dTMtejhyZG5fMHJkazBfMER0X2tTeXc2TlVJZnNTdXUtajYyR09HMUx6SmxGU1RvQ3BrOFBydE90VmtFZS0xR2RnZnpkaW5HblRqY1JCb0xJSzVlMk1OODlDbWVYNllIM1JNSmhTUmtjZEw3UDJab21jV3dteFJwZXpfb2ppLWNPejkyVjNyQ1ZQZ0k1UWdmak9NWE5iVHlZLUlfQ3c0anFTWWRlS2piNk1QZllndkQ1dW92RDRVbkdkNnAyN3IxcnEw0gHYAUFVX3lxTE1rLVNTNWI0RnQzM0dZQmpuek5ocFNIcUdoWFhSd0pFbmtRa0g5aVpJMWtmajVpNWpqQ2NSVi03RVI2czZmTHZtbUh6Ry1KSHBzTklWclJveHdKOUhnNV9UX09EUVdid0VmWGNCcjlqZmJwai1qTzR4SnRJZ3VZdTNpTHpsNjdtOUpRdE1ydmhtQjFSaXFrVHoxSXJHMmRvV184WW43djl3VmZ6VzYyekUwczVuTUVPcjRzQmlYMjhUbDRnSUFhdTI4c1lYQ2VZZEc5aFJ2YjVYdw?oc=5",
-   "source": "Kocaeli Gazetesi",
-   "published": "2026-12-08T05:20:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "e9e0255fd7d4a5fb",
-   "title": "Körfez Devlet Hastanesi Ek Hizmet Binasına İnceleme Ziyareti",
-   "summary": null,
-   "link": "https://kocaeliism.saglik.gov.tr/TR-399770/korfez-devlet-hastanesi-ek-hizmet-binasina-inceleme-ziyareti.html",
-   "source": "Kocaeli İl Sağlık Müdürlüğü",
-   "published": "2026-12-07T23:40:12Z",
-   "image": null,
-   "hospitals": [
-    "Körfez Devlet Hastanesi"
-   ]
-  },
-  {
-   "id": "0fdfed9da86fdfe5",
-   "title": "Darıca Farabi'den bir ilk: Meme kanseri tedavisinde yeni yöntem!",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVXBRLUxwLVk2eHZKM3F5MDZKclhfdU5lWEZhWXFFRU5zbGN3MjFpcHN2SVhXcVhxVlpEVnRkTW5hd2xvajBtMDlZeTBDcDJaX2ZxaTBJZFJwNTRNWmthbUo1OUh3cjFxMXduREQ5VDJENjlxYW90M1h4eVdkbWpqbDFvREVZR1pmSmswWmpLMHR4T01KRG5zZkNxZDRjLVFqOHhB?oc=5",
-   "source": "Darıca Gazetesi",
-   "published": "2026-12-07T21:50:45Z",
-   "image": null,
-   "hospitals": [
-    "Darıca Farabi EAH"
-   ]
   }
  ]
 }
