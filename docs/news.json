@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:45:02Z",
+ "updated": "2026-12-27T01:58:50Z",
  "items": [
   {
    "id": "c12e306862bff7b9",
@@ -60,6 +60,16 @@
    "hospitals": [
     "Gebze Fatih Devlet Hastanesi"
    ]
+  },
+  {
+   "id": "341d02d7e9ebf749",
+   "title": "Derince'deki acil durum hastanesinde inşaat yarıya yaklaştı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUVkxeGJSQm43NHROaExkSlpHbVNqdEtlaC1UMzlIZDlzT2NzaVBYRnRVTWw3OXVRbjZvN3RRcnQtd0NrRjQ2djc3MFd6RTNZQS0yM1BtR2VaRGtTNzh6aTVpRnFoMmtFVUJFNFN3OUlHTV9nRDlwZGc2Y0JaMVNRYTdneHRaZmFKdm54R1B4QXJoeHVTbldpaEp6dzF5X1lpRXVlM9IBqgFBVV95cUxPUHVJYm1JYzdRNlJ4TmVHVldmenpoME83QUR6Qy1XRjZIVU1mUnYxV0RMUWlyeXl1RURMUjB1SmthLWxLLTFNRlYzWEdEaDZ4elQzQmlET1gwbEhtdXlRUG8xUjRzaDhqcm5SUHB1bWxkZDdCYXdGbVMwUW1ieHBPenVrZ2J6eExQSTZOclZiSzZnZmdnRFRocVM4X0x1SDZ1T1ExMlRZUDNydw?oc=5",
+   "source": "Kocaeli Denge",
+   "published": "2026-12-26T12:26:00Z",
+   "image": null,
+   "hospitals": []
   },
   {
    "id": "783617d77b471d3d",
@@ -4444,16 +4454,6 @@
    "hospitals": [
     "İl Sağlık Müdürlüğü"
    ]
-  },
-  {
-   "id": "c8c05722f8e36122",
-   "title": "Kocaeli’de iki ilçeye yeni okul müjdesi! Toplam 48 derslik yapılacak",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb2J2RmloWUYtcWtjNnhxVGd4dzN2TUlvckxvYloxckVvMXF1ZzNlcUJGYUV3RU5xSGxRc01MN2JwQV9lRFNiM3dSd2k5WFlHOE5MaDBoUzh2R1ZKU2d1WFZaOUw4LUhheF9zRXlsVWFBY0h2alFuNm5mREh2WHluaUVDNjY2bFFZQVNvUVVBRDRuckszaG1YSmdodml4cXRXbDZGbzRoZEg4RGFxeGc?oc=5",
-   "source": "İlke Kocaeli",
-   "published": "2026-12-07T10:56:07Z",
-   "image": null,
-   "hospitals": []
   }
  ]
 }
