@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-27T01:58:50Z",
+ "updated": "2026-12-27T08:38:04Z",
  "items": [
+  {
+   "id": "f542801a55c3b750",
+   "title": "Hürriyetçi Sağlık Sen’den Gölcük Necati Çelik Devlet Hastanesi Ziyareti!",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMC1oMFA2R216VFFQLUQ0eGo1MWZrd1phNHpwNjZsclZaQ2RVVXN3NURRRlktVnVjMFBtaThMT21WTXZSS2ttQWp4VzlXRUtqUGRSam1WaVJyWHR2YVZUNlJ0cHpUcmthNUQyVkhMeFdkR2JKOGcwM09vMGNJb1c2MXlFZXJRT1FwcFNSXzFaRTlMNUxXZUtidHdYSQ?oc=5",
+   "source": "haberkocaeli.com",
+   "published": "2026-12-27T07:47:43Z",
+   "image": null,
+   "hospitals": [
+    "Gölcük Necati Çelik DH"
+   ]
+  },
+  {
+   "id": "29ed25e75b9435a3",
+   "title": "Kocaeli’de hemşire eksikliğinin giderilmesi için çağrı yapıldı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEVLdW0tYnBxbUhoVURTTnlWOHp2akdpdlAtekVIaDFiV1BKYWk4ZDd2Zjdtamw3MHFOVXliUGdQN0JzYzJ2TnZ6QkZLOHV4SlE1cmkzY0Q4VWlHcEZDQjZtOWQtN2pDRDlqT3dwTEt3MFVQNlJBRnNHUGJxRjc5czRSV080dDktdlhrSjJJbS1lOTB3cFFtVG9IT0RHWjdQeTllN3F30gGrAUFVX3lxTE85TThEMlRSNFFhd1BYQlNkaDBSMkF1azFOTTRxSEE5MW8weFpqT0dFdjZaRWdyMEdyTmR4RmtiMS1SQzR5TXVCR2FBRDZrZDZuVFd5QnZhN0lUZEhvWDA1TUw2R3IwU3RQUzM3bFpQdkhfUGpaQnBRVjRBUXFqQ0dEeGhwWGJWUUxsdnVBMm52SDZlMnlGcDNUTFFvRHBHVGlyUXkxMGlEYjRidw?oc=5",
+   "source": "Kocaeli Koz",
+   "published": "2026-12-27T07:34:00Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "77261612c2361994",
+   "title": "Gölcük Necati Çelik Devlet Hastanesi’nde Hemşire Eksikliği Gündeme Geldi!",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ3EzNHVYQ2dIZ2Vway1IVUJnNVJHZThLX0dDY3Q1N1N3VWhoMHBtQUEzemN3Mm90MUpac3hkX09LUmRZajlWWjJlRDlic2tNV3ZQU2w2NHJfQnVVTmF3TzdTWUZ0MUtPSTB3UHJ5dTNqMzRLVzlDTmkxZVM1bVU2Um10VUsxWml4dXkxcnNYanVYa2VUbDdrOXlBdlhjLUpVZ3c?oc=5",
+   "source": "Kocaeli TV",
+   "published": "2026-12-27T07:20:00Z",
+   "image": null,
+   "hospitals": [
+    "Gölcük Necati Çelik DH"
+   ]
+  },
   {
    "id": "c12e306862bff7b9",
    "title": "Kocaeli Üniversitesi Hastanesi Yemek Listesi 27 Aralık 2026 Pazar",
@@ -4422,38 +4456,6 @@
    "published": "2026-12-07T19:54:59Z",
    "image": null,
    "hospitals": []
-  },
-  {
-   "id": "3ddc2e857c13f1f2",
-   "title": "Kartepe Teleferik 8 Aralık’ta Kapalı Mı, Ne Zaman Açılacak?",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yUEx5aEs5WkNDUlQ3OXdldzcydm9NWEYtd3Jpc3Jqb1lUTmw5WDZrX2VwWE94d0FDTDBxQjR6ZzdxelBDMHMza1Zfb2NvbTNFdC1XZEFuaTc4dU8yX05RbGx2SU9qRVcybWFHUEo1a1oyeTQ?oc=5",
-   "source": "Özgün Kocaeli Gazetesi",
-   "published": "2026-12-07T17:16:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "4fb1f7c3ca55dc5b",
-   "title": "İzmit Ziraat Odası Başkanı Yusuf Karaaslan hastaneye kaldırıldı!",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVFFS1E0OUs5eUx1dGhTc3dGbmZERVR2NlYtaExvcXVZc3FieTRRMDZiOUFTczVPMS1mZWdKZG1EZHhfOEZodnBGaGVXX3FqdVdYd2JPQ0tYRmFfb0tsZ2hXZWVCaVUteng2RTNBSzZxUkJwTUpySllBQS1qYnJQX2ticnpYcjlnNHhRTnZLSnBEenU2TnVCSEZzWQ?oc=5",
-   "source": "Özgün Kocaeli Gazetesi",
-   "published": "2026-12-07T14:23:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "adf9d92914105b67",
-   "title": "Diyarbakır İl Sağlık Müdürü Emre Asiltürk 112 Acil Servis çalışanlarını ziyaret etti",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQkxhMXZUbDlhTWFzdG1ScFFRT0xoNldReGwtTy12WUlzNGhSWENwS2lRdkNMRTEwbFNqN1I4bzZ4Vy1reS13enRqcWF0cjJHajNLSklvRmZIdmRKM0xob3pycldZeDZPYk8zM1pjQmdyLVRneWlyVDhxS1duOUZxSHBjeEFWeWZydlNkNEo3VmRHYkh4a3hqMDM0QWpLNnpYZUJMN21nRkY5ZGV4RWE4cEtZal9xbTgyWUE?oc=5",
-   "source": "Haber Sunum",
-   "published": "2026-12-07T13:25:17Z",
-   "image": null,
-   "hospitals": [
-    "İl Sağlık Müdürlüğü"
-   ]
   }
  ]
 }
