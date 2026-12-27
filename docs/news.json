@@ -1,6 +1,118 @@
 {
- "updated": "2026-12-27T20:01:45Z",
+ "updated": "2026-12-27T23:46:09Z",
  "items": [
+  {
+   "id": "e9e0255fd7d4a5fb",
+   "title": "Körfez Devlet Hastanesi Ek Hizmet Binasına İnceleme Ziyareti",
+   "summary": null,
+   "link": "https://kocaeliism.saglik.gov.tr/TR-399770/korfez-devlet-hastanesi-ek-hizmet-binasina-inceleme-ziyareti.html",
+   "source": "Kocaeli İl Sağlık Müdürlüğü",
+   "published": "2026-12-27T23:46:09Z",
+   "image": null,
+   "hospitals": [
+    "Körfez Devlet Hastanesi"
+   ]
+  },
+  {
+   "id": "54ff67c96fedd24f",
+   "title": "Kocaeli Üniversitesi Hastanesi Yemek Listesi 28 Aralık 2026 Pazartesi",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmJIQU9TeTlPSjV2Q0lOdDg3NmJzY1Q1WU00SF91d190MnFCeGI4dzRua3pGdUhWSWFMLUNFUXRpN0JNcXFTNGlsVTJNdl9GZ2tCN1B1OGhxcUVjODlMMEdHbUI2MFY0RGgyOWd5M2JhdjM0MndkRG8ydElYSEhDREpGamo1aTJVc3RYTDhtQUJ1ck5LQzVKY2JmRktIS0hKc1hn?oc=5",
+   "source": "Özgün Kocaeli",
+   "published": "2026-12-27T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "KOÜ Hastanesi"
+   ]
+  },
+  {
+   "id": "8ac7c240c3e4662c",
+   "title": "Kocaeli Şehir Hastanesi Yemek Listesi 28 Aralık 2026 Pazartesi",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUmhhb0dQTEFaUGtaNzF5cWtFbGhVTExicWYtVG04TThvYU1ybWJMVWdkT2V0WkN2TUlXMnhjSXk2bnJIdk9tbzk3VmNTdFBXS19oeGVZZF80U0VNNU5QVU9CcWdWTFhWR0NwUktXVkFvaTlZbjNEdHNxdzAydUpqT3BwRzF5d0NvRUtwLW1uNnE3blViMjRpRGxn?oc=5",
+   "source": "Özgün Kocaeli",
+   "published": "2026-12-27T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "Kocaeli Şehir Hastanesi"
+   ]
+  },
+  {
+   "id": "ef95936ce759948f",
+   "title": "İzmit Seka Devlet Hastanesi Yemek Listesi 28 Aralık 2026 Pazartesi",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVNmOU0xMGlWVEZ0c1lnSGNreVZWTDdmNzN2R0liSFJJMjVkb25JZzhaNWUwT1RROU1CSGJMV0stTXdqMlc5Z0xEdENVSmV2X2FOQmJlMTNROXB4LXkxWGVxODZCQW8wa2dhWnBCWXRlTTdmaF9keElFMkR3WEo4ZjZNMTRwZFc0Z3c4Mjc2VWpwUjczRUswNEFUQUl5Nm8?oc=5",
+   "source": "Özgün Kocaeli",
+   "published": "2026-12-27T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "SEKA Devlet Hastanesi"
+   ]
+  },
+  {
+   "id": "5fc801636ed59b95",
+   "title": "Derince Eğitim ve Araştırma Hastanesi Yemek Listesi 28 Aralık 2026 Pazartesi",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcUVBVzRLN01SclJJNXpKc1ZkWm0yMS0zREpuQnF0dF9Ya0Z0UXdWZVhjM1NzTXZqckF3MzJCVlpMX1lvUU5HQi1EdkdOLUJFR05QZmQtX1hTWjBzeGI5R0RiM3FxMUpTcXJIaUU3V2hoS0xIbjM2SXMxUHZLOVZzMnlUekRyWmw0NGw5NTVzalh4RDB0U3hJX1hKak15eGlIbEE3M09vSWsyUkQ2?oc=5",
+   "source": "Özgün Kocaeli",
+   "published": "2026-12-27T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "Derince EAH"
+   ]
+  },
+  {
+   "id": "d34c4d03b6c482ae",
+   "title": "Gebze Fatih Devlet Hastanesi Yemek Listesi 28 Aralık 2026 Pazartesi",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR2p2SVhBNXBMbXVPLWl3YWhDYTVOVFlRN1hZWGsxcTBadkNiSU1CQW5ld09ESjZXMjI4RGdiSVluRTJLZk5PVWU0M3FuTWFJUlc0WDFZMjlxMFNRVTEwRjd0XzZKd3ZUTmlOTWNqR0hvaVB4Z0NMc0Y2NklSdnFGNlhhZzdITVJpQktNbUMyOTFIeVkzYTFUaUFEdm5IVlpq?oc=5",
+   "source": "Özgün Kocaeli",
+   "published": "2026-12-27T21:00:00Z",
+   "image": null,
+   "hospitals": [
+    "Gebze Fatih Devlet Hastanesi"
+   ]
+  },
+  {
+   "id": "2c7f57fd1d617106",
+   "title": "Kocaelispor efsanesi hastaneye kaldırıldı!",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEotQXVNQ01jVnQ1OUc2NEFkck9vVnVZM3A4YUxvZDNnNEZjUi1wM2Y1Y245N1l2RVo5LXBhS2syeUZpR1RSbG9aMW1jLWl3TUZWcUNXNHdvQ3BRaEFEMDRKTkRWTFIyRVQtYTVlNkQ0MFBiMG9iRjM3NW1QcTkxSkNjR0lFNUZHVWtR0gGQAUFVX3lxTE5MMFRZR2tMZVBwMVR5aTVDZDNTNFcwdDlqX3ZYWkM4MEt0Q0o1UmpuWU1nRW9DbFRxZUo3ZjFpYzgtV2V3ZFdPZE00ZXh5anltR1BXZmNFYy1CTm8tZ0lFdVRKTXpKUzBWT1N0eDVUdXl4c3lkMkEyRTVSWFRFdUthZk5lUE43dDNJOFZZZXJlRQ?oc=5",
+   "source": "Ses Kocaeli Gazetesi",
+   "published": "2026-12-27T20:39:00Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "5aebf2fbd41a6c5c",
+   "title": "Kocaelispor’un efsane futbolcularından Ceyhun Güray hastaneye kaldırıldı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZEFTcXJDcmRjcE1qMHlLMmN6aHZfT2FDd0M2WGMxbnU2REsyZGFoMXJkZDNBM0J4aUxObkZjMkRUNm12Z2lQaGhWRnU5TU84UDNhQWY5d2VNMGttQ3h5SEFwM0wtaXNBbGNuUU9WU3NQNnlOQ2E0WmFWX2toN0x4dGlUS1VPMGlaQThpREI5ZVAzTUVURU03MTZnT1Y0STZaU0FOaG5B?oc=5",
+   "source": "Özgün Kocaeli",
+   "published": "2026-12-27T20:22:00Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "548666c61c9af537",
+   "title": "Kocaelispor camiasını üzen haber! Ceyhun Güray hastaneye kaldırıldı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmJTdEZtNGFfQ1hTaDdhTDhPbE9LQ3dLVG5PbG00a1JLeUdud0lFaWdXbDFKZXEydGtUbmpGVnNySHdPQnEySldkRVduUk52QmtHZGxFX21iUUgyb0VvMTd2aFZfZHlUVTFvaDBLc0huaXJWbFBjRU5ZVUVGMmdvV0RmNHh6UzNONnF2SlFPbmFMZWpnamhsZtIBngFBVV95cUxQRkd1M202b24tYlNCNHVSZHNqNzlEODlaUW1vQUEyWTlXYjdIQmh0YTlMQ1JqUVc0Q09aeDNjaGhSdFFGNE9ncFlWcmJNTXNDM21TTmljVkJtX2w2U3hVVnNvdE01VkpsTkdKSXhXdjlOZUROcmRWSm1YVFA4RjN3QlFsR1pHTFBtRXJRb0NTS3FsbTAtb1JQOTAzbnB1UQ?oc=5",
+   "source": "Çağdaş Kocaeli Gazetesi",
+   "published": "2026-12-27T20:07:00Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "3ff2398fdfa0e672",
+   "title": "Kocaelispor efsanesi Ceyhun Güray hastaneye kaldırıldı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSG1DajVnamNzbDhlaEFleGptS3N0V3NrWHdkQVVEcGVsR0lhNTZ4ZnlLbWRKdEYtdjBmbnFpVHY5ZS1JYzBKXzJ3ZnR1TjJwSnZPdUxMd0c0NGpVdjJSeG5JM2pfR2xub3h6WEJNMzZ4d25UT0xDNnM0Q0tRLXM1Z2V5MjJLZ3lsbGFJUHFjUUJ5clMwVUFzWS1SY21wbXM3T2Vr0gGoAUFVX3lxTFBpb1F3UmQ3RE96T1pMZlU1N19zNEV3S2t1djhyVjVyOXJ6TUU0NzBwdHlVV21kRmY0NGoweGt2NUxMcHoxcDM0bXQ0a28ybkVVd3hVRzNndVhFNG1BS2FVVWNXbGY3ZE5EWkdvUldCVlhDVmJSU2RHU0ctODhNUmpmc1hKakxlUG80TElaUzkwY05ZWnZ2QmZPc0U2WkNqcXlEeHA1Q2xWUw?oc=5",
+   "source": "Özgür Kocaeli",
+   "published": "2026-12-27T19:30:00Z",
+   "image": null,
+   "hospitals": []
+  },
   {
    "id": "073b804b94676fd5",
    "title": "Kocaeli'de acil servisler doldu taştı: Sağlık Bakanlığı'ndan salgın ve kapanma açıklaması",
@@ -4344,116 +4456,6 @@
    "hospitals": [
     "Kocaeli Şehir Hastanesi"
    ]
-  },
-  {
-   "id": "9228bcdc1b23a8b2",
-   "title": "Kocaeli Üniversitesi Hastanesi'nde anlamlı açılış",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYVhkYVZTRGdxMVRTRF9EVEtvdWFLbGxucExraUZuc1lVY0ItY1ZaZTI4RkYwMHViNUZhR0NHeHZMR3V6Nk1vTFVjOUp6ZnU3a0Q2Y1hrZGFQcU1CUDktNDVXSUs2RDBCUjVPSGtWdmxCTWFqT1d5b2VmU3cydkZnYXVCbXVybWJIMkxuX04tQllucms00gGaAUFVX3lxTE9BTmVTREZBUjFUekdISUViWUpObDd4RFQ1SFNEYU5BWG1pclhuTThYTGdjWnl4ZlFUaGlabm9EOWpSenF3TEVNdV9yaVR2Y0dMMXpjNlM0TzdUVHFhOTVHM0dJOHpOQlF0aUFPbmlZM01QU0lmckpkZlNrZGk3MjVtUmtjYnk1S1VoVXhjQVp4blhydVZnOFAzVlE?oc=5",
-   "source": "Ses Kocaeli Gazetesi",
-   "published": "2026-12-08T11:32:00Z",
-   "image": null,
-   "hospitals": [
-    "KOÜ Hastanesi"
-   ]
-  },
-  {
-   "id": "389706eaa6014eba",
-   "title": "Kocaeli Üniversitesi Hastanesi Çocuk Onkoloji Servisi Bünyesinde Kurulan Çocuk Giyim, Oyuncak Ve Hijyen Destek Odası, Düzenlenen Törenle Açıldı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOcl8yZXV4aWhRMmYybS1ZZ1ZRbEFXSHVOaW5EMTB1dVRXMTJ4Y0dzcldmb2loeXBSZEtoTU8wcnJLamlZZUxheS1BbHpVZWw5N2RIdWFxaEpvTFFKR05kQ25IbFhiTnVCNU84dHoyZ3hWYzZ3bGlsQ1gtMnRqSHRDcksyX1J4UWtBalh1NHk4ZFVUQjh3SUk0YmxXZTFDLU5EazdneFIyZ0lvcjB5VWVzSXplOW05TVZEQTlGSW96ZWFkVzUyQjFqM1Vlc0ttcC1ZQm5pVnVKdEZfelpQYk9ZVWV0RTdJM1RnOWNkRDlUWlVFa3ZBRTIwSU1vYkV1NG13SHFpMmhCR2xfaDB6OVRGbmVrMNIBkwJBVV95cUxOcl8yZXV4aWhRMmYybS1ZZ1ZRbEFXSHVOaW5EMTB1dVRXMTJ4Y0dzcldmb2loeXBSZEtoTU8wcnJLamlZZUxheS1BbHpVZWw5N2RIdWFxaEpvTFFKR05kQ25IbFhiTnVCNU84dHoyZ3hWYzZ3bGlsQ1gtMnRqSHRDcksyX1J4UWtBalh1NHk4ZFVUQjh3SUk0YmxXZTFDLU5EazdneFIyZ0lvcjB5VWVzSXplOW05TVZEQTlGSW96ZWFkVzUyQjFqM1Vlc0ttcC1ZQm5pVnVKdEZfelpQYk9ZVWV0RTdJM1RnOWNkRDlUWlVFa3ZBRTIwSU1vYkV1NG13SHFpMmhCR2xfaDB6OVRGbmVrMA?oc=5",
-   "source": "Kartepe Şehir",
-   "published": "2026-12-08T11:32:00Z",
-   "image": null,
-   "hospitals": [
-    "KOÜ Hastanesi"
-   ]
-  },
-  {
-   "id": "5d93b9b86399786b",
-   "title": "Kandıra'da hangi iki mahalleye yeni içme suyu depoları yapılacak?",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON2xwUDN1VEU4YXRMc3U4RG1JUFM0UWRscTZDemJCUW5yUFpmWnlZVElVd21iTWZLYTA2b3VlaVg0QWNGWWI4c1NOWmQwLTU5OHlNSHI4T2tHZ1RRQjhubkp4eGg0Rlg5UlBTZWxKWkJhcVdDWHd0UHg2b0ZDX2lNTjdxaGpBSWtNLVHSAY8BQVVfeXFMT0tGZ1hieXVCcjN5N1FtbnJaVHZoYVp4Yl96alpRN1EyeV92Yk1FLVhyY2c3UWJhNVVYN3JiM0RPYmVyekNyLWZjMFpuUVRxLXlqZmQ1WTVxQ3FRWlJNOFR3UDNic2Z1ZENHWnlSbnRvY1lJRTNEaTZpeXdyXzJ4bWRpZ19YQnpWYW5oS2QyZnc?oc=5",
-   "source": "Çağdaş Kocaeli Gazetesi",
-   "published": "2026-12-08T11:25:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "4941f8abed5006e1",
-   "title": "Körfez Devlet Hastanesi ek hizmet binasında inceleme",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNHVhRDFPcVpQd0dlUjRzY0x1My0zaDZrMzRJcC1aMDRRRzdSWGh5NWhoeXN1ZnprcXlVNEdJbkc4dWh1b3ZoblBKbk02Uko4b3Uzc3JwUGpNSUl6NkNSRWFNTVFsVkpDWUh2cExDYk5aYUhCbEE1Sk9Qc3I3VFdJb3oxVnhPNmFNTHV6Q0dxRDZwVW5ZQTN2dVhhUXlYVGpYZmY5cXhmLWFlMkhuN2t2eWNqUzROb2tfOC1nVVlUcHl0YUJ20gHEAUFVX3lxTE80dWFEMU9xWlB3R2VSNHNjTHUzLTNoNmszNElwLVowNFFHN1JYaHk1aGh5c3VmemtxeVU0R0luRzh1aHVvdmhuUEpuTTZSSjhvdTNzcnBQak1JSXo2Q1JFYU1NUWxWSkNZSHZwTENiTlphSEJsQTVKT1BzcjdUV0lvejFWeE82YU1MdXpDR3FENnBVbllBM3Z1WGFReVhUalhmZjlxeGYtYWUySG43a3Z5Y2pTNE5va184LWdVWVRweXRhQnY?oc=5",
-   "source": "Çağdaş Kocaeli Gazetesi",
-   "published": "2026-12-08T11:21:00Z",
-   "image": null,
-   "hospitals": [
-    "Körfez Devlet Hastanesi"
-   ]
-  },
-  {
-   "id": "e0af36bf29669d84",
-   "title": "Kocaeli Üniversitesi Hastanesi’nde Anlamlı Açılış! Çocukların İhtiyaçlarına Destek Olacak",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUG5UbDBzeG15QWQ2RGczMFVma0R2ZW10XzVWU2F6N0pvODRSRXRjVVlySWZYSEpBZXVuMmdNSkdOcnZ3MXQzM0pzYjQzR0lOTU42NEdWLXVabjBaV1NmWmxvNDFCWmh3UXk5ZkNxODd1a25jMHVJQkZTaG5pWHJmZHZZZEZpa3BIOURXc1ppcEg1SHBLNDF1YXBqSzhBM05mREZFMHlleTVOUDRFRnlfWHJmeVU4LU0?oc=5",
-   "source": "Kocaeli TV",
-   "published": "2026-12-08T11:20:00Z",
-   "image": null,
-   "hospitals": [
-    "KOÜ Hastanesi"
-   ]
-  },
-  {
-   "id": "200b6d66c998bd75",
-   "title": "Vali Aktaş, Kocaeli’de tedavi gören yaralı madencileri ziyaret etti",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQenBaSjJKR1VJN3hYd1M0anVPM0dYdVRNZ1RCY3pPQVdyNXFZYVl0S2lPNHRhN3ZHdlVkd0wtNXNzSDctRDdMM3ktSkdsVzRVM0wwNkc1UjgzSnFOeU5aSjdHV2pFZ0ZCWlJXc3lHRGVtN0w1Z3U2RHY0ZDRWWjlUZnRRZzdxQi1xZ1EtQm9XdS1TVEJOWVM5VDUxU0FEeVJR?oc=5",
-   "source": "Edirne Haber",
-   "published": "2026-12-08T11:12:12Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "dbcd74c27e3588b9",
-   "title": "Kocaeli Valisi Aktaş, Amasra göçüğünde yaralanan 2 işçiyi hastanede ziyaret etti",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT25UVFlVb1d2ajJUbkNOMFFMQjhrVTdpZVFfeWdQTGo0VHZnWXlsMFJXZktIT3ZveWloZ2dreFc5cXdNRERPX1U2cUJXalZGSTBpTUtkMUF5V2dVSGtRaDFUd1lHdGN5UWo3QklUQ0JFNHN4eDNZN2h2V3cydnpmb2JQNHFjbEhXZDRjOHBHaDRiTERaMVdGbnh4QXrSAZwBQVVfeXFMT09uVFRZVW9XdmoyVG5DTjBRTEI4a1U3aWVRX3lnUExqNFR2Z1l5bDBSV2ZLSE92b3lpaGdna3hXOXF3TURET19VNnFCV2pWRkkwaU1LZDFBeVdnVUhrUWgxVHdZR3RjeVFqN0JJVENCRTRzeHgzWTdodld3MnZ6Zm9iUDRxY2xIV2Q0YzhwR2g0YkxEWjFXRm54eEF6?oc=5",
-   "source": "Son Dakika",
-   "published": "2026-12-08T11:10:19Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "1885622dbacf576b",
-   "title": "Kocaeli’de çocuk onkoloji hastalarına anlamlı destek",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeGZIbllnNkxqZTk2amlaM0hiUjd4WWNzNE9uamJGUDJRT0k5TUw4RWJ5clJJaFA4YjBDY0RXSVROQUJpUlJHODF0a2NTVGpQUndDai1IOUZiWDl4OXFCYlV1ZldhWFlZRVVoa185S3VWdlE2VWNYMjl6dEZkb21JMkVYMWZwRUlMSUFiaFNkajR0QVVVMk96MG9MdExRVk9xeDA4MzYtT2hYalJhUC04N1RxOVhNNnYyYWhBNVlIclJJNHJaZ2FVWGoxY9IBywFBVV95cUxPeGZIbllnNkxqZTk2amlaM0hiUjd4WWNzNE9uamJGUDJRT0k5TUw4RWJ5clJJaFA4YjBDY0RXSVROQUJpUlJHODF0a2NTVGpQUndDai1IOUZiWDl4OXFCYlV1ZldhWFlZRVVoa185S3VWdlE2VWNYMjl6dEZkb21JMkVYMWZwRUlMSUFiaFNkajR0QVVVMk96MG9MdExRVk9xeDA4MzYtT2hYalJhUC04N1RxOVhNNnYyYWhBNVlIclJJNHJaZ2FVWGoxYw?oc=5",
-   "source": "Çağdaş Kocaeli Gazetesi",
-   "published": "2026-12-08T09:37:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "1db1dd0d9487c7c9",
-   "title": "KOÜ Hastanesi Çocuk Onkoloji Servisine destek odası açıldı",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV3NEdUxCUHNSR2syMk00MXlkZmpTczVxNTNzTEdIbU1nSldnRE5nelZYLUNxcE5BZHBMTTllUHEtWFFTSlpuTTRoaURsdkdTZm0zZENDWXo4ZzRFQS0za1pJS00tNEFaNTlIWUhjelZSN1NCdkpWNUNMM0M4WlgySWdPcGlJWmV6WTJjanRRTndBLUtWZzZJbWpNQ3EwWkNTR0dRR3I4bWdyVWJEUnBiUGRR0gGyAUFVX3lxTE5Xc0R1TEJQc1JHazIyTTQxeWRmalNzNXE1M3NMR0htTWdKV2dETmd6VlgtQ3FwTkFkcExNOWVQcS1YUVNKWm5NNGhpRGx2R1NmbTNkQ0NZejhnNEVBLTNrWklLTS00QVo1OUhZSGN6VlI3U0J2SlY1Q0wzQzhaWDJJZ09waUlaZXpZMmNqdFFOd0EtS1ZnNkltak1DcTBaQ1NHR1FHcjhtZ3JVYkRScGJQZFE?oc=5",
-   "source": "Kocaeli Gazetesi",
-   "published": "2026-12-08T08:55:00Z",
-   "image": null,
-   "hospitals": [
-    "KOÜ Hastanesi"
-   ]
-  },
-  {
-   "id": "1b43a2257843d0f2",
-   "title": "Gebze ve Kartepe’de iki lise yapılacak",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXbFBEak1yc2w0cWFQRjJESmVCV3NxdmtxSjBoaW1lVjR5SWp0OXR2TjRnNFJsU0xlaTFUNHZWRWJKUFk3YkFxM1lMY1lfUzc5REhrNHFpTTI3MXNnZW5NUFp4T1RTbTl1ZS1yQ0NSNUV1cmxEdE9sRQ?oc=5",
-   "source": "Özgün Kocaeli Gazetesi",
-   "published": "2026-12-08T06:39:00Z",
-   "image": null,
-   "hospitals": []
   }
  ]
 }
