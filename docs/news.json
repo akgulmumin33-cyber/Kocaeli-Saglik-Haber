@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-30T22:29:04Z",
+ "updated": "2026-12-31T10:31:24Z",
  "items": [
+  {
+   "id": "97edb72f608eff21",
+   "title": "Kocaeli'de 31 Aralık gecesi tramvaylar kaça kadar çalışacak? Şehir Hastanesi hattında ek sefer var",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdExBT1p1OW02QjhoZmxVeWxiYndFVXItQUh3R2lCS1haSDNWUk9FOXp1RG91V2g0V3F6TGROSVRCdE8xdUIxX2JZZXE5YkZyWmlLX3JPQlRxaHZ2VG5NODZfd2FUc1FsV1g3MG9MUEJxWFBWZGwwVDljaXBoTnVVTTFVczEwX0IwZXl6Z0VPUGc4a2cybmFVbURyRDhKdlRoRmVpU0JneDFKVWJreUVzTnU1blZaVEpQb0w2NGg0dDMtQXJ4ZnlidDh1aDRwYldIRDF2U0ln0gHbAUFVX3lxTFAyVXcxVWlJdTIzUG1tU0w2NmNmNl9BUllqS0VOa2RsMExNQmpiWldVdUZHdEtyS2Iyd3ZhU0xfWlhVMHFNNGFPTHhBT0t5X25DUVRVaXItRnlITXFpQko0aG95Q3YwVTBpTTdoNWgtRF9SWVRTV05GOWFyRndWc3NRWm9YOGJtVXpjTXh6TVpya3BZQzJkLU81X05BOVNIOXFuSTBpLWtBOHAzV0R3d2N2MG43azlsa2RqOE43MUhLUERnSjhBZEJwQkRuYVRuVjNhSVFwQWh6djdpdw?oc=5",
+   "source": "Kocaeli Denge",
+   "published": "2026-12-31T10:04:00Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "e9c60bd9db4b7bac",
+   "title": "Vergide Türkiye birincisi, hastane yatağında 53’üncü! Kocaeli’nin çarpıcı tablosu",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaTNsMVg0T1ZnMWxKeUYzcVlMc2o3cS1BZzlMOG5ocVpzaDFfT1JBX2VxZVdTMGR2TVUtODFRTmVUNEhSVVBsOEVLZmppRmg3Tzg5aEg5dDdZdTc0OXRsbXJKODhsdHN3ajBDSy1oY1Q2RlFIVXg4S1RyZFlWNXZmU3laZnA5WHNPSVFvOTYtWmlWSkRIV25ESi1OaGJJNFZMQzRVclpwRnRpMEpJdmk0R0FPVXpFUUJNMnRjVm8tUzg4cFFDNndBc2JXblE0cTJrYzZpME9aWWYzdw?oc=5",
+   "source": "Nokta Gazetesi",
+   "published": "2026-12-31T09:00:00Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "72a5b7f13a682c39",
+   "title": "MHP Darıca'dan Farabi Hastanesi'ne ziyaret",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdUFBY3B4WlVReV9PaF84Nkk0bk9ORUZQTFhEa2dEbHFuZ3ZwbEJtSWkzZjU3c01JRjhrSjM1eTNNTFZreUZkR3lBMGtyMy1wWmpQWGZ2eDlVdUN0NUM1VUpBQXJ6aWZMeER6eDJTMFIzWUlQRWU5QjAzQU9jY28zeFB5WGVmVVl0RXlzb0VQck9HU2VOT0HSAZsBQVVfeXFMT19JZDV2LWVVS0ZoekVabmJLOWJqV3hPSVo1aEFwcWsyU29QTnliTWYza0luVFlURm4zOVV3aXZmY1RpbmhUclRqWkhUTjc4VFN1R0laWHcxWnlVMzRzRkJlYVZXSFhQTE1NTVlvWUZKUVB4MXdDOENIcE12OFd4WFIzR3FLOF9CQ2JpUVRTTENVSVU5TkFpa3JlVGs?oc=5",
+   "source": "Mavi Marmara Gazetesi",
+   "published": "2026-12-31T08:23:00Z",
+   "image": null,
+   "hospitals": [
+    "Darıca Farabi EAH"
+   ]
+  },
+  {
+   "id": "aaecf960b0377170",
+   "title": "İzmit'te şehit yakınları ve gazilere makam aracıyla ücretsiz hastane ulaşımı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONHJsb2ltQnc4VVVBVHlBeGhqTVJKMC1OSzAzY2dlT05ubXR1Mlo1Q3JqRVhyNU1XODlRcFJrTHNSb19tcW1HUXliWjIzNFdCYW1USl9NTlItNGZ2d0pjZGptRmthQ3FqX1RLa3lCUmQ5MTZLclhDYmRtZFU5eWh2YlNUWmbSAYoBQVVfeXFMT2lkTHZaWG54bTh0djhkRVlFX0I3UFQzM3RjNHZMdVJsXzFLamFVVW5JeWxSUjdERVo1QlMxYVlsV2I2VFpCLV9fNHJRSnN4NnNOeFpkQXpSZzJCVUtnb0ozX1Q4SmFpNGlnQ1dZMWNGbHNwOXpHUG9KQ0twX2llYjNkV0RzcW90TS1B?oc=5",
+   "source": "Çağdaş Kocaeli Gazetesi",
+   "published": "2026-12-31T07:54:00Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "9d1e41c55144dde5",
+   "title": "Derince'de Denizciler Caddesi trafiğe kapatılacak",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObjFwdlBJaHdkS05XVUhOVmVoWW9sb2pzMm84TmxVR0hrdV8yRy02SW9ianJXYk16d1dZVEotWmZReU1uWURvOHBmcFJPWkE1dlFPZDJIV0FFWkFZZWx2MkFFeTJqNTFOLVcxXzdZOGYyZXFZT0lhZXRLaDRveG9CQTFDbkJoWnM?oc=5",
+   "source": "Özgün Kocaeli Gazetesi",
+   "published": "2026-12-31T07:12:00Z",
+   "image": null,
+   "hospitals": []
+  },
   {
    "id": "bce6b494b50a8470",
    "title": "Milliyetçi Hareket Partisi Kocaeli İl Başkanı Sayın Enes Emengen, Türkiye Kamu-Sen Kocaeli İl Temsilcisi Sayın Cihat Çoban ve Beraberlerindeki Heyet, Kocaeli İl Sağlık Müdürümüz Op. Dr. Yüksel Pehlevan’ı Makamında Ziyaret Etti",
@@ -199,6 +251,18 @@
    "hospitals": []
   },
   {
+   "id": "b35f41b1b78ffe6b",
+   "title": "Çayırova Devlet Hastanesi'nin kaba inşaatı bitiyor, hedef 2027",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNUR6WUFhMlgzSmZLeVYzakFuSzJWb2FBekpFWlRWVklFNUFEVTVPd0dHSFVHeFJUZ184Y09SVDUwTjRhWFY5UVM5TUx3aUtNOEU1dzRXZlRqRDRBa1k2eXRBSUxLb1pOSDV5bFNiZ0gtUlBld2I3aWZwZmRlb180U0l5NnNXMDhZVTd6djFsWXZieDBZSEhmOFM3d3pHTjNiMkh6alF2NNIBrAFBVV95cUxNOWVWYUdYVDdKbGoyeVNQODNRUHM0aURUanNTcUpEQUtFTlhrcmdYUTNqeUhRemd2MC1MRW1hUktBc3dpNzlTZDlqSThUSV9IZTNoZlVYb3ZGRXlnak9CV2RnMndLQ2szd0dQSU5WY0RQMS1ZTHYzV01RcGFpWVphdjc4aW1MYV9CZzJIb0RJMVV6ZkZQay1pcWZ1Q1FSQ0JNbGNJbVktVjZKd01Z?oc=5",
+   "source": "Kocaeli Denge",
+   "published": "2026-12-30T10:04:00Z",
+   "image": null,
+   "hospitals": [
+    "Çayırova Devlet Hastanesi"
+   ]
+  },
+  {
    "id": "005b76183c9588a0",
    "title": "“Çayırova Devlet Hastanesi’nin kaba inşaatı tamamlanmak üzere”",
    "summary": null,
@@ -297,6 +361,16 @@
    "title": "Kocaeli’ye 471 sağlık personeli alınacak: İşte kadro kadro kontenjanlar",
    "summary": null,
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOREJvNVR2RkpkZ1hobnJYRkUxc3NfREhXQ2VfQ1FSc2R1dkFzNVRELXNhaC1xUW5mcWZnek11ZjRFMUJLS3FWR0pXNGQ5MEF6N1ZneHNKcHZ6MjZxR2E4OEk2a0RFMDJQQWJRQ3RPcXppUTNmQS1BVGNDcGZyRVJNUjhvZXpWWHZGOTR2UUIyYkZXMW9UN1FHT282MXFMS0ZaNWh6OWt6WndoTFVIYm9F0gG0AUFVX3lxTE5JckNmcjUyWDZyNDhUT2FtTnkydV9rTWY0UnV1WnpzMDRPdkdJMXNBY3NFOGM0dkhleFBTd01UVFNrRlZpTHBQMW80dXlvV1RRWnhBQnZ5RExwTHFtRHQ0Q2JPRFFVSS1VQndLM0hYX0tlY3FZM0xHUTkwQ3Vvd3hHd3ZRMUd5Uk85Z3F0cFdpMTM1Z2hEbFAwUUQ1V2daaGJNajI2VVJHOEZyVVVXQkd2NkV5ag?oc=5",
+   "source": "Kocaeli Gündem",
+   "published": "2026-12-30T05:04:00Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "2e16e58c5eb2b29a",
+   "title": "Kocaeli’ye 471 sağlık personeli alınacak: Kadro kadro kontenjanlar açıklandı",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcnk5T09GU0QxSTVEbjZyTDVQcUhuWng3d1luUGhqQXpLWWxpbmlIYlhtTk5yUDZDNnZBeTE1UXoxN1FFbkFKNjVEdmNSZkpHNFFzVm5taF9UVmJrV2JQRy1ITE02Y0dLV3o0YmpUYU1pU3BWcXI4a19ZcTVPVjU5WjQxd0ZHelBZbGc5a2JiRkxDeWVWWC1aam90QnFGUWlxQXJhSzRHMGJyX1NjOE13WEV2UjRVd9IBuwFBVV95cUxPWUVFTGFnQnlDdVVPb2dNcGRrYW1aRHk2NWRJbUJSa3d4R3VCOTFDOG9WNExLOHJDOG1fWUliWUxERmg5UnM1MzhoRm9RenFnTHY1MmZ5TGNadnlVOThRSVhHWkVyVzdOYzM3SnhieFpRME13My1rcENtTVlkWE9LM29wWVh0VExqNE1fY04xS3RuOEtyNTMySGpLdkZZV3J1UGtmeURsUmxRWk1id0dWd2t6RkRVWDVXVWJ3?oc=5",
    "source": "Kocaeli Gündem",
    "published": "2026-12-30T05:04:00Z",
    "image": null,
@@ -4356,86 +4430,6 @@
    "published": "2026-12-13T01:26:43Z",
    "image": null,
    "hospitals": []
-  },
-  {
-   "id": "4118b5dd6ab0db89",
-   "title": "Müdürlüğümüz Personel Hizmetleri Başkanlığı Faaliyet Değerlendirme Toplantısı Gerçekleştirildi",
-   "summary": null,
-   "link": "https://kocaeliism.saglik.gov.tr/TR-398501/mudurlugumuz-personel-hizmetleri-baskanligi-faaliyet-degerlendirme-toplantisi-gerceklestirildi.html",
-   "source": "Kocaeli İl Sağlık Müdürlüğü",
-   "published": "2026-12-13T00:56:24Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "4fcc0516a5ac626d",
-   "title": "Tiroid nodüllerine ameliyatsız çözüm Darıca'da",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYXZ6dHJQTjhRazBQZjJRR0dmakl5MUF4MWFFeWJMOUo4c2k2Rk5pcHh6Q2JjUld4dDZoLW9Ncmc2M0N6a2pNNzMzTDY0ZmhCOGlqZzdleUF4Z0c1Y25vQk9kczc0Mllja3lwZXRhcHM3R3FLb0dOanZVWGstXzlpRWhvdlZKX0JfT0pFTEJ3?oc=5",
-   "source": "Analiz Gazetesi",
-   "published": "2026-12-12T23:04:46Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "6c0a33564a89c527",
-   "title": "Kocaeli Üniversitesi Hastanesi Yemek Listesi 13 Aralık 2026 Pazar",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSFFUWDlnOFJJQ0VWSTVidHNRZUtSc0V5RlVOeDNYRE1SZU0ySC03X2pkZ255cGhYck1EczRNLWpZWFRiM0NlRzNmQmJpX3RKWWo0NlpHX3ZidEgtNl8ycUlyMmJUR0dvcFVJV1AzN0RiQjRJcGg2ZGlMNEJid0RzM0oxYmRKVXVVbE5xUm1uMzZHZlVJQ2U0YkdFX2RNZw?oc=5",
-   "source": "Özgün Kocaeli",
-   "published": "2026-12-12T21:00:00Z",
-   "image": null,
-   "hospitals": [
-    "KOÜ Hastanesi"
-   ]
-  },
-  {
-   "id": "02601cd072c5f589",
-   "title": "Kocaeli Şehir Hastanesi Yemek Listesi 13 Aralık 2026 Pazar",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHJnZEhoQUZTVTQ0aFo0bFV3V05fUkFlMEpHMURDVkM2eW5va21QRHBpOGRjUWlVS082QmFvSWZlZFd2UlRlNmNxUHpJMkh4elltQkVBS3Z5S29BeE5CdEhjUlI4WW11UDZHOEFtRHQ0WGpwZnRjT3gxblJ1ZVAtenJ2aWdXZWIzcGhMdXBVRXBFUHNC?oc=5",
-   "source": "Özgün Kocaeli",
-   "published": "2026-12-12T21:00:00Z",
-   "image": null,
-   "hospitals": [
-    "Kocaeli Şehir Hastanesi"
-   ]
-  },
-  {
-   "id": "c124103e68da8312",
-   "title": "İzmit Seka Devlet Hastanesi Yemek Listesi 13 Aralık 2026 Pazar",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS2g4T0Nsd3doUk54U1k3OVFObW9uOEw4Q0JydGZNT1hPVmxCUWJpZDQzU1k4M2ZXS3NiNy11LWhlNE9pakhLZUppNXJVSzg3YmtGc0o4em12R0wyWXpLRmxab2xtSG1RSS16NnktM0dEcWhtem42MWV5TXo0OFNrSElWVWd5cmZNdjgyT1lheWluR2RDZ1FlcDN3?oc=5",
-   "source": "Özgün Kocaeli",
-   "published": "2026-12-12T21:00:00Z",
-   "image": null,
-   "hospitals": [
-    "SEKA Devlet Hastanesi"
-   ]
-  },
-  {
-   "id": "7fda07e57b00f41b",
-   "title": "Derince Eğitim ve Araştırma Hastanesi Yemek Listesi 13 Aralık 2026 Pazar",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS1lKTzIwUEdJdGNKcml0MjcxR2o2Um1fWWMwNmg2M1hQekJhYU9QUDByQkp1QUtpYVFaSnFxemI0U0RwTU05M2REQnIzZHdneFJoZjVIbk0yZjd4YS1veF9OSlVxTWRxOGZxTGVNNWRYb0FVRXg1Sm4xaXdCU3JCbFN0X3J0QnhLSF9ERzQwcjZiS2lBZmVkNHRZQkZveENUOHhIOGNxTQ?oc=5",
-   "source": "Özgün Kocaeli Gazetesi",
-   "published": "2026-12-12T21:00:00Z",
-   "image": null,
-   "hospitals": [
-    "Derince EAH"
-   ]
-  },
-  {
-   "id": "d7e4b3495212dfa0",
-   "title": "Gebze Fatih Devlet Hastanesi Yemek Listesi 13 Aralık 2026 Pazar",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSTdfVGh4aDJjSldtV25TTFk4MjZCcU54dERiZ2xBVzVMMlVYTmVGMTZBOXB0SVNUYWdUUzFVbm5yTkI0TWF6TTNXYVV0aS1OOHJoajVfMWFnNTJOaHJCSnQxOVA4bnRGVVNTQmRPUmZKQ1I5SDRQQ1JGODlCRWthSENiSlJjQ3gwY2lKMGE4Mm1aRnJtcTREcWJfWQ?oc=5",
-   "source": "Özgün Kocaeli",
-   "published": "2026-12-12T21:00:00Z",
-   "image": null,
-   "hospitals": [
-    "Gebze Fatih Devlet Hastanesi"
-   ]
   }
  ]
 }
