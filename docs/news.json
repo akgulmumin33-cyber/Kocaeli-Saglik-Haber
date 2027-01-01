@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:33:55Z",
+ "updated": "2027-01-01T04:00:22Z",
  "items": [
   {
    "id": "2b9319ad1f31c51f",
@@ -36,6 +36,16 @@
    "hospitals": [
     "Kocaeli Şehir Hastanesi"
    ]
+  },
+  {
+   "id": "f0177afcbfb948aa",
+   "title": "Kocaeli'de 2027'nin ilk bebeği Baran, Şehir Hastanesi'nde dünyaya geldi",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcS1rNm5vcUtoYzhnTjNRZEljLWJrc0d0ODhPaGdhaGh3cUpzdDBydUxzQ3N5UF9zQmFFb2FDcll4WHVFQ2ZEV3B5R2dzREpwMjVNSzVBdzZWYV9ZVm42by1rN3hMeDNYNFRXdnEzaFFQWlNUZGZxc3dKNUhSMmlDY05ndC1rUVFKXzdaeURDVW5OU1Fi0gGSAUFVX3lxTE00clJJV3RHTGw4bGtXSnRTWjBnNWdmTUg3cHVYQjdZam43NENtenlTdGdhbnpRNEsyUWh6cVQ0NXdGS0pqQ1llWi1aNzdSR0k4Z3VfTDc4enpOeVltNVJtOWJNSUZFTmFqckFTZ0RRYU1oeExmQnc2U3JITVpNS19UTFJsRzAxTWI5al9admJRdEJn?oc=5",
+   "source": "Haberler",
+   "published": "2026-12-31T22:12:42Z",
+   "image": null,
+   "hospitals": []
   },
   {
    "id": "1e5bb0c028199b7d",
@@ -4414,16 +4424,6 @@
    "hospitals": [
     "Kocaeli Şehir Hastanesi"
    ]
-  },
-  {
-   "id": "f211a9fc790e85c7",
-   "title": "Kocaeli’de meslekten atılan hemşire şimdi de vatandaşa hesap soruyor!",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcEFwelF4a0pEeURrTjJpTzE2T2dsZlRfMnJKUVI3OXNzMkIyanJZOU1Lc1FRZ29POUluaVFjQWdGUzYtenJXQ2dEX0ZhbzN4aW9jUEhsQVRZX1g3NzU4bXp0cThsSG5teG4tZm40dXRVRWFhbHBVY3hBQnpEVUV0bXFBbmttRmxXMWxYZWRmT0dqSUhta2NObVQ5MFBQMEhCSXB3eHBZWjYwTmh0eXN30gG0AUFVX3lxTE9abm9qWGRXb3IzaTl6SkNjZHQwbFc0OEtVc1hob1RwTUdwN19nMVlyampxdURYWjh0YmxuckpVU3pPWTI0ZEhqazBObVI2MmNLNUJiNWJ3ZzZNN2F1ZEdDV0w0ckE5NThndFFJcXB2SVpYVWJkWjBRSkRBWXBSZl85d3RhRkZRRjdqX2tjNVc2a2JMTW5pNGRDTks0VV9vQXdIbHE2YWRHTnYxbnVuYTJYY1pGTQ?oc=5",
-   "source": "Yeni Kocaeli Gazetesi",
-   "published": "2026-12-14T09:06:00Z",
-   "image": null,
-   "hospitals": []
   }
  ]
 }
