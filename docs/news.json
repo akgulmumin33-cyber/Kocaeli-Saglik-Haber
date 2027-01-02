@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:30:03Z",
+ "updated": "2027-01-02T08:23:21Z",
  "items": [
   {
    "id": "fc68a9de8144c2e4",
@@ -142,6 +142,16 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51UjVrT1M4MHdtNVFGZExrSFd5WEE1MllzVklqb29SOEhTd1VEU2treDJLdTVXcUQwN1g5eTJOTW1xVG1XWDBQRTFqM1EyODM1X0NBTXIxWXZwQVQzUFJ1QjVqdFJubzdaVUR4MXZoVng3MVlVZGNzQTlkQ3nSAYIBQVVfeXFMTU9ZX2JCZFVOSkxQeFFDRTlFM0FPWWpmcTlEYnhSTUZ6STlDOVJVUXlEQUM1QThuVHdpRkFpaDVSaS1BeWQyS0NZNFZUeERjMV9US01SZFU2VTlqcS1Hb0pPYkUwV0M2RWxYQm96a3p4akZyZ2huVHlTRzQwOXUyWmlZdw?oc=5",
    "source": "Kocaeli Gündem",
    "published": "2027-01-01T13:11:00Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "d8d8e98aaa0ccce3",
+   "title": "Bay Körfez’den hastanedeki minik taraftarlara yılbaşı sürprizi",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTGVsV2Y5bl9BVm81VUh3WFZCd3I2dUo4Z2VXWUJPX2ZBZWxGUjBDZlRiU0c1ZWUySEdiZENNYmtLVXp0RTBoNUtiOTN5TUFKdFBPZkhOb2VkU05DWXNURFo3RXByTXViUG51cU9FRnJkRE5GcmxhZWs4LUtLSlBjLVJzaWF5U3pMRXN4Vm9BYUVkUWpYY1RaeGNOS3ZLRHE1X1ZjRVlB0gGrAUFVX3lxTE1mNHlLajhSSTBtZWhVc3pteHU2TmQtQ1BTTFhhWlBLZUF3VzFYbnA0bkMtWVF4aU93czJmYXMySTlLSHYyZ2ZaZHJJcEJBS3NGZUJUMVU0ZFJJV283NEY5aV9xaDIyM1U0ZWNwTWNIdzV0eU9YWl94aE0tZG1PX3N0R3NOLURTTHUyLVpXZU9ON0JMMXJDZkYyQV9teHZ6TUd1UVVCWngzMlpOaw?oc=5",
+   "source": "Kocaeli Koz",
+   "published": "2027-01-01T12:28:00Z",
    "image": null,
    "hospitals": []
   },
@@ -1137,6 +1147,16 @@
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRDJFQVZROVlaTTVRNzRVdGMzRXFYZm5VMTdoZ1dRSmhhRjdKa2F0YlFVWFdFY0JmdFNVRVdOWlJiMVdFWlU2OG1fNkk2OEw3cE5GaVc2eHNZQmxTcFpsVzNkNVhSa3c4MFI0d2ZCbkozS0MzeFlyTWxwU0M0REFWX25CRkIxUdIBjgFBVV95cUxQbjJNaXItLU00UXRNQzBmcGlIdGJvcG5zcFhSRi1qVlYwYU9NbVRKdDgxWWI2eHA0SFBrZElYR2xXMXcxVlNlQWtfb0ljX1QzYWVjSTB4ck1BU3l1bEltR3JUQldHdWVaWGtlNXBBSnB1dl9KSHZyc2NxOUxYZFREZmxwZUlvMjdjaGNXYW93?oc=5",
    "source": "İşte Kocaeli",
    "published": "2026-12-29T07:38:14Z",
+   "image": null,
+   "hospitals": []
+  },
+  {
+   "id": "52b457790a75e30e",
+   "title": "Kocaeli’deki hastanelerde yeni dönem! Hasta memnuniyeti risk puanını etkileyecek",
+   "summary": null,
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdlkzY2Vhbm5pdVhXbnBrRHBVU2trbFFzWHpoWml6alcwRFdKcmJORTdwcUNUVThYdnJqSHRxSkR5QlRtOGZzZTBRVWI2T3dQOXJvbFUyYjA3UDdldHJadEtHQ05MQS12Szh5NTRuR0o4dGhnMWRSdzVtcThGVzdiVEZBWXlJM3lneEtGYUtlcl9qZ3B4anpkYWZZcHRpMF9naGNSYVV2cw?oc=5",
+   "source": "Kocaeli Çınar",
+   "published": "2026-12-29T06:32:32Z",
    "image": null,
    "hospitals": []
   },
@@ -4380,28 +4400,6 @@
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONVNiZko5dm8zeDJha1hTVktNd2taLTZCdy1sQk9hSmtvcFAtS2MweHJESmxXcTAtbjF3T09lZzN4bGJYVDMwV1IwQjdwdmlNOWpUa0ZQSTZTazdQbG5kRmp3ZTMzMm5kRmloUTIyYlNtYllBYkZ4NmM2dUp3RXFiQUVNelpid01LT20yYmpxeTdwSWVoZTAxZWZaaExNRFZsWm1HYWxSaFJST1NvWlNsQmR4QWJtN094azF0R190SThWWEVNcjVwTTdSRXbSAdIBQVVfeXFMTy1CMXE2bGljcEFMaUdDclM4aV9KTXFjLVRfNTNRMmRmTUFWTmpwdE9uZ0I2VUtkREhDU2M4OTg3YW9xX2hQWnNTR001eGw4ZUx2blhSZzdOSHQ2dXZOdHM5MWpKYnh3RW5EMGRucHZGSFlmc3NaUlU0YXNXamRHTHg4WUhMU1ZKUzBJSXZiM3R5VzM5U0dpenJlVGI1Ty1PbE54LUMxaldDOVlpWW5pLVBuNkFUMDFWV1pqNVhrWE1xVEw0LUdlM2lkZnViR3JRM1hn?oc=5",
    "source": "Özgür Kocaeli",
    "published": "2026-12-15T12:24:00Z",
-   "image": null,
-   "hospitals": []
-  },
-  {
-   "id": "a40a2725669ac9dd",
-   "title": "Kocaeli İl Sağlık Müdürlüğü 2 ilçede tadilat yaptıracak! İhale tarihi belli oldu",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVVNlZllEVWRXejdFNm5FOVU3U1FTVUU0aEg1S3JQM1hyM21RNHcyd09tLUZhbUhaNWQ1MXd5OVNsVXMtN2tfSHBzZGNKZ2l5aHVfU3A0T2lsNDBBV21hZ0pTcDdiaGhwbWVQR05YUzlSRGl2LVNaemxOQkdiV0dqSTlBb0ZXeEo0MTlEYXVjNVZyYkh5N3Z0bmhLaUNkSVkzRXVpSFJQOWRUZDk3NGkzX2FWU1lldVc4dHJiclNTcw?oc=5",
-   "source": "İlke Kocaeli",
-   "published": "2026-12-15T11:30:46Z",
-   "image": null,
-   "hospitals": [
-    "İl Sağlık Müdürlüğü"
-   ]
-  },
-  {
-   "id": "7aa06ad87a7efe0e",
-   "title": "Pehlevan, İzmit’teki sağlık tesislerini yerinde inceledi",
-   "summary": null,
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGYwUlhIMVd6S1dXYnF3eUdEdkpQNGxNckNLY0hfOWlUVGJXUUN6TklEcW5sTThfMFBtWkhTbFBOZFJrNFprUk4tM3c3aURVN0xwa2pOTWdMQ3lIZFhKaFNoakkybXpxMTdJZklyU0lDdVVkV2VwS3BPVksyS29ObmhiVnE2S3hNdUFPenVMT2txcHE3Vl9qRE5B0gGfAUFVX3lxTE45TUFQZ2d3bFBGa3VYYXoyVnE2dno4LVQyU1dNZi02eFlEWDlGT0hoMlNRLVVRTXlRckQ4ME13QUt0YnQ0cTdYXzNlN3dYRnowNldwTFN2Rmprdkp4WkNpemloRUk0RkdiQVJWa1R3dTBCNDBqWER4SmI1UjIyMThYdTJ0MFA4bVQ2SWVqUXZyUTgzZXlRRWREbDJGVm4yOA?oc=5",
-   "source": "Kartepe Şehir",
-   "published": "2026-12-15T11:10:00Z",
    "image": null,
    "hospitals": []
   }
